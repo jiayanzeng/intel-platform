@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-05 · **Version:** v0.17.10 (core-shell) · **Status:** **v0.17.10 is selected for an unpublished-local close; v0.17.9 is closed locally and unpublished; v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `5452355945d2717cbd84ea2224148dbd0f4c1ac7` carries the v0.17.9 authorities and is the immediate parent of the assembled closing tree. Historical v0.17.8 parent `5bd805214cb72ed694c83e9eec1ce6d17396a69e` precedes closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; published annotated object `4a477722df218059097ff648a07379ec5683dd08` peels to that closing tree, which is exact remote `main`. Historical v0.17.7 parent `b8fe1c2c1c2c842868a70581dee390939ef68595` precedes closing commit `cd4fd58b39c855cc769d3696a6b389f735066022`; published annotated object `2287b41558e69bb86490df71b6907a2f0eb73310` peels to that closing tree. Withheld v0.17.6 parent `acfa801102197ce2d94adaa5a14a3ad102893549` precedes closing commit `7c9305f01219412048ec75236f2bf1e61112c178`; local annotated object `66ee2cbbe374b99722bec49b8176571777aaa899` peels to that closing tree and remains local-only. Historical v0.17.5 parent `37f552c0c326098bdcf8f19de7eac19670d74680` precedes closing commit `55045ae481ce8d1ef285522b3c0a57c91fe5cb54`; audit child `dd605acc037da405fa6b2b5366b09349c330c194` is preserved in published history. Published v0.17.5 annotated object `946bdc015446182727d8f705697e378f8fe8f7eb` peels to that closing tree. Push-triggered hosted run `30927918916`, attempt **1**, concluded `success` on exact published closing commit `993813c755e9f759a4ee165954c7a1df984f6b10` and passed all **9/9** blocking identities; dependency drift was the sole report-only skip. Exact v0.40 evidence candidate `52a5c44b060a795894aa120fb8cd0b1ab0d5cf09` passed hosted run `30896642221`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted. Final exact v0.41 evidence candidate `5bd805214cb72ed694c83e9eec1ce6d17396a69e` passed hosted run `30925977431`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted. v0.40 and v0.41 change lifecycle/review tooling, executable controls, and governing records; neither changes production runtime behavior, dependency, publisher configuration, protected byte, entitlement/licensing outcome, route, response field/type, or serialized `/v1/*` value-domain value. Exact v0.42 evidence candidate `1076316a47271c16cd4260dfdfe231bca1dcb5cd` passed hosted run `30966236435`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted. Exact v0.43 evidence candidate `3641401499c844ed91f339eec2daa7e13d722808` passed hosted run `31017974949`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted. The exact v0.17.9 release-parent worktree passed the full local gate **22/22**; its Python 3.11 and 3.12 populations each pass **397/397**. Both repository-computed hosted comparisons derive **397** equivalent tests from local **397/397** and hosted **396 passed + 1** named, reasoned, `on_site` skip. The v0.43 Amendment A3 LEDGER 2e, checked DOC-BOUNDARY candidate, and checked ARCHIVE no-grant branch each pass the full local gate **22/22**, the registered scan at **17/17 rules / 128 controls**, Python 3.11 at **403/403**, and embedded plus standalone golden at **11/11**; the exact hosted-candidate Python 3.11.4 and 3.12.13 lanes each pass **403/403** locally, and both repository-computed hosted comparisons derive **403** equivalent tests from local **403/403** and hosted **402 passed + 1** named, reasoned, `on_site` skip. Each Python lane emits the same one known Starlette deprecation warning, and Rust remains warning-clean. DOC-BOUNDARY is complete at a pre-record **166,963 / 197,953 retained bytes**, leaving **30,990 bytes**. ARCHIVE records Grant E unissued with **84,896 unrecovered bytes**; no archive or manifest pin moved. PUBLISH records Grant G unissued: remote `main` remains exact at `993813c755e9f759a4ee165954c7a1df984f6b10`, pre-disposition HEAD is its **41-first-parent-commit descendant**, and remote v0.17.9 plus v0.17.6 remain absent. The response-domain manifest remains release-baselined at v0.17.4 and exact at v0.17.10. The exact v0.17.8 release-parent gate passed **22/22** local identities; exact release-parent Python 3.11 and 3.12 populations each passed **396/396** with one named `on_site` identity, and their repository-computed hosted comparisons each derived **396** equivalent tests from local **396/396** and hosted **395 passed + 1** named, reasoned, `on_site` skip. The accepted warning trigger did not fire and the retraction count remains **3**. Publication of v0.17.8 resets the published-release-divergence count to **0** at closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; the current unpublished distance carries no measured runtime-behavior difference or public-surface movement.
+**As of:** 2026-08-05 · **Version:** v0.17.10 (core-shell) · **Status:** **v0.17.10 is closed locally and unpublished; v0.17.9 is closed locally and unpublished; v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `414179733ec1b5bc9291c06aca4f06103816bb73` carries the v0.17.10 authorities and is the immediate parent of the assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9 remains unpublished, and v0.17.6 remains local-only. Exact v0.43 evidence candidate `3641401499c844ed91f339eec2daa7e13d722808` passed hosted run `31017974949`, attempt **1**, at all **9/9** blocking identities with **9/9** release-grade attestations accepted. The exact v0.17.10 release parent passed the complete local gate **22/22**; Python 3.11.4 and 3.12.13 each passed **403/403** with the single accepted Starlette deprecation warning non-fatal, the registered self-test passed **17/17 rules / 128 controls**, and Rust remained warning-clean. Repository-computed hosted comparisons derive equivalent **403**-test populations from local **403/403** and hosted **402 passed + 1** named, reasoned, `on_site` skip. R15 remains exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**, so DR44 selects patch v0.17.10. Grant E, Grant G, and Grant H were not issued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved. Publication of v0.17.8 reset the divergence epoch to **0**, and the current unpublished distance carries no measured runtime-behavior difference or public-surface movement.
 
 ## Remote witness expectations
 
@@ -23,12 +23,75 @@
 - **Remote witness main relation:** `ancestor-of-head`
 - **Remote witness published audit:** `v0.41` = `absent`
 
+**v0.43 R-CLOSE — v0.17.10 assembled close (measured 2026-08-05).** DR44
+selects patch **v0.17.10** from dependency-free and installed R15 results of
+**0 differences across 6 routes / 31 status-media variants / 112 recursive
+field occurrences**. Assurance tooling, canonical-ledger controls, progress
+correspondence, and governing records moved; no production runtime behavior,
+dependency, publisher configuration, protected byte, entitlement/licensing
+outcome, public route, response field/type, or serialized `/v1/*` value-domain
+value moved. Neither minor-version clause fires.
+
+Exact release parent `414179733ec1b5bc9291c06aca4f06103816bb73`
+carries all five executable authorities at 0.17.10. `version-check` reports
+**3** executable offline pins, **22** current offline-floor restatements, **2**
+current net-floor ledger restatements, **3** release restatements, and **596**
+tracked files. Its permission-capable full local gate passes **22/22**; Python
+3.11.4 and 3.12.13 each pass **403/403**, invariant self-test passes **17/17
+rules / 128 controls**, both Rust floor pairs behave as specified, all protected
+bytes match, and embedded plus standalone golden pass **11/11** with delta zero.
+Exact evidence candidate `3641401499c844ed91f339eec2daa7e13d722808`
+and hosted run **31017974949**, attempt **1**, pass **9/9** blocking identities;
+the nine receipt/bundle pairs are accepted **9 / rejected 0** under GitHub CLI
+**2.96.0** and exact repository, workflow, source digest, and source ref.
+The first assembled-worktree golden attempt could not bind its loopback service
+inside the filesystem sandbox and established no result; the permission-capable
+rerun passed **11/11**.
+
+The exact release-parent project-root export passes at **2,822,892 bytes / 158
+tracked entries / 2 retained cycles**. It stands **253,504 bytes above** the
+2,569,388-byte attention boundary and leaves **177,108 bytes / 5.90% / 0.82
+high-water cycles** below the unchanged ceiling. Grant E was not issued and
+leaves its **84,896-byte** lever unspent; alone it would produce **2,737,996
+bytes**, still **168,608 bytes above** attention. Grant H was not issued and
+leaves its **88,665-byte** lever unspent; alone it would produce **2,734,227
+bytes**, still **164,839 bytes above** attention. Together they would produce
+**2,649,331 bytes**, still **79,943 bytes above** attention, with **350,669
+bytes / 11.69% / 1.63 cycles** of ceiling runway. The unspent levers cannot
+clear attention and the 2.5-cycle target shortfall is **361,157 bytes**.
+
+Assembled State is **254,361 / 453,741 bytes**. The protected
+manifest remains **200,440 / 1,048,576 bytes**, and the latest two complete
+checks matched **3/3 artifacts / 339 pins** in **0.09 s / 0.09 s real**.
+The retained cycle-document set is **190,178 raw bytes / 4
+paths** against its **197,953-byte** boundary; its trigger disposition is
+recorded in Architecture and the canonical ledger. The closing v0.43
+runbook/progress pair is **101,511 raw bytes**, compared with
+v0.42's **88,665-byte Repomix-content** pair and **88,667-byte raw** pair.
+All **35/35** canonical ledger rows carry their latest dated v0.43 close
+observations.
+
+Published `main` remains
+`993813c755e9f759a4ee165954c7a1df984f6b10`; the release parent is its
+**46-first-parent-commit descendant**. R15 remains exact with no public
+difference and no measured runtime-behavior difference starts a divergence
+count. The assembled pre-tag gate verdict, checklist reconciliation, final
+cycle-document figures, and closing-tree export audit are recorded by the
+runbook and append-only progress entry at their respective measurable trees.
+No publication beyond the standing evidence ref occurred.
+
+- **Publication observation date:** 2026-08-05
+- **Publication observation release:** `v0.17.10`
+- **Publication observation status:** `unpublished-local-close`
+- **Publication observation remote:** `origin`
+- **Publication observation tag ref:** `absent`
+
 **v0.43 R-CLOSE release-parent preparation (measured 2026-08-05).** DR44
 selects patch **v0.17.10**. Dependency-free R15 derivation reports **0
 differences across 6 routes / 31 status-media response variants / 112 recursive
 field occurrences**. The first installed-runtime invocation omitted the
 required `v` prefix and established no result; the corrected installed FastAPI
-comparison is exact at v0.17.9. Canonical-ledger, progress-correspondence, and
+comparison is exact at v0.17.10. Canonical-ledger, progress-correspondence, and
 document-boundary changes affect assurance behavior only: no production runtime
 behavior, dependency, publisher configuration, protected byte,
 entitlement/licensing outcome, public route, response field/type, or serialized

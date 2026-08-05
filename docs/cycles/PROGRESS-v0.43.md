@@ -499,6 +499,8 @@ Entries are append-only; corrections are new dated entries.
 - stop conditions: none.
 - golden-E2E delta: **0**. Standalone golden passed **11/11**.
 
+
+
 ### 2026-08-05 · RE-MEASURE — authenticated hosted candidate
 
 - owner: Codex
@@ -555,3 +557,89 @@ Entries are append-only; corrections are new dated entries.
   untracked.
 - stop conditions: none.
 - golden-E2E delta: **0**. Standalone golden passed **11/11**.
+
+### 2026-08-05 · R-CLOSE — v0.17.10 unpublished-local tagged close
+
+- owner: Codex
+- runbook: `TASKS-v0.43-EXECUTION.md`
+- commit: 414179733ec1b5bc9291c06aca4f06103816bb73
+- result: PASS at the assembled release-parent boundary. DR44 selects patch
+  **v0.17.10** because the cycle changes assurance controls, lifecycle records,
+  and release authorities but no production runtime behavior, dependency,
+  publisher configuration, protected byte, entitlement/licensing outcome,
+  route, response field/type, or serialized `/v1/*` value-domain value.
+- domain acceptance: PASS after one disclosed command-shape non-result. The
+  first installed-runtime command omitted the required `v` release prefix and
+  established no result. Corrected dependency-free and installed R15 checks
+  report **0 differences across 6 routes / 31 status-media variants / 112 field
+  occurrences**. Neither minor-version clause fires.
+- version acceptance: PASS. `version-check` derives **0.17.10** from all five
+  executable authorities, with **3** offline pins, **22** offline-floor
+  restatements, **2** net-floor ledger restatements, and **3** release
+  restatements across **596** tracked files.
+- evidence acceptance: PASS. Exact pre-version evidence candidate
+  `3641401499c844ed91f339eec2daa7e13d722808` and hosted run **31017974949**,
+  attempt 1, passed **9/9** blocking identities and persisted **9 receipts / 9
+  Sigstore bundles**, accepted **9 / rejected 0** by the release-grade verifier.
+  Exact release parent `414179733ec1b5bc9291c06aca4f06103816bb73`
+  passed the full local gate **22/22**; Python 3.11.4 and 3.12.13 each passed
+  **403/403** with the accepted warning non-fatal. Both hosted comparisons
+  derive equivalent **403**-test populations from hosted **402 passed + 1**
+  named, reasoned, `on_site` skip.
+- governed review-export measurement: tree=`414179733ec1b5bc9291c06aca4f06103816bb73`; bytes=`2822892`
+- governed-export acceptance: PASS. The permission-capable project-root entry
+  point produced **158 derived / 158 exported / 2,822,892 bytes / 2 retained
+  cycles**, retaining v0.42–v0.43. It stands **253,504 bytes above** attention
+  and leaves **177,108 bytes / 5.90% / 0.82 high-water cycles** below the
+  unchanged ceiling, missing the 2.5-cycle target by **361,157 bytes**.
+- recovery attribution: PASS. Grant E and Grant H were not issued. Their
+  separate levers are **84,896** and **88,665 bytes**; alone they leave
+  **168,608** and **164,839 bytes** above attention, and together they would
+  still leave **79,943 bytes** above it. Neither lever executed.
+- artifact-boundary acceptance: PASS. Assembled State is
+  **254,361 / 453,741 bytes**. The protected manifest remains
+  **200,440 / 1,048,576 bytes**; the latest timed pair matched **3/3 artifacts /
+  339 pins** in **0.09 s / 0.09 s real**. Neither trigger fires.
+- cycle-document acceptance: PASS. The retained set is
+  **190,178 raw bytes / 4 paths** against **197,953 bytes**,
+  leaving **7,775 bytes**. The closing v0.43 pair is
+  **101,511 raw bytes**, a **+12,844-byte** change from v0.42's **88,667-byte
+  raw** pair. The trigger did not fire.
+- pre-tag control acceptance: PASS at the assembled worktree. Direct local
+  v0.17.10 resolution returned absent; `cycle-check` reported
+  `local-tag-reconciliation=pre-tag`,
+  `tag-independent-assertions=verified`, and exact release parent
+  `414179733ec1b5bc9291c06aca4f06103816bb73` before any tag existed.
+- post-tag control at the assembled worktree: not applicable. Local v0.17.10
+  resolution is absent at this pre-tag boundary, so no post-tag PASS or tag
+  object is claimed in the closing tree.
+- deferral acceptance: PASS. All **35/35** canonical ledger rows carry their
+  latest dated v0.43 close observations. Attention and document-boundary
+  dispositions are recorded against executable measurements; no subject,
+  trigger, or action cell moved.
+- invariant acceptance: PASS. The permission-capable exact release-parent gate
+  passes **22/22**, registered suite passes **17/17 rules / 128 controls**, both
+  Rust floor pairs behave as specified, and all protected bytes match.
+- divergence acceptance: PASS. Published v0.17.8 reset the epoch at exact
+  remote main. The release parent is its **46-first-parent-commit descendant**
+  and carries no measured runtime-behavior or public-surface difference, so no
+  count starts and neither trigger fires.
+- publication acceptance: PASS at the pre-tag boundary. Executed readback keeps
+  `main=993813c755e9f759a4ee165954c7a1df984f6b10`, the v0.43 evidence ref exact,
+  published tags exact, and v0.17.6 absent. Fresh local and remote v0.17.10
+  lookup returned absent. No publication, main movement, tag movement,
+  deletion, or force operation occurred.
+- checklist acceptance: PASS at the assembled worktree:
+  **340 checked / 3 retracted / 331 matched / 331 commits resolved / 9
+  exemptions**; v0.43 is nonempty at **8 checked / 8 matched / 8 resolved**.
+- scope acceptance: PASS. Only declared release authorities and active
+  State/runbook/progress/Architecture/canonical-ledger records move at R-CLOSE.
+  No dependency graph, protected byte, fixture, observation, closed-cycle
+  document, publisher request, workflow, or unauthorized remote ref moves.
+- protected-input acceptance: PASS. The three historical amendment inputs
+  remain untouched and untracked.
+- stop conditions: none.
+- golden-E2E delta: **0** after one disclosed sandbox non-result. The first
+  assembled-worktree attempt could not bind loopback inside the filesystem
+  sandbox and established no result. The permission-capable rerun, exact
+  release-parent full gate, and release-parent standalone run pass **11/11**.
