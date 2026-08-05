@@ -4,6 +4,31 @@ All notable changes to intel-platform releases are recorded here.
 
 ## Unreleased
 
+## v0.17.10 — 2026-08-05
+
+### Fixed
+
+- Deferred work now has one canonical ledger whose carry-forward identities
+  are checked without reproducing the table in every cycle runbook.
+- Checked tasks with multiple append-only completion records now attest the
+  last runbook-qualified entry by file position while preserving every earlier
+  record and every unresolvable-entry failure.
+- Retained cycle documents now have an executable byte boundary and require a
+  dated structured disposition when their active-plus-prior set reaches it.
+- Rust-floor restatements in the canonical ledger are registered as live
+  claims, so a derived net-floor movement fails instead of being hidden by a
+  file-wide historical exclusion.
+
+### Compatibility
+
+- This is a patch release. The changes affect lifecycle and correspondence
+  tooling, executable controls, review records, and documentation boundaries.
+  They do not change production runtime behavior, dependencies, publisher
+  configuration, protected evidence, entitlements, licensing outcomes, or any
+  public route, response field, field type, or serialized `/v1/*` value-domain
+  value. The v0.17.4-baselined domain manifest remains exact at 6 routes, 31
+  status/media variants, and 112 field occurrences.
+
 ## v0.17.9 — 2026-08-05
 
 ### Fixed
