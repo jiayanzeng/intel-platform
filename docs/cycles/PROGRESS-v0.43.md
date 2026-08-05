@@ -498,3 +498,60 @@ Entries are append-only; corrections are new dated entries.
   moved.
 - stop conditions: none.
 - golden-E2E delta: **0**. Standalone golden passed **11/11**.
+
+### 2026-08-05 · RE-MEASURE — authenticated hosted candidate
+
+- owner: Codex
+- runbook: `TASKS-v0.43-EXECUTION.md`
+- commit: 4af59b3b24206e2c786bbd36346dbd1c8545c8e7
+- condition/result: PASS. Checker changes made the conditional hosted step
+  mandatory against exact audited candidate
+  `3641401499c844ed91f339eec2daa7e13d722808`.
+- absence/preflight acceptance: PASS. Before any ref creation, the immutable
+  historical attestation population passed **7/7** under every strict flag
+  with required and observed GitHub CLI **2.96.0**, and the deliberately wrong
+  signer was rejected. A structured absent-ref expectation made `cycle-check`
+  read origin and prove
+  `refs/heads/codex/v0.43-evidence-3641401` absent while keeping exact
+  `main=993813c755e9f759a4ee165954c7a1df984f6b10`; a full direct pre-push ref
+  snapshot supplied the comparison basis.
+- candidate/ref acceptance: PASS. One non-force push created exactly the
+  absent evidence ref at the candidate. It was not reused, forced, or retried;
+  no publication ref moved.
+- hosted-job acceptance: PASS. GitHub-hosted workflow-dispatch run
+  **31017974949**, attempt **1**, targeted that exact SHA/ref and concluded
+  `success`. All **9/9** blocking identities passed: core, golden, lint,
+  offline MSRV, net MSRV 1.85 refusal, net MSRV 1.86 success, net, shell Python
+  3.11, and shell Python 3.12. Dependency drift was the sole report-only skip;
+  the workflow was dispatched once and not retried.
+- authenticated-evidence acceptance: PASS. The run persisted **9** artifacts,
+  each carrying one receipt and one Sigstore bundle. In a clean detached
+  candidate worktree carrying all **3/3** byte-exact ignored protected corpora,
+  the direct release-grade verifier accepted **9**, rejected **0**, verified
+  all **9** attestations, bound the exact repository, workflow, source digest,
+  and source ref, and derived the complete single-run identity matrix. The
+  largest-corpus exact-cosine p95 remained below the existing request anchor at
+  **7.255542 ms / 16.264 ms**. An earlier exploratory wrapper invocation is
+  not counted as authenticated evidence.
+- population acceptance: PASS. Permission-capable local Python 3.11.4 and
+  3.12.13 each collected and passed **403/403**, including the named `on_site`
+  test. Each hosted lane collected **403**, passed **402**, and skipped only
+  `tests/test_deferred_audit.py::test_on_site_production_measurements_match_committed_receipt`
+  with its declared protected-corpora/built-core reason and `on_site` marker.
+  Both direct `tools/test_population.py` comparisons derived
+  `equivalent=true`, `equivalent_passed=403`, and exactly one allowed hosted
+  skip. The only local warning remains the known Starlette deprecation.
+- remote acceptance: PASS. Final direct origin readback differed from the
+  pre-push snapshot by exactly the new evidence branch, kept `main` exact,
+  left every direct release tag unchanged, and kept remote v0.17.9 plus
+  v0.17.6 absent. The permission-capable structured witness reported
+  `verdict=measured`, **31** expected refs, one v0.43 audit ref, exact main, and
+  PASS.
+- protected/scope acceptance: PASS. The protected database hashes remain
+  byte-exact. Only standing State and runbook records moved in the
+  implementation commit. No dependency, production source, protected byte,
+  public value domain, observation, fixture, publisher wire, release tag, or
+  `main` moved. The three historical amendment inputs remain untouched and
+  untracked.
+- stop conditions: none.
+- golden-E2E delta: **0**. Standalone golden passed **11/11**.
