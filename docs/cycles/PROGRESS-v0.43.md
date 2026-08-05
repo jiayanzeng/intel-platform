@@ -643,3 +643,4 @@ Entries are append-only; corrections are new dated entries.
   assembled-worktree attempt could not bind loopback inside the filesystem
   sandbox and established no result. The permission-capable rerun, exact
   release-parent full gate, and release-parent standalone run pass **11/11**.
+- cycle-ending review-export audit: closing_tree=`e2c454592e2f76155894f5133a01a191eb92667c`; bytes=`2835998`; audit_delta=`+13106`
