@@ -877,7 +877,7 @@ Carry-forward now compares that document with its own activation-parent state.
 - [x] DOC-BOUNDARY
 - [x] ARCHIVE
 - [x] PUBLISH
-- [ ] RE-MEASURE
+- [x] RE-MEASURE
 - [ ] R-CLOSE
 
 *Box ids match the `PROGRESS-v0.43.md` entry ids exactly.*

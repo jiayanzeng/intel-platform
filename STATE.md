@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-05 · **Version:** v0.17.9 (core-shell) · **Status:** **v0.17.9 is closed locally and unpublished; v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `5452355945d2717cbd84ea2224148dbd0f4c1ac7` carries the v0.17.9 authorities and is the immediate parent of the assembled closing tree. Historical v0.17.8 parent `5bd805214cb72ed694c83e9eec1ce6d17396a69e` precedes closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; published annotated object `4a477722df218059097ff648a07379ec5683dd08` peels to that closing tree, which is exact remote `main`. Historical v0.17.7 parent `b8fe1c2c1c2c842868a70581dee390939ef68595` precedes closing commit `cd4fd58b39c855cc769d3696a6b389f735066022`; published annotated object `2287b41558e69bb86490df71b6907a2f0eb73310` peels to that tree. Withheld v0.17.6 parent `acfa801102197ce2d94adaa5a14a3ad102893549` precedes closing commit `7c9305f01219412048ec75236f2bf1e61112c178`; local annotated object `66ee2cbbe374b99722bec49b8176571777aaa899` peels to that tree and remains local-only. Historical v0.17.5 parent `37f552c0c326098bdcf8f19de7eac19670d74680` precedes closing commit `55045ae481ce8d1ef285522b3c0a57c91fe5cb54`; audit child `dd605acc037da405fa6b2b5366b09349c330c194` is preserved in published history. Published v0.17.5 annotated object `946bdc015446182727d8f705697e378f8fe8f7eb` peels to that closing tree. Push-triggered hosted run `30927918916`, attempt **1**, concluded `success` on exact published closing commit `993813c755e9f759a4ee165954c7a1df984f6b10` and passed all **9/9** blocking identities; dependency drift was the sole report-only skip. Exact v0.40 evidence candidate `52a5c44b060a795894aa120fb8cd0b1ab0d5cf09` passed hosted run `30896642221`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted. Final exact v0.41 evidence candidate `5bd805214cb72ed694c83e9eec1ce6d17396a69e` passed hosted run `30925977431`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted. v0.40 and v0.41 change lifecycle/review tooling, executable controls, and governing records; neither changes production runtime behavior, dependency, publisher configuration, protected byte, entitlement/licensing outcome, route, response field/type, or serialized `/v1/*` value-domain value. Exact v0.42 evidence candidate `1076316a47271c16cd4260dfdfe231bca1dcb5cd` passed hosted run `30966236435`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted. The exact v0.17.9 release-parent worktree passed the full local gate **22/22**; its Python 3.11 and 3.12 populations each pass **397/397**. Both repository-computed hosted comparisons derive **397** equivalent tests from local **397/397** and hosted **396 passed + 1** named, reasoned, `on_site` skip. The v0.43 Amendment A3 LEDGER 2e, checked DOC-BOUNDARY candidate, and checked ARCHIVE no-grant branch each pass the full local gate **22/22**, the registered scan at **17/17 rules / 128 controls**, Python 3.11 at **403/403**, and embedded plus standalone golden at **11/11**; the immediately preceding same-source Python 3.12.13 lane passes **403/403**, each Python lane emits the same one known Starlette deprecation warning, and Rust remains warning-clean. DOC-BOUNDARY is complete at a pre-record **166,963 / 197,953 retained bytes**, leaving **30,990 bytes**. ARCHIVE records Grant E unissued with **84,896 unrecovered bytes**; no archive or manifest pin moved. PUBLISH records Grant G unissued: remote `main` remains exact at `993813c755e9f759a4ee165954c7a1df984f6b10`, pre-disposition HEAD is its **41-first-parent-commit descendant**, and remote v0.17.9 plus v0.17.6 remain absent. The response-domain manifest remains release-baselined at v0.17.4 and exact at v0.17.9. The exact v0.17.8 release-parent gate passed **22/22** local identities; exact release-parent Python 3.11 and 3.12 populations each passed **396/396** with one named `on_site` identity, and their repository-computed hosted comparisons each derived **396** equivalent tests from local **396/396** and hosted **395 passed + 1** named, reasoned, `on_site` skip. The accepted warning trigger did not fire and the retraction count remains **3**. Publication of v0.17.8 resets the published-release-divergence count to **0** at closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; the current unpublished distance carries no measured runtime-behavior difference or public-surface movement.
+**As of:** 2026-08-05 · **Version:** v0.17.9 (core-shell) · **Status:** **v0.17.9 is closed locally and unpublished; v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `5452355945d2717cbd84ea2224148dbd0f4c1ac7` carries the v0.17.9 authorities and is the immediate parent of the assembled closing tree. Historical v0.17.8 parent `5bd805214cb72ed694c83e9eec1ce6d17396a69e` precedes closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; published annotated object `4a477722df218059097ff648a07379ec5683dd08` peels to that closing tree, which is exact remote `main`. Historical v0.17.7 parent `b8fe1c2c1c2c842868a70581dee390939ef68595` precedes closing commit `cd4fd58b39c855cc769d3696a6b389f735066022`; published annotated object `2287b41558e69bb86490df71b6907a2f0eb73310` peels to that tree. Withheld v0.17.6 parent `acfa801102197ce2d94adaa5a14a3ad102893549` precedes closing commit `7c9305f01219412048ec75236f2bf1e61112c178`; local annotated object `66ee2cbbe374b99722bec49b8176571777aaa899` peels to that tree and remains local-only. Historical v0.17.5 parent `37f552c0c326098bdcf8f19de7eac19670d74680` precedes closing commit `55045ae481ce8d1ef285522b3c0a57c91fe5cb54`; audit child `dd605acc037da405fa6b2b5366b09349c330c194` is preserved in published history. Published v0.17.5 annotated object `946bdc015446182727d8f705697e378f8fe8f7eb` peels to that closing tree. Push-triggered hosted run `30927918916`, attempt **1**, concluded `success` on exact published closing commit `993813c755e9f759a4ee165954c7a1df984f6b10` and passed all **9/9** blocking identities; dependency drift was the sole report-only skip. Exact v0.40 evidence candidate `52a5c44b060a795894aa120fb8cd0b1ab0d5cf09` passed hosted run `30896642221`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted. Final exact v0.41 evidence candidate `5bd805214cb72ed694c83e9eec1ce6d17396a69e` passed hosted run `30925977431`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted. v0.40 and v0.41 change lifecycle/review tooling, executable controls, and governing records; neither changes production runtime behavior, dependency, publisher configuration, protected byte, entitlement/licensing outcome, route, response field/type, or serialized `/v1/*` value-domain value. Exact v0.42 evidence candidate `1076316a47271c16cd4260dfdfe231bca1dcb5cd` passed hosted run `30966236435`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted. Exact v0.43 evidence candidate `3641401499c844ed91f339eec2daa7e13d722808` passed hosted run `31017974949`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted. The exact v0.17.9 release-parent worktree passed the full local gate **22/22**; its Python 3.11 and 3.12 populations each pass **397/397**. Both repository-computed hosted comparisons derive **397** equivalent tests from local **397/397** and hosted **396 passed + 1** named, reasoned, `on_site` skip. The v0.43 Amendment A3 LEDGER 2e, checked DOC-BOUNDARY candidate, and checked ARCHIVE no-grant branch each pass the full local gate **22/22**, the registered scan at **17/17 rules / 128 controls**, Python 3.11 at **403/403**, and embedded plus standalone golden at **11/11**; the exact hosted-candidate Python 3.11.4 and 3.12.13 lanes each pass **403/403** locally, and both repository-computed hosted comparisons derive **403** equivalent tests from local **403/403** and hosted **402 passed + 1** named, reasoned, `on_site` skip. Each Python lane emits the same one known Starlette deprecation warning, and Rust remains warning-clean. DOC-BOUNDARY is complete at a pre-record **166,963 / 197,953 retained bytes**, leaving **30,990 bytes**. ARCHIVE records Grant E unissued with **84,896 unrecovered bytes**; no archive or manifest pin moved. PUBLISH records Grant G unissued: remote `main` remains exact at `993813c755e9f759a4ee165954c7a1df984f6b10`, pre-disposition HEAD is its **41-first-parent-commit descendant**, and remote v0.17.9 plus v0.17.6 remain absent. The response-domain manifest remains release-baselined at v0.17.4 and exact at v0.17.9. The exact v0.17.8 release-parent gate passed **22/22** local identities; exact release-parent Python 3.11 and 3.12 populations each passed **396/396** with one named `on_site` identity, and their repository-computed hosted comparisons each derived **396** equivalent tests from local **396/396** and hosted **395 passed + 1** named, reasoned, `on_site` skip. The accepted warning trigger did not fire and the retraction count remains **3**. Publication of v0.17.8 resets the published-release-divergence count to **0** at closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; the current unpublished distance carries no measured runtime-behavior difference or public-surface movement.
 
 ## Remote witness expectations
 
@@ -15,6 +15,7 @@
 - **Remote witness expected ref:** `refs/heads/codex/v0.41-evidence-4405882` = `44058820d25834d2b89d54cda48ed723a3dfa77f`
 - **Remote witness expected ref:** `refs/heads/codex/v0.41-evidence-5bd8052` = `5bd805214cb72ed694c83e9eec1ce6d17396a69e`
 - **Remote witness expected ref:** `refs/heads/codex/v0.42-evidence-1076316` = `1076316a47271c16cd4260dfdfe231bca1dcb5cd`
+- **Remote witness expected ref:** `refs/heads/codex/v0.43-evidence-3641401` = `3641401499c844ed91f339eec2daa7e13d722808`
 - **Remote witness absent ref:** `refs/tags/v0.8.0`
 - **Remote witness absent ref:** `refs/tags/v0.8.0^{}`
 - **Remote witness absent ref:** `refs/tags/v0.10.2`
@@ -68,6 +69,55 @@ bytes / 4 paths** against the executable **197,953-byte** boundary, leaving
 **30,990 bytes**. The crossing trigger did not fire. No prior progress byte,
 exemption, retraction, dependency, production source, protected byte, public
 surface, tag, branch, or remote ref moved.
+
+**v0.43 RE-MEASURE — exact candidate passed authenticated hosted verification
+(measured 2026-08-05).** Checker changes made the conditional hosted step
+mandatory. Before any ref creation, `attestation-preflight` accepted the
+immutable historical **7/7** population under every strict flag with required
+and observed GitHub CLI **2.96.0**, and its deliberately wrong signer was
+rejected. A temporary structured absent-ref expectation made `cycle-check`
+read origin at its command entry point and prove
+`refs/heads/codex/v0.43-evidence-3641401` absent while keeping exact
+`main=993813c755e9f759a4ee165954c7a1df984f6b10`. The full direct pre-push ref
+snapshot supplied the comparison basis.
+
+One non-force push created exactly that evidence ref at audited candidate
+`3641401499c844ed91f339eec2daa7e13d722808`; it was not reused, forced, or
+retried. GitHub-hosted workflow-dispatch run **31017974949**, attempt **1**,
+targeted the exact ref and SHA and concluded `success`. All **9/9**
+workflow-derived blocking identities passed: core, golden, lint, offline MSRV,
+net MSRV 1.85 refusal, net MSRV 1.86 success, net, shell Python 3.11, and shell
+Python 3.12. Dependency drift was the sole report-only skip, and the workflow
+was dispatched once.
+
+The run persisted **9** artifacts, each with one runner receipt and one
+Sigstore bundle. In a clean detached candidate worktree carrying the exact
+three ignored protected corpora, the direct release-grade verifier accepted
+**9**, rejected **0**, verified all **9** attestations, bound the exact
+repository, workflow, source digest, and source ref, and derived the complete
+single-run identity matrix. Its largest-corpus exact-cosine p95 remained below
+the existing request anchor at **7.255542 ms / 16.264 ms**. An earlier
+exploratory wrapper invocation did not perform this authenticated construction
+and is not counted as hosted-evidence authentication. Protected database hashes
+remain byte-exact after verification.
+
+Permission-capable Python 3.11.4 and 3.12.13 each collected and passed
+**403/403**, including the named `on_site` test. Each hosted lane collected
+**403**, passed **402**, and skipped only
+`tests/test_deferred_audit.py::test_on_site_production_measurements_match_committed_receipt`
+with its named protected-corpora/built-core reason and `on_site` marker. Both
+direct `tools/test_population.py` comparisons derive `equivalent=true`,
+`equivalent_passed=403`, and exactly one allowed hosted skip. The one local
+warning in each population remains the known Starlette deprecation.
+
+Final direct origin readback differs from the pre-push snapshot by exactly the
+new evidence branch. It keeps `main` exact, leaves every direct release tag
+unchanged, and keeps remote v0.17.9 plus v0.17.6 absent. The resulting
+permission-capable `cycle-check` executes the structured expectation and
+reports `verdict=measured`, **31** expected refs, one v0.43 audit ref, exact
+main, and PASS. Standalone golden passes **11/11** with zero delta. No
+publication ref, protected byte, dependency, production source, public value
+domain, observation, fixture, or publisher wire moved.
 
 **v0.43 PUBLISH — Grant G not granted; published history remains incomplete
 (measured 2026-08-05).** Every operator message through this step was checked
