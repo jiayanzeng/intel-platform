@@ -413,3 +413,5 @@ Entries are append-only; corrections are new dated entries.
   are disclosed non-measurements; their permission-capable reruns pass.
 - golden-E2E delta: **0**. Embedded and standalone exact release-parent golden
   each pass **11/11**.
+
+- cycle-ending review-export audit: closing_tree=`26d137d45e2183cd90b126a0a58b96623f4bef2f`; bytes=`2853527`; audit_delta=`+18554`
