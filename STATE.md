@@ -169,6 +169,21 @@ post-removal, pre-record export passes at **2,804,360 bytes / 158 tracked entrie
 fixture, observation, publisher wire, tag, branch, or remote ref moved. No
 RETIRE decision gate or stop condition fired.
 
+**v0.44 RETIRE corrective verification — mutation anchors bound to the
+constructed files (measured 2026-08-10).** CAPACITY's first full local gate
+rejected the original R18 registration because both `expected_anchor` values
+were substrings of their own replacement text. That failed shell population
+was **403 passed / 1 failed of 404** and is not acceptance evidence. Corrective
+commit `d7e9822477ff2a4a4cfc02d67f6852e4f22b975a` extends each anchor across
+unchanged neighboring text while preserving the exact planted finding line.
+The registered meta-test, both focused R18 mutations, and the complete
+post-fix registry pass **18/18 rules / 130 controls**. Permission-capable Python
+3.11.4 and 3.12.13 each pass the enlarged population at **404/404** with the
+single accepted warning; standalone golden remains **11/11** with delta zero.
+The correction changes only test-control metadata and the measured State
+header; no runtime source, dependency, public surface, protected byte, tag,
+branch, or remote ref moved.
+
 **v0.43 R-CLOSE — v0.17.10 assembled close (measured 2026-08-05).** DR44
 selects patch **v0.17.10** from dependency-free and installed R15 results of
 **0 differences across 6 routes / 31 status-media variants / 112 recursive

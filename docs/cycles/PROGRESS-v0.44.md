@@ -124,3 +124,26 @@ Entries are append-only; corrections are new dated entries.
   observation, publisher wire, tag, branch, or remote ref moved.
 - stop conditions: none.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-10 · RETIRE — corrective mutation-anchor binding
+
+- owner: Codex
+- runbook: `TASKS-v0.44-EXECUTION.md`
+- commit: d7e9822477ff2a4a4cfc02d67f6852e4f22b975a
+- corrective acceptance: PASS. CAPACITY's first full local gate found that
+  both R18 `expected_anchor` values were substrings of their replacement text;
+  the shell meta-test rejected that vacuous binding. The failed population was
+  **403 passed / 1 failed of 404** and is retained as a finding, not evidence.
+- control acceptance: PASS. Each corrected anchor spans unchanged neighboring
+  text plus the planted line, so neither exists solely in its replacement.
+  The registered meta-test and both focused R18 mutations pass, and the complete
+  post-fix registry passes **18/18 rules / 130 controls**.
+- shell acceptance: PASS. Permission-capable Python 3.11.4 and Python 3.12.13
+  each produce `collected=404`, `passed=404`, `failed=0`, and the single named
+  on-site test with no skips. The accepted Starlette warning remains non-fatal.
+- scope acceptance: PASS. The corrective commit changes only R18 control
+  anchors and the State population count. No dependency, runtime source,
+  public response surface, protected byte, fixture, observation, publisher
+  wire, tag, branch, or remote ref moved.
+- stop conditions: none after correction.
+- golden-E2E delta: **0** at **11/11**.
