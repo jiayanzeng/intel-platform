@@ -132,3 +132,56 @@ Entries are append-only; corrections are new dated entries.
   fixture, observation, publisher wire, tag, branch, or remote ref moved.
 - stop conditions: none.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · CAPACITY — measured review-export trajectory
+
+- owner: Codex
+- runbook: `TASKS-v0.45-EXECUTION.md`
+- commit: 7a1ddcbe2d161af969475104102b531eb94b5ea4
+- projection acceptance: PASS. C45 selects the exact measured
+  **31,420–92,211-byte** non-cycle band. From exact entering base
+  **2,854,196** with **145,804** headroom, no lever projects breach at
+  **v0.47–v0.50**. From all-three base **2,623,982** with **376,018**
+  headroom, Grants E, H, and J project breach at **v0.50–v0.57**. C44 records
+  `v0.45 + ceil((3,000,000 - base) / growth)` and its inputs inline; a later
+  non-cycle measurement outside the band or nonzero retained-pair transform
+  falsifies the affected endpoint.
+- denominator acceptance: PASS. A version-sorted reconstruction using each
+  cycle's last governed measurement derives v0.34 **2,527,180 →** v0.35
+  **2,742,486 = +215,306** as the maximum positive adjacent delta. No later
+  increase exceeds it, so attention remains **2,569,388**.
+- lever acceptance: PASS. Independent entering-tree raw constructions measure
+  Grant E **84,896**, Grant H **74,777**, and Grant J **70,541**, totaling
+  **230,214 bytes**. Grant K was not issued; no selected recurring region or
+  K-adjusted projection was claimed.
+- attribution acceptance: PASS without residue. v0.44's **+17,530** export
+  delta equals the **−13,890** retained-pair transform plus **+31,420**
+  non-cycle growth. State contributes the largest path at **+26,318**; seven
+  other bodies total **+5,141** and generated metadata is **−39**. The v0.43
+  reconstruction measures **104,232** total less a **12,021** pair transform,
+  correcting inherited non-cycle growth **92,209 → 92,211**.
+- allowance acceptance: PASS. Exact activation base **2,796,950** less all
+  three constructions is **2,566,736**: **2,651** added bytes remain strictly
+  below attention and **2,652** reaches it. With no lever, **203,049** added
+  bytes remain strictly below the ceiling and **203,050** reaches it. The
+  RETENTION audit tree had already added **15,143**, leaving the all-three
+  construction **12,491 above** attention.
+- correction acceptance: PASS. §1, C45, §6, the governed Architecture row,
+  State, and the canonical ledger now use the measured constructions. The
+  v0.43 term changes by **+2 bytes**; v0.44 closing size/delta change by **+1
+  byte** each; the approximate activation and allowance figures are replaced
+  by exact values; the false under-1,000 remainder and unissued-K trajectory
+  are removed.
+- governed review-export measurement: tree=`7a1ddcbe2d161af969475104102b531eb94b5ea4`; bytes=`2818396`
+- executable acceptance: PASS. Exact implementation export is **2,818,396
+  bytes / 158 tracked entries / 2 retained cycles**. The permission-capable
+  full matrix passes **22/22**, including Python 3.11.4 **404/404** and embedded
+  golden **11/11**; standalone invariant self-test passes **18/18 rules / 130
+  controls**, and permission-capable Python 3.12.13 passes **404/404**. Its
+  rejected restricted-sandbox diagnostic was **396 passed / 8 permission
+  failures**, all blocked `ps` or loopback binds, before the clean rerun.
+- scope acceptance: PASS. No lever executed; no dependency, production source,
+  protected byte, fixture, observation, publisher wire, tag, branch, or remote
+  ref moved.
+- stop conditions: none.
+- golden-E2E delta: **0** at **11/11**.
