@@ -225,3 +225,41 @@ Entries are append-only; corrections are new dated entries.
   tag, branch, or remote ref moved.
 - stop conditions: none.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-10 · PUBLISH — Grant G not granted
+
+- owner: Codex
+- runbook: `TASKS-v0.44-EXECUTION.md`
+- commit: e3fd4f104f803aed31f866c8601e11a772980f48
+- grant acceptance: PASS. No operator message through Step 5 contains Grant
+  G's exact block, so publication is `not-granted`; no earlier, partial, or
+  inferred authority was reused.
+- remote-readback acceptance: PASS. Fresh `git ls-remote --refs origin` holds
+  `main=993813c755e9f759a4ee165954c7a1df984f6b10`, still **46 first-parent
+  commits** behind exact v0.43 audit child
+  `d1af27577a5c77e051df80a3461e8674c87d95e3`. Remote v0.17.7 object
+  `2287b41558e69bb86490df71b6907a2f0eb73310` and v0.17.8 object
+  `4a477722df218059097ff648a07379ec5683dd08` remain present; v0.17.6,
+  v0.17.9, and v0.17.10 remain absent.
+- local-identity acceptance: PASS. Local v0.17.9 object
+  `a7852c55deba9b509c0235dfba38e2a0426c2501` peels to
+  `0382622bbfaeaf7092830460d6432a2eb777b031`; local v0.17.10 object
+  `ae49b49fb1160c15a3c83729d2cf6f2236511ff4` peels to
+  `e2c454592e2f76155894f5133a01a191eb92667c`. No push, force operation,
+  ref deletion, tag creation, tag movement, branch movement, or remote mutation
+  occurred.
+- export acceptance: PASS. Exact implementation commit exports **2,822,014
+  bytes / 158 tracked entries / 2 retained cycles**, **252,626 bytes above**
+  attention and with **177,986 bytes / 5.93% / 0.83 high-water cycles** of
+  ceiling runway. Its retained cycle documents are **156,566 raw bytes / 4
+  paths**, leaving **41,387 bytes** to their boundary.
+- executable acceptance: PASS. The complete permission-capable local matrix
+  passes **22/22 jobs**, including **18/18 rules / 130 controls**, Python 3.11.4
+  **404/404**, embedded golden **11/11**, and all Rust, MSRV, lint, protected
+  artifact, lifecycle, and documentation lanes. Separately executed Python
+  3.12.13 passes **404/404**. Standalone post-checklist golden passes **11/11**.
+- scope acceptance: PASS. No release authority, dependency, production source,
+  public response surface, protected byte, observation, fixture, publisher wire,
+  local tag, branch, or remote ref moved.
+- stop conditions: none; the cycle continues to a local close.
+- golden-E2E delta: **0** at **11/11**.
