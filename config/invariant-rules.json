@@ -1602,8 +1602,8 @@
           ],
           "expected_fail": "retired amendment-input token appears outside the dated-history allowance",
           "expected_file": "README.md",
-          "expected_anchor": "in v0.44.\nRetired-control token: ",
-          "expected_anchor_line_offset": 1
+          "expected_anchor": "ceiling. The three historical untracked amendment inputs were retired together\nin v0.44.\nRetired-control token: ",
+          "expected_anchor_line_offset": 2
         },
         {
           "file": "repomix.config.json",
@@ -1615,8 +1615,8 @@
           ],
           "expected_fail": "retired amendment-input token appears outside the dated-history allowance",
           "expected_file": "repomix.config.json",
-          "expected_anchor": "      \"docs/cycles/{TASKS,PROGRESS}-v0.{[0-9],1[0-9],2[0-9],3[0-9],4[0-2]}{.md,.*.md,-*.md}\",\n",
-          "expected_anchor_line_offset": 1
+          "expected_anchor": "      \"docs/state-archive/**\",\n      \"docs/cycles/{TASKS,PROGRESS}-v0.{[0-9],1[0-9],2[0-9],3[0-9],4[0-2]}{.md,.*.md,-*.md}\",\n      \"docs/cycles/AMENDMENT-",
+          "expected_anchor_line_offset": 2
         }
       ],
       "fail_before_note": "invariant-scan: R18 FAIL: a retired basename or vacated family pattern was accepted outside the dated-history allowance"
