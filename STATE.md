@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-11 · **Version:** v0.17.11 (core-shell) · **Status:** **v0.45 is active; v0.44 and v0.17.11 are closed locally and unpublished, v0.17.10 and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `b16d09fb29c63b5d5b91c867f778dad2bea8754c` carries the v0.17.11 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, and v0.17.11 remain unpublished, and v0.17.6 remains local-only. Exact v0.44 evidence candidate `6ec0b150d02de5c6e6e04856b2f350876aff4844` passes hosted run `31396694517`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The exact v0.17.11 release parent passes the complete local gate **22/22**; the assembled v0.45 activation tree passes Python 3.11.4 and 3.12.13 at **404/404** each with the single accepted Starlette warning non-fatal, the registered self-test at **18/18 rules / 130 controls**, and standalone golden at **11/11** with zero delta. Dependency-free plus installed R15 remain exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved during activation. Publication of v0.17.8 reset the divergence epoch to **0**, and the current unpublished distance carries no measured runtime-behavior difference or public-surface movement.
+**As of:** 2026-08-11 · **Version:** v0.17.11 (core-shell) · **Status:** **v0.45 is active; v0.44 and v0.17.11 are closed locally and unpublished, v0.17.10 and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `b16d09fb29c63b5d5b91c867f778dad2bea8754c` carries the v0.17.11 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, and v0.17.11 remain unpublished, and v0.17.6 remains local-only. Exact v0.44 evidence candidate `6ec0b150d02de5c6e6e04856b2f350876aff4844` passes hosted run `31396694517`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The assembled v0.45 E0 tree passes the complete local gate **22/22**, clean Python 3.11.4 and 3.12.13 populations at **404/404** each with the single accepted Starlette warning non-fatal, the registered self-test at **18/18 rules / 130 controls**, and standalone golden at **11/11** with zero delta. Dependency-free plus installed R15 remain exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved through E0. Publication of v0.17.8 reset the divergence epoch to **0**, and the current unpublished distance carries no measured runtime-behavior difference or public-surface movement.
 
 ## Remote witness expectations
 
@@ -88,6 +88,76 @@ same-width provisional figures before commit. No dependency, production
 source, protected byte, observation, fixture, publisher wire,
 entitlement/licensing outcome, release tag, branch, or remote ref moved. No
 activation stop condition fired.
+
+**v0.45 E0 — entering state reconstructed from execution (measured
+2026-08-11).** All eleven hypotheses were settled against repository objects,
+fresh review exports, direct remote readback, and a detached release checkout:
+
+- **H1 confirmed.** Annotated object `dd7c29e4bee413291740fb3bb24e044a0886e7f5`
+  peels to closing commit `26d137d45e2183cd90b126a0a58b96623f4bef2f`,
+  whose parent is release parent `b16d09fb29c63b5d5b91c867f778dad2bea8754c`;
+  entering HEAD `06e2c7f118347d08984be66b409176d3799a6a1a` is its immediate audit child.
+- **H2 confirmed.** Executed origin readback keeps
+  `main=993813c755e9f759a4ee165954c7a1df984f6b10`, v0.17.7/v0.17.8 present,
+  v0.17.6/v0.17.9/v0.17.10/v0.17.11 absent, and measures the release parent at
+  **65 first-parent commits** beyond remote main. No ref moved.
+- **H3 confirmed.** A real detached v0.17.11 worktree passes `cycle-check` as
+  closed v0.44 with verified annotated-tag topology, bound governed export,
+  and a measured remote witness. The temporary worktree was removed.
+- **H4 confirmed.** Exact entering tree `06e2c7f…` exports **2,854,196 bytes /
+  158 tracked entries / 2 retained cycles**, **284,808 bytes above** attention
+  with **145,804 bytes / 0.68 high-water cycles** of ceiling runway.
+- **H5 confirmed without residue.** The entering export is **669 bytes** above
+  v0.44's **2,853,527-byte** closing-tree audit. The audit child changes only
+  State, **280,679 → 281,216 = +537 bytes**, and v0.44 progress, **26,145 →
+  26,277 = +132 bytes**; **537 + 132 = 669**.
+- **H6 confirmed.** Entering retained raw files are **61,395 + 40,247 =
+  101,642 bytes** for v0.43 and **48,500 + 26,277 = 74,777 bytes** for v0.44,
+  totaling **176,419 bytes / 4 paths** against the **197,953-byte** boundary.
+- **H7 confirmed without residue.** The prior entering export is **2,836,666**
+  and this entering export is **2,854,196**, a **+17,530-byte** net change.
+  Retention replaces v0.42's **88,667-byte** pair with v0.44's **74,777-byte**
+  pair, a **−13,890-byte** transform, so non-cycle export growth is exactly
+  **31,420 bytes**. Changed non-cycle file bodies contribute **+31,459**:
+  State **+26,318**, the other seven changed bodies **+5,141**, and generated
+  export metadata contributes **−39**. The decomposition has zero residue.
+- **H8 confirmed.** Entering-tree raw constructions measure Grant E's State
+  region from byte **152,356** to the permanent-tail marker at **237,252** as
+  **84,896 bytes**; Grant H is the **74,777-byte** v0.44 pair; and Grant J is
+  `CHANGELOG.md` byte **15,874** through byte **86,415**, or **70,541 bytes**.
+  The combined construction is **230,214 bytes**, down **26,865 bytes** from
+  v0.44's **257,079-byte** construction because the cycle-relative H lever fell
+  by that amount. No grant executed.
+- **H9 refuted by one byte.** The v0.44 activation blob is exactly **39,254
+  bytes**, but the closing tree's blob is **48,500**, not 48,499. Authored-to-
+  close growth is therefore **9,246 bytes**, not 9,245. The hypothesis omitted
+  the raw file's terminal newline; the measured raw figure is retained.
+- **H10 confirmed.** The exact entering tree has an empty untracked population,
+  and entering State is **281,216 / 453,741 bytes**. The active reconstruction
+  worktree remains empty outside the task's deliberate tracked edits.
+- **H11 confirmed.** The executable registry is **18 rules / 130 controls**,
+  the canonical ledger has **34 subjects**, and the committed classifier sets
+  carry **9 exemptions / 3 retractions**. Immediately before v0.45 activation,
+  the closed v0.44 checklist reconciles **348 checked / 339 matched / 339
+  resolved / 9 exemptions**, with v0.44 itself at **8/8**.
+
+The reconstructed path-body decomposition is State **+26,318**,
+`ARCHITECTURE.md` **+87**, `CHANGELOG.md` **+1,387**, `README.md` **+154**,
+`config/invariant-rules.json` **+2,311**, `docs/DEFERRED.md` **−27**,
+`repomix.config.json` **−47**, and `tools/invariant_scan.py` **+1,276**.
+The exact pre-implementation audit tree passes the registered mutation suite at
+**18/18 rules / 130 controls** and checklist audit at **349 checked / 340
+matched / 340 resolved / 9 exemptions**, including the one audited v0.45
+activation task. The complete permission-capable E0 matrix then passes **22/22
+jobs**, including clean default, net, both MSRV pairs, lint, protected-artifact,
+Python 3.11.4 **404/404**, and embedded golden **11/11** lanes. Separately
+rebuilt constrained Python 3.11.4 and Python 3.12.13 environments each pass
+**404/404** with the same accepted warning and no skips. The standalone
+post-matrix registered self-test passes **18/18 rules / 130 controls**, and the
+standalone golden rerun passes **11/11**. No dependency, production source,
+protected byte, fixture, observation, publisher wire, release tag, branch, or
+remote ref moved during reconstruction. No E0 decision gate or stop condition
+fired.
 
 **v0.44 ACTIVATE — ceiling-runway cycle assembled (measured 2026-08-10).**
 The declaration now resolves v0.44, names its runbook and append-only progress
