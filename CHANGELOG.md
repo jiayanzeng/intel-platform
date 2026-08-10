@@ -4,6 +4,33 @@ All notable changes to intel-platform releases are recorded here.
 
 ## Unreleased
 
+## v0.17.11 — 2026-08-10
+
+### Fixed
+
+- The obsolete untracked amendment-input family and its enumerated review-export
+  exclusion are retired together; registered mutations reject both a revived
+  basename and a successor hidden under the vacated family pattern.
+- Review-export capacity decisions now measure every dormant lever as a
+  cycle-relative construction against one exact entering tree, preventing a
+  prior cycle's retention quantity from being reused or double-counted.
+- Retention-pair figures distinguish raw repository bytes from Repomix content
+  bytes, and the canonical deferred ledger records the retired exclusion as a
+  dated completion rather than active work.
+- Hosted release evidence is authenticated at the exact v0.44 candidate while
+  the ungranted publication and archive branches leave their refs and protected
+  bytes unchanged.
+
+### Compatibility
+
+- This is a patch release. The changes affect lifecycle tooling, executable
+  controls, review records, and documentation capacity accounting. They do not
+  change production runtime behavior, dependencies, publisher configuration,
+  protected evidence, entitlements, licensing outcomes, or any public route,
+  response field, field type, or serialized `/v1/*` value-domain value. The
+  v0.17.4-baselined domain manifest remains exact at 6 routes, 31 status/media
+  variants, and 112 field occurrences.
+
 ## v0.17.10 — 2026-08-05
 
 ### Fixed

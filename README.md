@@ -1,4 +1,4 @@
-# intel-platform (v0.17.10 — core-shell)
+# intel-platform (v0.17.11 — core-shell)
 
 A multi-sector intelligence gathering and analysis platform, split into a
 **Rust core** (the engine) and a **Python shell** (the product), joined by a
@@ -7,12 +7,12 @@ minimal internal JSON API. Sources are legal, non-gatekeeper channels only
 uploads). Clients subscribe to sectors; the shell decides entitlements, the
 core enforces them.
 
-`v0.17.10` is the selected release identity. It makes the canonical deferred
-ledger, append-order checklist correspondence, and retained cycle-document
-boundary executable; v0.43 has authenticated hosted evidence at the exact
-audited candidate. Under the tagged-closing protocol, the untagged release
-commit carries the release edits, its immediate child carries the closed cycle
-record, and the annotated `v0.17.10` tag targets that closing commit rather than its release-commit parent.
+`v0.17.11` is the selected release identity. It retires the untracked amendment
+input family and makes review-export capacity, cycle-relative retention levers,
+and dormant archive choices measurable at the tree where each decision is made;
+v0.44 has authenticated hosted evidence at the exact audited candidate. Under
+the tagged-closing protocol, the untagged release commit carries the release
+edits, its immediate child carries the closed cycle record, and the annotated `v0.17.11` tag targets that closing commit rather than its release-commit parent.
 
 `v0.17.6` is permanently withheld: its local tag is immutable, remains absent
 from the remote, and is never moved or published. v0.17.7 forward-corrects its
@@ -21,8 +21,8 @@ production behavior and the public response contract.
 
 Current and historical execution runbooks and their append-only progress logs
 live under [`docs/cycles/`](docs/cycles/). The declared pair is
-[`TASKS-v0.43-EXECUTION.md`](docs/cycles/TASKS-v0.43-EXECUTION.md) and
-[`PROGRESS-v0.43.md`](docs/cycles/PROGRESS-v0.43.md).
+[`TASKS-v0.44-EXECUTION.md`](docs/cycles/TASKS-v0.44-EXECUTION.md) and
+[`PROGRESS-v0.44.md`](docs/cycles/PROGRESS-v0.44.md).
 
 **Current source scope is two configured publisher origins.** `arxiv-cs` and
 `sec-edgar-usgaap` are configured network sources; the other three sources are
