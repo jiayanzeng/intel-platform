@@ -717,7 +717,7 @@ authored values are the absent-grant default, not a prediction.
 - [x] CAPACITY
 - [x] ARCHIVE
 - [x] PUBLISH
-- [ ] RE-MEASURE
+- [x] RE-MEASURE
 - [ ] R-CLOSE
 
 *Box ids match the `PROGRESS-v0.45.md` entry ids exactly.*
