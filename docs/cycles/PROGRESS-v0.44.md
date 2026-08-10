@@ -321,3 +321,95 @@ Entries are append-only; corrections are new dated entries.
   publisher wire moved.
 - stop conditions: none after correcting the two disclosed constructions.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-10 · R-CLOSE — v0.17.11 unpublished-local tagged close
+
+- owner: Codex
+- runbook: `TASKS-v0.44-EXECUTION.md`
+- commit: b16d09fb29c63b5d5b91c867f778dad2bea8754c
+- result: PASS at the assembled release-parent boundary. DR51 selects patch
+  **v0.17.11** because the cycle retires obsolete review inputs and changes
+  lifecycle controls, capacity accounting, governing records, and release
+  authorities but no production runtime behavior, dependency, publisher
+  configuration, protected byte, entitlement/licensing outcome, route,
+  response field/type, or serialized `/v1/*` value-domain value.
+- domain acceptance: PASS. Dependency-free and installed R15 checks report
+  **0 differences across 6 routes / 31 status-media variants / 112 field
+  occurrences**. Neither minor-version clause fires.
+- version acceptance: PASS. `version-check` derives **0.17.11** from all five
+  executable authorities, with **3** offline pins, **22** offline-floor
+  restatements, **2** net-floor restatements, and **3** release restatements
+  across **598** tracked files.
+- evidence acceptance: PASS. Exact pre-version candidate
+  `6ec0b150d02de5c6e6e04856b2f350876aff4844` and hosted run **31396694517**,
+  attempt 1, pass **9/9** blocking identities and persist **9 receipts / 9
+  Sigstore bundles**, accepted **9 / rejected 0** by the release-grade verifier.
+  Exact release parent `b16d09fb29c63b5d5b91c867f778dad2bea8754c`
+  passes the full local gate **22/22**; Python 3.11.4 and 3.12.13 each pass
+  **404/404** with the accepted warning non-fatal. Both hosted comparisons
+  derive equivalent **404**-test populations from hosted **403 passed + 1**
+  named, reasoned, `on_site` skip.
+- governed review-export measurement: tree=`b16d09fb29c63b5d5b91c867f778dad2bea8754c`; bytes=`2834973`
+- governed-export acceptance: PASS. The permission-capable project-root entry
+  point produces **158 derived / 158 exported / 2,834,973 bytes / 2 retained
+  cycles**, retaining v0.43–v0.44. Ceiling runway is **165,027 bytes / 5.50% /
+  0.77 high-water cycles**; the export stands **265,585 bytes above** attention
+  and misses the 2.5-cycle runway target by **373,238 bytes**. The sandboxed
+  first export invocation could not resolve the package registry and established
+  no result; the permission-capable pinned Repomix run is the measurement.
+- recovery attribution: PASS. Grants E, H, and J were not issued. Their exact
+  raw levers are **84,896**, cycle-relative **101,642**, and **70,541 bytes**.
+  Together they would produce **2,577,894 bytes**, still **8,506 bytes above**
+  attention, while leaving **422,106 bytes / 14.07% / 1.96 cycles** below the
+  ceiling. None executed.
+- correction acceptance: PASS. F2 binds Grant H to the immediately prior v0.43
+  pair at this cycle. F5 records v0.42 as **88,665 Repomix-content / 88,667 raw
+  bytes** and uses raw bytes for retained-set governance. F6 is a dated
+  completion: the retired exclusion is absent from the live ledger and R18
+  rejects both successor constructions. No closed record was edited.
+- artifact-boundary acceptance: PASS. Assembled State is **280,679 / 453,741
+  bytes**. The protected manifest remains **200,440 / 1,048,576 bytes**; the
+  latest timed pair matches **3/3 artifacts / 339 pins** in **0.13 s / 0.09 s
+  real**. Neither trigger fires.
+- cycle-document acceptance: PASS. The retained set is **176,287 raw bytes / 4
+  paths** against **197,953 bytes**, leaving **21,666 bytes**. The closing
+  v0.44 pair is **74,645 raw bytes**, compared with v0.43's **101,642-byte
+  raw** pair, a **26,997-byte decrease**. Its assembled-tree
+  disposition is recorded in Architecture and the canonical ledger.
+- pre-tag control acceptance: PASS at the assembled worktree. Direct local
+  v0.17.11 resolution returned absent; `cycle-check` reported
+  `local-tag-reconciliation=pre-tag`,
+  `tag-independent-assertions=verified`, and exact release parent
+  `b16d09fb29c63b5d5b91c867f778dad2bea8754c` before any tag existed.
+- post-tag control at the assembled worktree: not applicable. Local v0.17.11
+  resolution is absent at this pre-tag boundary, so no post-tag PASS or tag
+  object is claimed in the closing tree.
+- deferral acceptance: PASS. All **34/34** canonical ledger rows carry their
+  latest dated v0.44 close observations. Attention and retained-set
+  dispositions are recorded against executable measurements; no live subject
+  or trigger moved.
+- invariant acceptance: PASS. The permission-capable exact release-parent gate
+  passes **22/22**, registered suite passes **18/18 rules / 130 controls**, both
+  Rust floor pairs behave as specified, and all protected bytes match. The
+  first sandboxed full-matrix attempt failed only when its loopback wire bind
+  was forbidden and established no full-gate result.
+- divergence acceptance: PASS. Published v0.17.8 reset the epoch at exact
+  remote main. The release parent is its **65-first-parent-commit descendant**
+  and carries no measured runtime-behavior or public-surface difference, so no
+  count starts and neither trigger fires.
+- publication acceptance: PASS at the pre-tag boundary. Executed readback keeps
+  `main=993813c755e9f759a4ee165954c7a1df984f6b10`, the v0.44 evidence ref exact,
+  published tags exact, and v0.17.6, v0.17.9, v0.17.10, and v0.17.11 absent.
+  No publication, main movement, tag movement, deletion, or force operation
+  occurred.
+- checklist acceptance: PASS at the assembled worktree: **348 checked / 3
+  retracted / 339 matched / 339 commits resolved / 9 exemptions**; v0.44 is
+  nonempty at **8 checked / 8 matched / 8 resolved**.
+- scope acceptance: PASS. Only declared release authorities and active
+  State/runbook/progress/Architecture/canonical-ledger records move at R-CLOSE.
+  No dependency graph, protected byte, fixture, observation, closed-cycle
+  document, publisher request, workflow, or unauthorized remote ref moves.
+- stop conditions: none. The sandboxed net bind and export registry attempts
+  are disclosed non-measurements; their permission-capable reruns pass.
+- golden-E2E delta: **0**. Embedded and standalone exact release-parent golden
+  each pass **11/11**.
