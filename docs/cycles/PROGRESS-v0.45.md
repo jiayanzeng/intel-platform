@@ -185,3 +185,35 @@ Entries are append-only; corrections are new dated entries.
   ref moved.
 - stop conditions: none.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · ARCHIVE — unissued archive-grant dispositions
+
+- owner: Codex
+- runbook: `TASKS-v0.45-EXECUTION.md`
+- commit: e6bdffdba66f0020bf9c321e363e70671f6a1b54
+- grant acceptance: PASS. Grants E, J, and K were not issued and each is
+  recorded `not-granted`. E leaves its measured **84,896-byte** State region
+  unspent, J leaves its measured **70,541-byte** Changelog region unspent, and
+  K leaves the latest observed **26,318 bytes per cycle** of State growth
+  unoffset. The one-time constructions total **155,437 bytes**.
+- archive acceptance: PASS. C46 was not invoked, no K depth or selected region
+  was inferred, and **0 bytes** were authorized or moved. No
+  `docs/state-archive/` byte, source region, structural manifest pin, Repomix
+  exclusion, or section reference changed.
+- identity acceptance: PASS. `version-check` continues to derive **0.17.11**
+  from all five authorities; `verify-artifacts` reports schema **2**, **3/3
+  artifacts**, and **339/339 pins**.
+- post-commit acceptance: PASS. Exact implementation commit `cycle-check`
+  passes with the State boundary disposition and retention depth **2** intact;
+  exact project-root export passes at **2,823,546 bytes / 158 tracked entries /
+  2 retained cycles**.
+- executable acceptance: PASS. The complete pre-checkbox local matrix passes
+  **22/22 jobs**, including **18/18 rules / 130 controls**, Python 3.11.4
+  **404/404**, and embedded golden **11/11**. Independent Python 3.12.13 passes
+  **404/404**. The earlier prematurely checked-box run stopped only at the
+  required absent progress entry and is excluded from acceptance evidence.
+- scope acceptance: PASS. No dependency, production source, protected byte,
+  fixture, observation, publisher wire, release tag, branch, or remote ref
+  moved.
+- stop conditions: none.
+- golden-E2E delta: **0** at **11/11**.
