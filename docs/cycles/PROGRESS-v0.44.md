@@ -192,3 +192,36 @@ Entries are append-only; corrections are new dated entries.
   or remote ref moved.
 - stop conditions: none.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-10 · ARCHIVE — Grants E and J not granted
+
+- owner: Codex
+- runbook: `TASKS-v0.44-EXECUTION.md`
+- commit: a229ccb1be85baa8e55b500e33f861fc16949342
+- grant acceptance: PASS. No operator message through Step 4 contains either
+  exact grant block. Grant E is `not-granted` with **84,896 bytes** unspent;
+  Grant J is `not-granted` with **70,541 bytes** unspent. Both execute **0
+  recovered bytes** and no partial authority is inferred.
+- archive acceptance: PASS. `git ls-files docs/state-archive` remains exactly
+  the same **4 paths**. No archive byte moved, no new archive was created, and
+  no existing archive was edited.
+- manifest acceptance: PASS. `config/protected-artifacts.json` remains
+  **200,440 bytes / 3 artifacts / 339 pins** at SHA-256
+  `f59d4520cfaa0190954442856b6bb1ab5576049f16d5b8b816f00f64495fefae`;
+  executed `verify-artifacts` reports every pin and protected database matching.
+- export acceptance: PASS. The pre-disposition CAPACITY audit tree exports
+  **2,817,196 bytes**. Exact implementation commit exports **2,818,564 bytes /
+  158 tracked entries / 2 retained cycles**, **249,176 bytes above** attention
+  and with **181,436 bytes / 6.05% / 0.84 high-water cycles** of ceiling runway.
+  Its retained cycle documents remain **154,637 raw bytes / 4 paths**, leaving
+  **43,316 bytes** to their boundary.
+- executable acceptance: PASS. The complete permission-capable local matrix
+  passes **22/22 jobs**, including **18/18 rules / 130 controls**, Python 3.11.4
+  **404/404**, embedded golden **11/11**, and all pins matching. Separately
+  executed Python 3.12.13 passes **404/404**. Standalone post-checklist golden
+  passes **11/11**.
+- scope acceptance: PASS. No manifest pin, Repomix exclusion, section
+  reference, release authority, dependency, runtime source, protected byte,
+  tag, branch, or remote ref moved.
+- stop conditions: none.
+- golden-E2E delta: **0** at **11/11**.
