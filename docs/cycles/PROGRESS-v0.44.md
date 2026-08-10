@@ -263,3 +263,61 @@ Entries are append-only; corrections are new dated entries.
   local tag, branch, or remote ref moved.
 - stop conditions: none; the cycle continues to a local close.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-10 · RE-MEASURE — authenticated hosted candidate
+
+- owner: Codex
+- runbook: `TASKS-v0.44-EXECUTION.md`
+- commit: 4c28f5768f13ec3d6d11c9ec57f2f898343bbf54
+- condition/result: PASS. Step 7 will create a release parent, so hosted
+  evidence was mandatory against exact audited candidate
+  `6ec0b150d02de5c6e6e04856b2f350876aff4844`.
+- preflight acceptance: PASS. Before ref creation, required and observed GitHub
+  CLI **2.96.0** authenticated the immutable historical **7/7** population
+  under every strict flag; the deliberately wrong signer was rejected.
+  Structured `cycle-check` read origin and proved the candidate evidence ref
+  absent while main remained exact.
+- candidate/ref acceptance: PASS. One non-force push created exactly
+  `refs/heads/codex/v0.44-evidence-6ec0b15` at the candidate. It was not reused,
+  forced, or retried, and no publication ref moved.
+- hosted-job acceptance: PASS. Workflow-dispatch run **31396694517**, attempt
+  **1**, targeted the exact ref and SHA and concluded `success`. All **9/9**
+  blocking identities passed: core, golden, lint, offline MSRV, net MSRV 1.85
+  refusal, net MSRV 1.86 success, net, shell Python 3.11, and shell Python 3.12.
+  Dependency drift was the sole report-only skip; the run was dispatched once.
+- authenticated-evidence acceptance: PASS. The run persisted **9 receipts / 9
+  Sigstore bundles**. In a clean detached candidate with all **3/3** protected
+  databases, the release-grade verifier accepted **9**, rejected **0**, derived
+  one complete run matrix, and bound the exact repository, workflow, source
+  digest, and source ref. Exact-cosine p95 remained below its request anchor at
+  **7.103292 ms / 16.264 ms**. An exploratory parent-directory invocation
+  examined zero receipts and disclosed the missing matrix; it is not evidence.
+- population acceptance: PASS. The first detached Python 3.11 construction
+  lacked a candidate-built `cored`, passed **403**, skipped the on-site test,
+  and was correctly rejected by the comparator. After building the exact
+  candidate, local Python 3.11.4 and 3.12.13 each passed **404/404**. Each hosted
+  lane passed **403** and skipped only
+  `tests/test_deferred_audit.py::test_on_site_production_measurements_match_committed_receipt`
+  with the declared protected-corpora/built-core reason and `on_site` marker.
+  Both executable comparisons derive `equivalent=true` and **404** equivalent
+  passed tests.
+- remote acceptance: PASS. Final full origin readback differs from the pre-push
+  snapshot only by the evidence branch. Structured witness reports
+  `verdict=measured`, **34** expected-or-absent refs, one published-audit
+  expectation, exact main, and PASS. All release tags and their absence states
+  remain unchanged.
+- export acceptance: PASS. Exact implementation commit exports **2,828,432
+  bytes / 158 tracked entries / 2 retained cycles**, **259,044 bytes above**
+  attention and with **171,568 bytes / 5.72% / 0.80 high-water cycles** of
+  ceiling runway. Its retained cycle documents are **158,793 raw bytes / 4
+  paths**, leaving **39,160 bytes** to their boundary.
+- executable acceptance: PASS. The recorded worktree passes the complete local
+  matrix **22/22**, including **18/18 rules / 130 controls**, Python 3.11.4
+  **404/404**, and embedded golden **11/11**. Separately executed Python 3.12.13
+  passes **404/404**. Standalone post-checklist golden passes **11/11**.
+- protected/scope acceptance: PASS. Every protected pin and all **3/3**
+  databases remain exact. No publication ref, protected byte, dependency,
+  production source, public response value domain, observation, fixture, or
+  publisher wire moved.
+- stop conditions: none after correcting the two disclosed constructions.
+- golden-E2E delta: **0** at **11/11**.
