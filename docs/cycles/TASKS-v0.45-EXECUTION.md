@@ -44,8 +44,8 @@ Priority is blast radius, not effort.
 | F2 | **blocking-risk** | Non-cycle growth is **31,420** bytes per cycle and `STATE.md` is **26,318** of it. Grants E, H, and J are one-time or shrinking recoveries against a recurring term. Issuing all three moves the projected breach to roughly **v0.57** and changes nothing about the slope. |
 | F3 | **major** | The retention lever is anti-correlated with discipline. Grant H recovered **101,642** at v0.44 and recovers **74,777** here, because it tracks the immediately prior pair and v0.44's pair was smaller. A cycle that writes less makes the next cycle's lever worth less. The lever set fell from **257,079** to **230,214** with no lever spent. |
 | F4 | **major** | Four release tags are now unpublished — `v0.17.6` withheld by standing decision, plus `v0.17.9`, `v0.17.10`, and `v0.17.11` — and remote `main` trails the entering audit child by **65** first-parent commits. Each closed cycle adds one tag to the gate. |
-| F5 | **major** | Even with all three levers issued, the post-activation position leaves roughly **7,000 bytes** of allowance before attention. v0.44's own post-activation growth was **62,729**. Attention will not clear at this cycle under any lever combination, and reporting it as an open question again would be the fourth consecutive deferral of a settled measurement. |
-| F6 | **minor** | A runbook's authored size is not its closing size. v0.44's was authored at **39,254** and closed at **48,499** — the closing record and a completions table added **9,245**. Any pair-budget projection made at authoring time understates by about that much. Stage matters as much as cycle, per DR48's general form. |
+| F5 | **major** | Even with all three levers issued, the exact post-activation position leaves only **2,651 bytes** of strict allowance before attention; **2,652** reaches it. The RETENTION audit tree has already added **15,143 bytes**, so attention cannot clear this cycle under the measured lever combination. Reporting it as an open question again would be the fourth consecutive deferral of a settled measurement. |
+| F6 | **minor** | A runbook's authored size is not its closing size. v0.44's was authored at **39,254** and closed at **48,500** — the closing record and a completions table added **9,246**. The authored hypothesis omitted the raw file's terminal newline. Any pair-budget projection made at authoring time understates by about that much. Stage matters as much as cycle, per DR48's general form. |
 | F7 | **minor** | `docs/DEFERRED.md` carries prose written for a runbook: it announces that per DR40 it is the last runbook to reproduce the table, while being the canonical table. The sentence contradicts its own location and will mislead a reader who arrives at the ledger first. |
 | F8 | informational | The delivered export measures **2,854,196 bytes** against v0.44's recorded closing **2,853,527**. The **669-byte** difference reconciles exactly to the audit child: **537** bytes of `STATE.md` audit paragraph plus a **132**-byte audit line in the prior progress record. The same reconciliation held last cycle. Both figures are correct at their own commits. |
 
@@ -221,7 +221,9 @@ while its inputs have moved.
 
 ### C45 — which growth term the projection uses
 
-v0.43's non-cycle growth was **92,209** and v0.44's was **31,420**. Codex
+v0.43's reconstructed non-cycle growth was **92,211** and v0.44's was
+**31,420**. The authored **92,209** figure was refuted in Step 3 by the exact
+export delta less the exact retained-pair delta. Codex
 determines whether the projection uses the latest cycle, a high-water figure
 consistent with the denominator's own ratchet discipline, or a stated band.
 Falsifier: a single-cycle basis that a second disciplined cycle would immediately
@@ -262,8 +264,12 @@ which **176,419** is the retained cycle-document set.
 **What v0.44 actually did.** Net export change **+17,530**, decomposing as the
 v0.42 pair leaving at **−88,667**, the v0.44 pair entering at **+74,777**, and
 non-cycle growth at **+31,420**. Of that non-cycle term, `STATE.md` is
-**+26,318**, `CHANGELOG.md` **+1,387**, and everything else together under
-**1,000**.
+**+26,318** and is the largest contributor. The other seven changed file bodies
+sum to **+5,141**: `ARCHITECTURE.md` **+87**, `CHANGELOG.md` **+1,387**,
+`README.md` **+154**, `config/invariant-rules.json` **+2,311**,
+`docs/DEFERRED.md` **−27**, `repomix.config.json` **−47**, and
+`tools/invariant_scan.py` **+1,276**. Generated export metadata contributes
+**−39**, leaving the exact **+31,420** term with zero residue.
 
 **The activation transform.** Advancing to v0.45 at depth 2 changes the retained
 set from the v0.43 and v0.44 pairs to the v0.44 and v0.45 pairs. The v0.43 pair
@@ -273,8 +279,9 @@ leaves with no grant.
 |---|---|
 | entering export | 2,854,196 |
 | v0.43 pair leaves at activation | −101,642 |
-| this runbook enters | ≈+39,900 |
-| post-activation base, before any grant or growth | ≈2,792,500 |
+| initial v0.45 pair enters | +40,178 |
+| other activation export change | +4,218 |
+| exact post-activation base, before any grant or later growth | 2,796,950 |
 
 **The levers, as constructions.** Reviewer projections from the delivered export.
 Step 3 measures all of them.
@@ -287,30 +294,38 @@ Step 3 measures all of them.
 | E + H + J | | ≈230,214 |
 | K | recurring, ≈one cycle of `STATE.md` records per cycle | ≈26,300 per cycle |
 
-**Why the first three are a bridge.** From the post-activation base, clearing
-attention needs about **223,100**. All three supply about **230,214**, leaving
-roughly **7,100** for everything this cycle adds. v0.44 added **62,729** after
-activation. Attention does not clear.
+**Why the first three are a bridge.** From the exact post-activation base,
+clearing attention needs **227,562 bytes**. All three supply **230,214**,
+producing **2,566,736 bytes** and leaving a strict **2,651-byte** allowance;
+**2,652** reaches attention. The RETENTION audit tree is **2,812,093 bytes**,
+**15,143** above activation; the same three constructions would produce
+**2,581,879**, still **12,491 bytes above** attention. Attention does not clear.
+With no lever, the strict post-activation allowance below the ceiling is
+**203,049 bytes**; **203,050** reaches the ceiling.
 
-**The trajectory**, projected at a steady pair of ≈75,000 and the growth terms
-above, reporting ceiling runway in high-water cycles:
+**The trajectory.** C45 selects the stated **31,420–92,211-byte** band formed
+by the two exact adjacent non-cycle measurements rather than a single-cycle
+forecast. The construction assumes an equal-sized retained replacement pair
+and computes `v0.45 + ceil((3,000,000 - base) / growth)`. A later non-cycle
+measurement outside the band, or a nonzero retained-pair transform, falsifies
+the affected endpoint and requires recomputation.
 
-| Policy | v0.45 | v0.46 | v0.47 | v0.48 | v0.49 | v0.50 | breach |
-|---|---|---|---|---|---|---|---|
-| no lever, v0.44 growth | 0.66 | 0.51 | 0.36 | 0.22 | 0.07 | — | ≈**v0.50** |
-| no lever, v0.43 growth | 0.52 | 0.24 | — | | | | ≈**v0.47** |
-| E+H+J at v0.45, v0.44 growth | 1.72 | 1.58 | 1.43 | 1.29 | 1.14 | 0.99 | ≈**v0.57** |
-| E+H+J at v0.45, v0.43 growth | 1.59 | 1.31 | 1.03 | 0.75 | 0.48 | 0.20 | ≈**v0.51** |
+| Policy | Exact base | Headroom | Growth input | Projected breach |
+|---|---:|---:|---:|---:|
+| no lever | 2,854,196 | 145,804 | 92,211 | **v0.47** |
+| no lever | 2,854,196 | 145,804 | 31,420 | **v0.50** |
+| E + H + J | 2,623,982 | 376,018 | 92,211 | **v0.50** |
+| E + H + J | 2,623,982 | 376,018 | 31,420 | **v0.57** |
 
-Adding Grant K removes roughly **26,300** per cycle from the non-cycle term,
-which at v0.44's measured growth leaves a net near **5,100** per cycle. At that
-slope the ceiling recedes past any horizon this project plans against. The
-difference between the third row and that outcome is the whole argument for K.
+Grant K was not issued, so Step 3 measured no selected recurring archive region
+and makes no K-adjusted trajectory claim. The latest **26,318-byte** State
+contribution remains an observed component of v0.44 growth, not an authorized
+offset.
 
 Retained cycle documents: boundary **197,953**, v0.44 pair **74,777**, so the
 v0.45 pair may reach about **123,200** — no longer the tight constraint it was.
-Per F6 that budget is measured against closing sizes, and this runbook is
-expected to close roughly **9,000** bytes above its authored size.
+Per F6 that budget is measured against closing sizes; v0.44's measured
+authored-to-closing difference was **9,246 bytes**.
 
 Every figure here is a hypothesis for E0 and Step 3 to confirm or refute against
 the entering tree. None is established by appearing in this document.
@@ -699,7 +714,7 @@ authored values are the absent-grant default, not a prediction.
 - [x] ACTIVATE
 - [x] E0
 - [x] RETENTION
-- [ ] CAPACITY
+- [x] CAPACITY
 - [ ] ARCHIVE
 - [ ] PUBLISH
 - [ ] RE-MEASURE

@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-11 · **Version:** v0.17.11 (core-shell) · **Status:** **v0.45 is active; v0.44 and v0.17.11 are closed locally and unpublished, v0.17.10 and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `b16d09fb29c63b5d5b91c867f778dad2bea8754c` carries the v0.17.11 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, and v0.17.11 remain unpublished, and v0.17.6 remains local-only. Exact v0.44 evidence candidate `6ec0b150d02de5c6e6e04856b2f350876aff4844` passes hosted run `31396694517`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The assembled v0.45 RETENTION tree passes the complete local gate **22/22**, Python 3.11.4 and 3.12.13 populations at **404/404** each with the single accepted Starlette warning non-fatal, the registered self-test at **18/18 rules / 130 controls**, and golden at **11/11** with zero delta. Dependency-free plus installed R15 remain exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved through RETENTION. Publication of v0.17.8 reset the divergence epoch to **0**, and the current unpublished distance carries no measured runtime-behavior difference or public-surface movement.
+**As of:** 2026-08-11 · **Version:** v0.17.11 (core-shell) · **Status:** **v0.45 is active; v0.44 and v0.17.11 are closed locally and unpublished, v0.17.10 and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `b16d09fb29c63b5d5b91c867f778dad2bea8754c` carries the v0.17.11 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, and v0.17.11 remain unpublished, and v0.17.6 remains local-only. Exact v0.44 evidence candidate `6ec0b150d02de5c6e6e04856b2f350876aff4844` passes hosted run `31396694517`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The assembled v0.45 CAPACITY tree passes the complete local gate **22/22**, Python 3.11.4 and 3.12.13 populations at **404/404** each with the single accepted Starlette warning non-fatal, the registered self-test at **18/18 rules / 130 controls**, and golden at **11/11** with zero delta. Dependency-free plus installed R15 remain exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved through CAPACITY. Publication of v0.17.8 reset the divergence epoch to **0**, and the current unpublished distance carries no measured runtime-behavior difference or public-surface movement.
 
 ## Remote witness expectations
 
@@ -188,6 +188,63 @@ cycles**. The complete permission-capable matrix passes **22/22 jobs**, includin
 the registered **18/18-rule / 130-control** self-test, Python 3.11.4 **404/404**,
 and embedded golden **11/11**. The independent Python 3.12.13 population also
 passes **404/404**. No RETENTION decision gate or stop condition fired.
+
+**v0.45 CAPACITY — trajectory measured and inherited arithmetic corrected
+(measured 2026-08-11).** The report now leads with the breach projection. C45
+selects the exact two-cycle non-cycle growth band **31,420–92,211 bytes**: with
+no lever the ceiling is projected at **v0.47–v0.50**; with Grants E, H, and J
+applied it is projected at **v0.50–v0.57**. The construction starts at v0.45
+and adds `ceil((3,000,000 - base) / growth)` cycles. Its no-lever base and
+headroom are exact entering **2,854,196 / 145,804 bytes**; its all-three base
+and headroom are **2,623,982 / 376,018 bytes**. It assumes an equal-sized
+retained replacement pair. Any later non-cycle measurement outside the band,
+or a nonzero pair transform, falsifies the affected endpoint and forces a
+recomputation. C44 therefore puts the inputs, formula, and falsifier inline in
+the governed Architecture row rather than carrying an unauditable result.
+
+The denominator was re-derived from the complete governed progress series.
+The maximum positive adjacent delta remains v0.34 **2,527,180 →** v0.35
+**2,742,486**, or **215,306 bytes**; no later adjacent increase exceeds it.
+The resulting two-cycle attention boundary remains **2,569,388**. Exact raw
+entering-tree constructions independently reproduce Grant E **84,896**, Grant
+H **74,777**, and Grant J **70,541**, totaling **230,214 bytes**. Grant K was
+not issued, so no selected recurring region was measured or projected as an
+offset; the latest **26,318-byte** State contribution remains an observed
+growth component, not an authorized recovery.
+
+The v0.44 export delta reconstructs with zero residue: **2,836,666 →
+2,854,196 = +17,530**; v0.42's pair leaves at **−88,667**, v0.44's enters at
+**+74,777**, and non-cycle growth is **+31,420**. Changed non-cycle bodies are
+State **+26,318** (largest), Architecture **+87**, Changelog **+1,387**,
+README **+154**, invariant registry **+2,311**, canonical ledger **−27**,
+Repomix config **−47**, and invariant scanner **+1,276**, totaling **+31,459**;
+generated metadata is **−39**. A second exact export reconstruction for v0.43
+measures total growth **104,232** and a retained-pair transform of **+12,021**,
+so its non-cycle term is **92,211**, not the inherited **92,209**.
+
+The exact activation transform is entering **2,854,196 − 101,642 + 40,178 +
+4,218 = 2,796,950 bytes**. Applying all three constructions produces
+**2,566,736**, so at most **2,651 bytes** may be added while remaining strictly
+below attention; **2,652** reaches it. With no lever, at most **203,049 bytes**
+may be added while remaining strictly below the ceiling; **203,050** reaches
+it. The RETENTION audit tree is **2,812,093**, already **15,143 bytes** above
+activation; all three constructions would leave it at **2,581,879**, still
+**12,491 above** attention. The inherited roughly-7,000 allowance, the v0.44
+closing size **48,499**, its **9,245** authored-to-close delta, the claim that
+all non-State/non-Changelog bodies were under 1,000, and the K-adjusted
+trajectory have therefore been corrected or withdrawn. The measured v0.44
+closing size is **48,500** and its delta is **9,246**. The pre-final-record
+project-root export passes at **2,817,765 bytes / 158 tracked entries / 2
+retained cycles**. The complete permission-capable local matrix passes **22/22
+jobs**, including Python 3.11.4 **404/404** and embedded golden **11/11**;
+standalone invariant self-test passes **18/18 rules / 130 controls**, and the
+independent permission-capable Python 3.12.13 population passes **404/404**.
+Its first restricted-sandbox diagnostic run is rejected as acceptance evidence:
+it passed **396/404** and the eight failures were exactly blocked `ps` or
+loopback-bind operations; the permission-capable rerun resolved all eight.
+No grant executed, no dependency or production source changed, and no release
+tag, branch, or remote ref moved. No CAPACITY decision gate or stop condition
+fired.
 
 **v0.44 ACTIVATE — ceiling-runway cycle assembled (measured 2026-08-10).**
 The declaration now resolves v0.44, names its runbook and append-only progress
