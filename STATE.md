@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-10 · **Version:** v0.17.10 (core-shell) · **Status:** **v0.44 is active; v0.17.10 and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `414179733ec1b5bc9291c06aca4f06103816bb73` carries the v0.17.10 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9 and v0.17.10 remain unpublished, and v0.17.6 remains local-only. Fresh v0.44 verification passes Python 3.11.4 and 3.12.13 at **404/404** each with the single accepted Starlette deprecation warning non-fatal, the registered self-test at **18/18 rules / 130 controls**, golden at **11/11** with delta zero, and the complete E0 local matrix at **22/22** jobs. The exact v0.17.10 release parent remains Rust warning-clean and exact v0.43 hosted evidence remains **9/9** accepted. R15 is exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, and J are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved. Publication of v0.17.8 reset the divergence epoch to **0**, and the current unpublished distance carries no measured runtime-behavior difference or public-surface movement.
+**As of:** 2026-08-10 · **Version:** v0.17.10 (core-shell) · **Status:** **v0.44 is active; v0.17.10 and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `414179733ec1b5bc9291c06aca4f06103816bb73` carries the v0.17.10 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9 and v0.17.10 remain unpublished, and v0.17.6 remains local-only. Fresh v0.44 verification passes Python 3.11.4 and 3.12.13 at **404/404** each with the single accepted Starlette deprecation warning non-fatal, the registered self-test at **18/18 rules / 130 controls**, golden at **11/11** with delta zero, and the complete E0 local matrix at **22/22** jobs. Exact v0.44 evidence candidate `6ec0b150d02de5c6e6e04856b2f350876aff4844` passes hosted run `31396694517`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The exact v0.17.10 release parent remains Rust warning-clean and exact v0.43 hosted evidence remains **9/9** accepted. R15 is exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, and J are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved. Publication of v0.17.8 reset the divergence epoch to **0**, and the current unpublished distance carries no measured runtime-behavior difference or public-surface movement.
 
 ## Remote witness expectations
 
@@ -16,6 +16,7 @@
 - **Remote witness expected ref:** `refs/heads/codex/v0.41-evidence-5bd8052` = `5bd805214cb72ed694c83e9eec1ce6d17396a69e`
 - **Remote witness expected ref:** `refs/heads/codex/v0.42-evidence-1076316` = `1076316a47271c16cd4260dfdfe231bca1dcb5cd`
 - **Remote witness expected ref:** `refs/heads/codex/v0.43-evidence-3641401` = `3641401499c844ed91f339eec2daa7e13d722808`
+- **Remote witness expected ref:** `refs/heads/codex/v0.44-evidence-6ec0b15` = `6ec0b150d02de5c6e6e04856b2f350876aff4844`
 - **Remote witness absent ref:** `refs/tags/v0.8.0`
 - **Remote witness absent ref:** `refs/tags/v0.8.0^{}`
 - **Remote witness absent ref:** `refs/tags/v0.10.2`
@@ -265,6 +266,63 @@ matrix passes **22/22 jobs**, Python 3.11.4 and 3.12.13 each pass **404/404**,
 embedded golden passes **11/11**, and the separately executed standalone golden
 pipeline passes **11/11** with zero delta. No PUBLISH decision gate or stop
 condition fired; the cycle continues to a local close.
+
+**v0.44 RE-MEASURE — exact candidate passed authenticated hosted verification
+(measured 2026-08-10).** Step 7 will create a release parent, so the conditional
+hosted step ran against exact audited candidate
+`6ec0b150d02de5c6e6e04856b2f350876aff4844`. Before any ref creation,
+`attestation-preflight` accepted the immutable historical **7/7** population
+under every strict flag with required and observed GitHub CLI **2.96.0**; its
+deliberately wrong signer was rejected. A temporary structured absent-ref
+expectation made `cycle-check` read origin and prove
+`refs/heads/codex/v0.44-evidence-6ec0b15` absent while keeping exact
+`main=993813c755e9f759a4ee165954c7a1df984f6b10`. A complete direct pre-push
+snapshot supplied the comparison basis.
+
+One non-force push created exactly that evidence ref at the candidate; it was
+not reused, forced, or retried. GitHub-hosted workflow-dispatch run
+**31396694517**, attempt **1**, targeted the exact ref and SHA and concluded
+`success`. All **9/9** workflow-derived blocking identities passed: core,
+golden, lint, offline MSRV, net MSRV 1.85 refusal, net MSRV 1.86 success, net,
+shell Python 3.11, and shell Python 3.12. Dependency drift was the sole
+report-only skip. The workflow was dispatched once and never retried.
+
+The run persisted **9 receipts / 9 Sigstore bundles**. In a clean detached
+candidate worktree carrying all **3/3** byte-exact ignored protected corpora,
+the direct release-grade verifier accepted **9**, rejected **0**, verified the
+complete single-run matrix, and bound the exact repository, workflow, source
+digest, and source ref. Its largest-corpus exact-cosine p95 remains below the
+existing request anchor at **7.103292 ms / 16.264 ms**. The first exploratory
+verifier invocation pointed at the artifact parent rather than the flattened
+receipt directory, examined zero receipts, and truthfully reported the missing
+nine-identity matrix; it is a disclosed non-measurement and is not counted as
+authenticated evidence.
+
+The first detached Python 3.11 construction carried the protected corpora but
+not a candidate-built `cored`; it passed **403** and skipped the named on-site
+test, and `tools/test_population.py` correctly rejected local **403** against
+hosted **403 + 1 on-site skip**. After building `cored` from the exact candidate,
+permission-capable Python 3.11.4 and 3.12.13 each collected and passed
+**404/404** with no local skips. Each hosted lane collected **404**, passed
+**403**, and skipped only
+`tests/test_deferred_audit.py::test_on_site_production_measurements_match_committed_receipt`
+with its declared protected-corpora/built-core reason and `on_site` marker.
+Both direct repository comparisons derive `equivalent=true`,
+`equivalent_passed=404`, and exactly one allowed hosted skip.
+
+Final direct origin readback differs from the pre-push snapshot by exactly the
+new evidence branch. Remote `main`, every direct release tag, and the absent
+v0.17.6, v0.17.9, and v0.17.10 refs remain unchanged. The structured witness
+reports `verdict=measured`, **34** expected-or-absent refs, one published-audit
+expectation, exact main, and PASS. The clean candidate still reports every
+protected pin and all **3/3** databases matching. The recorded worktree passes
+the complete local matrix **22/22**, including **18/18 rules / 130 controls**,
+Python 3.11.4
+**404/404**, and embedded golden **11/11**; its separately executed Python
+3.12.13 population also passes **404/404**, and standalone golden passes
+**11/11** with zero delta. No publication ref, protected byte, dependency,
+production source, public response value domain, observation, fixture, or
+publisher wire moved. No RE-MEASURE decision gate or stop condition fired.
 
 **v0.43 R-CLOSE — v0.17.10 assembled close (measured 2026-08-05).** DR44
 selects patch **v0.17.10** from dependency-free and installed R15 results of
