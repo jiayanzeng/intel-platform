@@ -90,3 +90,37 @@ Entries are append-only; corrections are new dated entries.
 - stop conditions: none.
 - golden-E2E delta: **0**. The full matrix and standalone post-record run each
   pass **11/11**.
+
+### 2026-08-10 · RETIRE — amendment-input family retired
+
+- owner: Codex
+- runbook: `TASKS-v0.44-EXECUTION.md`
+- commit: 687450dd74474736b708597c4fc5f2754b698b51
+- atomic-retirement acceptance: PASS. The one implementation commit carries
+  the vacated Repomix exclusion, corrected README claim, canonical-ledger dated
+  completion, retention disposition, and executable successor control. The
+  three inputs were untracked and are absent from the boundary worktree; exact
+  post-commit `git status --porcelain` is empty.
+- C38/C39 acceptance: PASS. C38 selects completion because no current tracked
+  file depends on the retired form; only dated State and versioned cycle records
+  retain it. C39 places that disposition in the retirement commit because its
+  falsifier is observable only after removal. Every tracked-file classifier is
+  rerun at the committed state or the immediately following audit worktree.
+- successor-control acceptance: PASS. R18 rejects both planted constructions:
+  a retired basename in README and the vacated family form in Repomix config.
+  R12 independently rejects untracked export entries. The complete registered
+  self-test passes **18/18 rules / 130 controls**.
+- retention acceptance: PASS. Grant H was not issued, so the disposition is
+  `not-granted`; `cycle-check` derives unchanged depth **2** as exactly
+  v0.43–v0.44 with no omitted or non-derived caller.
+- export acceptance: PASS. Exact implementation commit exports **2,805,739
+  bytes / 158 tracked entries / 2 retained cycles**, **236,351 bytes above**
+  attention and with **194,261 bytes / 6.48% / 0.90 high-water cycles** of
+  ceiling runway. Its untracked export population is zero.
+- version and scope acceptance: PASS. `version-check` preserves all five
+  v0.17.10 authorities and derives **3** offline pins, **2** net pins, **24**
+  current floor restatements, and **3** release restatements across **598**
+  tracked files. No dependency, production source, protected byte, fixture,
+  observation, publisher wire, tag, branch, or remote ref moved.
+- stop conditions: none.
+- golden-E2E delta: **0** at **11/11**.
