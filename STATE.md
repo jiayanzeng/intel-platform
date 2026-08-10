@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-10 · **Version:** v0.17.10 (core-shell) · **Status:** **v0.44 is active; v0.17.10 and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `414179733ec1b5bc9291c06aca4f06103816bb73` carries the v0.17.10 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9 and v0.17.10 remain unpublished, and v0.17.6 remains local-only. Fresh v0.44 E0 verification passes Python 3.11.4 and 3.12.13 at **403/403** each with the single accepted Starlette deprecation warning non-fatal, the registered self-test at **17/17 rules / 128 controls**, golden at **11/11** with delta zero, and the complete local matrix at **22/22** jobs. The exact v0.17.10 release parent remains Rust warning-clean and exact v0.43 hosted evidence remains **9/9** accepted. R15 is exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, and J are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved. Publication of v0.17.8 reset the divergence epoch to **0**, and the current unpublished distance carries no measured runtime-behavior difference or public-surface movement.
+**As of:** 2026-08-10 · **Version:** v0.17.10 (core-shell) · **Status:** **v0.44 is active; v0.17.10 and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `414179733ec1b5bc9291c06aca4f06103816bb73` carries the v0.17.10 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9 and v0.17.10 remain unpublished, and v0.17.6 remains local-only. Fresh v0.44 verification passes Python 3.11.4 and 3.12.13 at **403/403** each with the single accepted Starlette deprecation warning non-fatal, the registered self-test at **18/18 rules / 130 controls**, golden at **11/11** with delta zero, and the complete E0 local matrix at **22/22** jobs. The exact v0.17.10 release parent remains Rust warning-clean and exact v0.43 hosted evidence remains **9/9** accepted. R15 is exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, and J are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved. Publication of v0.17.8 reset the divergence epoch to **0**, and the current unpublished distance carries no measured runtime-behavior difference or public-surface movement.
 
 ## Remote witness expectations
 
@@ -136,6 +136,38 @@ clean rebuilds then passed. The assembled E0 full matrix passes **22/22** jobs,
 including both Rust floor pairs, warning-clean default and net graphs, clippy,
 format, protected artifacts, **17/17 rules / 128 controls**, and embedded golden
 at **11/11**. No E0 decision gate or stop condition fired.
+
+**v0.44 RETIRE — amendment-input family retired atomically (measured
+2026-08-10).** The three declared untracked amendment inputs were removed from
+the worktree after the operator preserved external copies. Because they were
+never Git-tracked, the retirement boundary commit carries the complete tracked
+state transition: the family exclusion is removed from Repomix, README no
+longer claims the inputs remain visible, and the canonical ledger no longer
+carries the obsolete trigger. The untracked population is now **zero**.
+
+C38 selects a dated completion rather than successor-trigger restatement. The
+successor condition is stronger and already executable: without the vacated
+family exclusion, any future untracked path under `docs/cycles/` enters
+Repomix and R12 rejects it as an untracked exported entry. New R18 separately
+scans all Git-tracked text for the three retired basenames and the vacated
+family form; only dated State and versioned cycle records are admitted. Both
+planted current constructions — a retired basename in README and restoration
+of the family form in Repomix configuration — fail. The post-retirement suite
+therefore contains **18 rules / 130 executable controls**.
+
+C39 places the ledger completion in the same retirement commit, not activation:
+its falsifier depends on the post-removal tree. The pre-commit post-removal
+`cycle-check`, `version-check`, focused R18 self-test, and project-root export
+all pass; every tracked-file classifier is rerun again at the committed tree.
+The only surviving retired tokens are in the admitted dated-history class; no
+current tracked file depends on the enumerated form.
+
+Grant H was not issued, so Step 2 records `not-granted` and leaves retention at
+the derived depth of **2 cycles**, exactly v0.43–v0.44. The assembled
+post-removal, pre-record export passes at **2,804,360 bytes / 158 tracked entries
+/ 2 retained cycles**. No dependency, production source, protected artifact,
+fixture, observation, publisher wire, tag, branch, or remote ref moved. No
+RETIRE decision gate or stop condition fired.
 
 **v0.43 R-CLOSE — v0.17.10 assembled close (measured 2026-08-05).** DR44
 selects patch **v0.17.10** from dependency-free and installed R15 results of

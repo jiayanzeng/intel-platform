@@ -252,6 +252,12 @@ later cycle without the copy failing a check.
 A refuted entering hypothesis is a finding with a determination attached, not an
 obstacle to route around.
 
+## Deferred completions
+
+| Deferred item | Dated completion |
+|---|---|
+| Amendment-input exclusion is an enumerated prefix list | 2026-08-10 — v0.44 Step 2 retired the three untracked inputs and their family exclusion together. The post-removal untracked population is zero; any successor under `docs/cycles/` enters Repomix and is rejected by `export-check` as untracked. R18 permits only dated State and versioned cycle-record occurrences and rejects planted current references. |
+
 ---
 
 ## 6. The arithmetic, stated once
@@ -696,7 +702,7 @@ authored values are the absent-grant default, not a prediction.
 
 - [x] ACTIVATE
 - [x] E0
-- [ ] RETIRE
+- [x] RETIRE
 - [ ] CAPACITY
 - [ ] ARCHIVE
 - [ ] PUBLISH

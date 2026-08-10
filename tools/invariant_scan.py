@@ -143,6 +143,18 @@ AUTHORIZATION_VALUE = re.compile(
     r"(?i)\bAuthorization[\"']?\s*[:=]\s*[\"']?\s*"
     r"Bearer\s+([A-Za-z0-9._~+/\-=]{24,})"
 )
+RETIRED_AMENDMENT_BASENAMES = (
+    "AMENDMENT-" + "r4-STEP5A-NET-FLOOR-TOOLCHAIN.md",
+    "AMENDMENT-" + "v0.36-A1r2-AUTONOMY-LIFECYCLE.md",
+    "AMENDMENT-" + "v0.36-A2-STEP7-AUDIT-ORDER.md",
+)
+RETIRED_AMENDMENT_FAMILY_PATTERN = (
+    "docs/cycles/AMENDMENT-" + "{r4,v0" + ".36}-*.md"
+)
+DATED_CYCLE_RECORD = re.compile(
+    r"^(?:TASKS|PROGRESS)-v[0-9]+(?:\.[0-9]+)*"
+    r"(?:-EXECUTION)?\.md$"
+)
 SECRET_ASSIGNMENT = re.compile(
     r"(?m)^\s*(?:export\s+)?"
     r"[A-Z][A-Z0-9_]*(?:API_KEY|TOKEN|SECRET|PASSWORD)"
@@ -4407,6 +4419,27 @@ def r17_findings(root: Path) -> list[str]:
     return findings
 
 
+def r18_findings(root: Path) -> list[str]:
+    markers = (*RETIRED_AMENDMENT_BASENAMES, RETIRED_AMENDMENT_FAMILY_PATTERN)
+    findings: list[str] = []
+    for path, source in tracked_texts(root):
+        relative = path.relative_to(root)
+        dated_history = relative == Path("STATE.md") or (
+            relative.parent == Path("docs/cycles")
+            and DATED_CYCLE_RECORD.fullmatch(relative.name) is not None
+        )
+        for marker in markers:
+            for match in re.finditer(re.escape(marker), source):
+                if dated_history:
+                    continue
+                findings.append(
+                    f"{location(root, path, source, match.start())}: retired "
+                    "amendment-input token appears outside the dated-"
+                    "history allowance"
+                )
+    return findings
+
+
 CHECKLIST_CONTROL_MARKERS = {
     "all-unbolded": (
         "Invariant R13 control site: bold and plain checked task boxes."
@@ -5077,6 +5110,7 @@ CHECKS: dict[str, Callable[[Path], list[str]]] = {
     "R15": r15_findings,
     "R16": r16_findings,
     "R17": r17_findings,
+    "R18": r18_findings,
 }
 
 

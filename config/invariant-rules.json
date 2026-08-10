@@ -1584,6 +1584,42 @@
         }
       ],
       "fail_before_note": "invariant-scan: R17 FAIL: a remote mismatch, offline-unavailable, same-cycle audit-order, or historical cross-cycle planted control was not enforced"
+    },
+    {
+      "id": "R18",
+      "claim": "Retired amendment-input basenames and their vacated family exclusion occur only in dated State or cycle records; current tracked sources and configuration cannot name or restore them.",
+      "source": "docs/cycles/TASKS-v0.44-EXECUTION.md Step 2",
+      "scope": "All Git-tracked text. State and versioned TASKS/PROGRESS records under docs/cycles are the dated-history class; every other tracked path is current for this rule. The retired files themselves are absent and the separate R12 export control rejects every untracked exported path.",
+      "fail_before": [
+        {
+          "file": "README.md",
+          "find": "in v0.44. Their family exclusion is gone, so any untracked successor under\n",
+          "replace_with": [
+            "in v0.44.\n",
+            "Retired-control token: AMENDMENT-r4-",
+            "STEP5A-NET-FLOOR-TOOLCHAIN.md\n",
+            "Their family exclusion is gone, so any untracked successor under\n"
+          ],
+          "expected_fail": "retired amendment-input token appears outside the dated-history allowance",
+          "expected_file": "README.md",
+          "expected_anchor": "in v0.44.\nRetired-control token: ",
+          "expected_anchor_line_offset": 1
+        },
+        {
+          "file": "repomix.config.json",
+          "find": "      \"docs/cycles/{TASKS,PROGRESS}-v0.{[0-9],1[0-9],2[0-9],3[0-9],4[0-2]}{.md,.*.md,-*.md}\",\n",
+          "replace_with": [
+            "      \"docs/cycles/{TASKS,PROGRESS}-v0.{[0-9],1[0-9],2[0-9],3[0-9],4[0-2]}{.md,.*.md,-*.md}\",\n",
+            "      \"docs/cycles/AMENDMENT-",
+            "{r4,v0.36}-*.md\",\n"
+          ],
+          "expected_fail": "retired amendment-input token appears outside the dated-history allowance",
+          "expected_file": "repomix.config.json",
+          "expected_anchor": "      \"docs/cycles/{TASKS,PROGRESS}-v0.{[0-9],1[0-9],2[0-9],3[0-9],4[0-2]}{.md,.*.md,-*.md}\",\n",
+          "expected_anchor_line_offset": 1
+        }
+      ],
+      "fail_before_note": "invariant-scan: R18 FAIL: a retired basename or vacated family pattern was accepted outside the dated-history allowance"
     }
   ]
 }

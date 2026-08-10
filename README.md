@@ -40,8 +40,9 @@ shell/core path.
 required to be tracked, pinned raw publisher-response bodies are derived from
 their manifest and byte-preservation class rather than a basename list, and a
 two-governed-growth-cycle attention boundary fires before the fixed export
-ceiling. The three historical untracked amendment inputs remain visible in Git
-status but are excluded as one bounded historical family.
+ceiling. The three historical untracked amendment inputs were retired together
+in v0.44. Their family exclusion is gone, so any untracked successor under
+`docs/cycles/` enters the export and fails its tracked-entry control.
 
 **Fixed-window rollover is now visible.** Each successful non-paged source is
 assessed separately before insertion. A first window, an overlapping window,
