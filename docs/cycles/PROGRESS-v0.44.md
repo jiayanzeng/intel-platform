@@ -147,3 +147,48 @@ Entries are append-only; corrections are new dated entries.
   wire, tag, branch, or remote ref moved.
 - stop conditions: none after correction.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-10 · CAPACITY — exact lever constructions and runway
+
+- owner: Codex
+- runbook: `TASKS-v0.44-EXECUTION.md`
+- commit: 5b40185a7c6edccaf7bdd1ffe938eee2fa62eb63
+- C41 acceptance: PASS. Executed series derivation selects the maximum positive
+  adjacent governed pair, v0.34 **2,527,180 →** v0.35 **2,742,486**, for the
+  unchanged **215,306-byte** denominator and **2,569,388-byte** attention
+  boundary; no later adjacent increase is larger.
+- construction acceptance: PASS. Raw bytes at exact entering tree `d1af2757…`
+  are Grant E **84,896**, Grant H **61,395 + 40,247 = 101,642**, and Grant J
+  **70,541**, totaling **257,079**. The authored J and combined projections
+  were each one terminal-newline byte low and were forward-corrected per DR48.
+- runway-first acceptance: PASS. From entering export **2,836,666**, runway is
+  none **163,334 / 0.76 cycles**; E **248,230 / 1.15**; H **264,976 / 1.23**;
+  J **233,875 / 1.09**; E+H **349,872 / 1.63**; E+J **318,771 / 1.48**; H+J
+  **335,517 / 1.56**; and all three **420,413 / 1.95**. The all-three result is
+  **2,579,587**, still **10,199 bytes above** attention.
+- allowance acceptance: PASS. Exact activation base **2,790,798** minus all
+  raw levers gives **2,533,719**; at most **35,668 bytes** may be added while
+  staying strictly below attention, and **35,669** reaches it. With no lever,
+  at most **209,201 bytes** may be added while staying strictly below the
+  ceiling, and **209,202** reaches it.
+- C42 acceptance: PASS. Each live governed figure carries its dated v0.44
+  construction; the registered stale-cycle mutation rejects unchanged
+  carry-forward. No additional control is needed. Grants E, H, and J remain
+  unissued and no lever executes.
+- retained-boundary acceptance: PASS. Corrective-RETIRE audit tree `52364ce…`
+  is **150,617 raw bytes / 4 paths** with **47,336 bytes** of headroom. Exact
+  implementation commit is **151,813 / 4** with **46,140 bytes** of headroom.
+- export acceptance: PASS. Exact implementation commit exports **2,814,372
+  bytes / 158 tracked entries / 2 retained cycles**, **244,984 bytes above**
+  attention and with **185,628 bytes / 6.19% / 0.86 high-water cycles** of
+  ceiling runway.
+- executable acceptance: PASS. The post-correction complete local matrix passes
+  **22/22 jobs**, including **18/18 rules / 130 controls**, Python 3.11.4
+  **404/404**, clean default/net/MSRV/lint lanes, protected artifacts, and
+  embedded golden **11/11**. Separately executed Python 3.12.13 passes
+  **404/404**. Standalone post-checklist golden passes **11/11**.
+- scope acceptance: PASS. No dependency, runtime source, public response
+  surface, protected byte, fixture, observation, publisher wire, tag, branch,
+  or remote ref moved.
+- stop conditions: none.
+- golden-E2E delta: **0** at **11/11**.
