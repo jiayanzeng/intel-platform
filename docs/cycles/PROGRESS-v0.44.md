@@ -52,3 +52,41 @@ Entries are append-only; corrections are new dated entries.
   Python, and unstaged-control results were disclosed non-measurements; each
   relevant permission-capable or first-committed entry point passed.
 - golden-E2E delta: **0**. The permission-capable run passed **11/11**.
+
+### 2026-08-10 · E0 — entering-state reconstruction
+
+- owner: Codex
+- runbook: `TASKS-v0.44-EXECUTION.md`
+- commit: 3d66b7716fdd3c1ae932d80d960f4566ff97912d
+- hypothesis acceptance: PASS. All **10/10** hypotheses carry executed dated
+  verdicts: H1–H8 and H10 are confirmed; H9 is refuted because two immutable
+  historical runbooks contain four dated-history name references even though
+  the live untracked population is exactly the declared three paths.
+- topology acceptance: PASS. Object reads prove annotated object `ae49b49f…`
+  → closing commit `e2c45459…` → release parent `41417973…`, with entering
+  audit child `d1af2757…` immediate. R17 measures remote main exact, the stated
+  present/absent tags exact, and **46** unpublished first-parent commits. A real
+  detached v0.17.10 checkout passes `cycle-check` and was removed. No ref moved.
+- export acceptance: PASS. Exact entering tree exports **2,836,666 bytes / 158
+  tracked entries / 2 retained cycles**, **267,278 above** attention and with
+  **163,334 bytes / 0.76 high-water cycles** of ceiling runway.
+- byte-attribution acceptance: PASS without residue. The **668-byte** increase
+  over the v0.43 closing export is exactly State **+537** plus v0.43 progress
+  **+131**. The four retained raw files total **190,309 bytes**; each exceeds
+  its Repomix body by one terminal newline. Depth-two activation drops v0.42's
+  **88,667-byte** pair and identifies v0.43's **101,642-byte** pair as Grant H.
+- executable acceptance: PASS. A clean full `./run ci-local` passes **22/22**
+  jobs, including **17/17 rules / 128 controls**, clean default, net, MSRV,
+  clippy, and format lanes. Fresh constrained Python 3.11.4 and 3.12.13
+  environments each pass **403/403** with the accepted warning. An initial
+  concurrent nested-venv rebuild produced no Python 3.12 result; the required
+  sequential clean rebuilds passed.
+- checklist acceptance: PASS at **341 checked / 3 retracted / 332 matched /
+  332 resolved / 9 exemptions**; v0.43 reconciles **8/8** and the ledger has
+  **35** subjects.
+- protected-input acceptance: PASS. The three declared inputs remain untouched
+  and untracked. No dependency, production source, protected byte, fixture,
+  observation, publisher wire, tag, branch, or remote ref moved.
+- stop conditions: none.
+- golden-E2E delta: **0**. The full matrix and standalone post-record run each
+  pass **11/11**.
