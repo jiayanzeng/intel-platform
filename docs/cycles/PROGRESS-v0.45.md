@@ -49,3 +49,51 @@ Entries are append-only; corrections are new dated entries.
   `ci-local` passed every substantive lane and failed only its intentional
   append-only-progress check because this first entry did not yet exist.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · E0 — entering-state reconstruction
+
+- owner: Codex
+- runbook: `TASKS-v0.45-EXECUTION.md`
+- commit: fba64a123674572d4cc857552b04e962934ad90a
+- hypothesis acceptance: PASS. All **11/11** hypotheses carry executed dated
+  verdicts: H1-H8 and H10-H11 are confirmed; H9 is refuted by the exact raw
+  closing blob rather than corrected silently.
+- topology acceptance: PASS. Object reads prove annotated object `dd7c29e…`
+  -> closing commit `26d137d…` -> release parent `b16d09f…`, with entering
+  audit child `06e2c7f…` immediate. Direct origin readback keeps the stated
+  present/absent tags exact and measures **65** first-parent commits beyond
+  remote main. A real detached v0.17.11 checkout passes `cycle-check` and was
+  removed. No ref moved.
+- export acceptance: PASS. Exact entering tree exports **2,854,196 bytes / 158
+  tracked entries / 2 retained cycles**, **284,808 bytes above** attention and
+  with **145,804 bytes / 0.68 high-water cycles** of ceiling runway.
+- byte-attribution acceptance: PASS without residue. The **669-byte** increase
+  over v0.44's closing export is exactly State **+537** plus v0.44 progress
+  **+132**. The retained raw set is **176,419 bytes / 4 paths**, with v0.43 at
+  **101,642** and v0.44 at **74,777**, against the **197,953-byte** boundary.
+- recurring-growth acceptance: PASS without residue. Entering exports moved
+  **+17,530** while the retained-pair transform is **-13,890**, deriving exact
+  non-cycle growth **+31,420**. File bodies contribute **+31,459**, including
+  State **+26,318** and all other changed bodies **+5,141**; generated export
+  metadata contributes **-39**.
+- lever acceptance: PASS. Exact raw entering constructions are Grant E
+  **84,896**, Grant H **74,777**, and Grant J **70,541**, totaling **230,214
+  bytes**. No grant executed.
+- refutation acceptance: PASS. The v0.44 runbook is **39,254 bytes** at
+  activation and **48,500 bytes** at close, so growth is **9,246 bytes**. H9's
+  48,499/9,245 figures omitted one terminal-newline byte.
+- classifier acceptance: PASS. The registry is **18 rules / 130 controls**;
+  the ledger has **34 subjects**; exemptions/retractions are **9/3**; and the
+  pre-v0.45 closed checklist reconciles **348 checked / 339 matched / 339
+  resolved / 9 exemptions**, with v0.44 itself at **8/8**.
+- executable acceptance: PASS. The complete permission-capable local matrix
+  passes **22/22 jobs**, including Python 3.11.4 **404/404** and embedded golden
+  **11/11**. Separately rebuilt constrained Python 3.11.4 and 3.12.13
+  environments each pass **404/404**; standalone registered self-test passes
+  **18/18 rules / 130 controls** and standalone golden passes **11/11**.
+- scope acceptance: PASS. Entering untracked population is empty and exact
+  entering State is **281,216 / 453,741 bytes**. No dependency, production
+  source, protected byte, fixture, observation, publisher wire, tag, branch,
+  or remote ref moved.
+- stop conditions: none.
+- golden-E2E delta: **0** at **11/11**.
