@@ -97,3 +97,38 @@ Entries are append-only; corrections are new dated entries.
   or remote ref moved.
 - stop conditions: none.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · RETENTION — depth disposition and ledger framing
+
+- owner: Codex
+- runbook: `TASKS-v0.45-EXECUTION.md`
+- commit: 728ee139cf58b89bcf69ade7f6efe89a2a5cc7da
+- retention acceptance: PASS. Grant H was not issued, so the measured
+  disposition is `not-granted` and the one authority remains depth **2**.
+  `cycle-check` derives exactly v0.44-v0.45 and verifies the matching exclusion
+  through v0.43; the retained set is **120,924 raw bytes / 4 paths** against the
+  **197,953-byte** boundary, leaving **77,029 bytes**.
+- C47 acceptance: PASS. The inherited runbook-relative sentence was framing
+  prose, not a governed cell, so a dated correction in this cycle's State and
+  progress records is the narrow mechanism. The canonical ledger now describes
+  itself as the table's only live home without adding or completing a subject.
+- identity acceptance: PASS. The complete first-two-column ledger population
+  hashes to SHA-256
+  `5e5f2cade0bf4ae807a62245afaecd0d9cd20b071d286a2f272d76416a6fec71`
+  before and after the correction; all **34/34** subject and trigger cells are
+  byte-identical.
+- post-commit acceptance: PASS. Exact implementation commit `cycle-check`
+  reports depth **2**, `retention_change=not-granted`, **34 subjects**, and the
+  derived raw set; the focused deferral audit passes **48/48**. Exact commit
+  export passes at **2,810,018 bytes / 158 tracked entries / 2 retained
+  cycles**.
+- executable acceptance: PASS. The permission-capable full matrix passes
+  **22/22 jobs**, including **18/18 rules / 130 controls**, Python 3.11.4
+  **404/404**, and embedded golden **11/11**. Independent Python 3.12.13 passes
+  **404/404**. `version-check` and `checklist-audit` also pass.
+- grant acceptance: PASS. Grant H recovers **0 bytes** and leaves its measured
+  **74,777-byte** v0.44 pair unspent. No authority was inferred.
+- scope acceptance: PASS. No dependency, production source, protected byte,
+  fixture, observation, publisher wire, tag, branch, or remote ref moved.
+- stop conditions: none.
+- golden-E2E delta: **0** at **11/11**.
