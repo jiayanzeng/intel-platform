@@ -243,6 +243,29 @@ ref moved. The permission-capable full matrix passes **22/22 jobs**, Python
 3.11.4 and 3.12.13 each pass **404/404**, and embedded golden passes **11/11**.
 No ARCHIVE decision gate or stop condition fired.
 
+**v0.44 PUBLISH — Grant G not granted; v0.17.9 and v0.17.10 remain local
+(measured 2026-08-10).** No operator message through Step 5 contains Grant G's
+exact publication block, so the publication branch is `not-granted`; no partial
+or prior authorization is reused. The unspent publication gap remains remote
+`main=993813c755e9f759a4ee165954c7a1df984f6b10`, **46 first-parent commits**
+behind exact v0.43 audit child `d1af27577a5c77e051df80a3461e8674c87d95e3`,
+with remote `refs/tags/v0.17.9` and `refs/tags/v0.17.10` absent.
+
+Fresh direct `git ls-remote --refs origin` readback confirms that `main` did
+not move; v0.17.7 object `2287b41558e69bb86490df71b6907a2f0eb73310`
+and v0.17.8 object `4a477722df218059097ff648a07379ec5683dd08`
+remain present, while v0.17.6, v0.17.9, and v0.17.10 remain absent. Local
+v0.17.9 object `a7852c55deba9b509c0235dfba38e2a0426c2501` still peels to
+`0382622bbfaeaf7092830460d6432a2eb777b031`; local v0.17.10 object
+`ae49b49fb1160c15a3c83729d2cf6f2236511ff4` still peels to
+`e2c454592e2f76155894f5133a01a191eb92667c`. Permanently withheld local
+v0.17.6 remains absent remotely. No push, force operation, tag creation,
+deletion, movement, or remote ref change occurred. The permission-capable full
+matrix passes **22/22 jobs**, Python 3.11.4 and 3.12.13 each pass **404/404**,
+embedded golden passes **11/11**, and the separately executed standalone golden
+pipeline passes **11/11** with zero delta. No PUBLISH decision gate or stop
+condition fired; the cycle continues to a local close.
+
 **v0.43 R-CLOSE — v0.17.10 assembled close (measured 2026-08-05).** DR44
 selects patch **v0.17.10** from dependency-free and installed R15 results of
 **0 differences across 6 routes / 31 status-media variants / 112 recursive
