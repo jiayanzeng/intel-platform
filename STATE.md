@@ -222,6 +222,27 @@ branch, or remote ref moved. The final post-correction local matrix passes
 **404/404**; the separately executed Python 3.12.13 population also passes
 **404/404**. No CAPACITY decision gate or stop condition fired.
 
+**v0.44 ARCHIVE — Grants E and J not granted; both structural archives remain
+dormant (measured 2026-08-10).** Every operator message through Step 4 was
+checked against the two exact grant blocks. Neither the Grant E State archival
+nor the Grant J Changelog archival text was issued, so each takes the runbook's
+dated `not-granted` branch. Grant E leaves its measured **84,896-byte** region
+unspent; Grant J leaves its measured **70,541-byte** region unspent. Both
+contribute **0 recovered bytes**.
+
+No file was added, moved, or edited under `docs/state-archive/`; its complete
+Git-tracked population remains the same **4 paths**. The protected manifest
+remains **200,440 bytes / 3 artifacts / 339 pins**, SHA-256
+`f59d4520cfaa0190954442856b6bb1ab5576049f16d5b8b816f00f64495fefae`,
+and executed `verify-artifacts` reports every pin and all three protected
+databases matching. The exact pre-disposition CAPACITY audit tree exports
+**2,817,196 bytes / 158 tracked entries / 2 retained cycles**. No structural
+archive byte, manifest pin, Repomix exclusion, section reference, release
+authority, dependency, runtime source, protected byte, tag, branch, or remote
+ref moved. The permission-capable full matrix passes **22/22 jobs**, Python
+3.11.4 and 3.12.13 each pass **404/404**, and embedded golden passes **11/11**.
+No ARCHIVE decision gate or stop condition fired.
+
 **v0.43 R-CLOSE — v0.17.10 assembled close (measured 2026-08-05).** DR44
 selects patch **v0.17.10** from dependency-free and installed R15 results of
 **0 differences across 6 routes / 31 status-media variants / 112 recursive
