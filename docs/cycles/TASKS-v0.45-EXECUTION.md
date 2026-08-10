@@ -698,7 +698,7 @@ authored values are the absent-grant default, not a prediction.
 
 - [x] ACTIVATE
 - [x] E0
-- [ ] RETENTION
+- [x] RETENTION
 - [ ] CAPACITY
 - [ ] ARCHIVE
 - [ ] PUBLISH

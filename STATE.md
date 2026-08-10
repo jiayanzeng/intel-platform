@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-11 · **Version:** v0.17.11 (core-shell) · **Status:** **v0.45 is active; v0.44 and v0.17.11 are closed locally and unpublished, v0.17.10 and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `b16d09fb29c63b5d5b91c867f778dad2bea8754c` carries the v0.17.11 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, and v0.17.11 remain unpublished, and v0.17.6 remains local-only. Exact v0.44 evidence candidate `6ec0b150d02de5c6e6e04856b2f350876aff4844` passes hosted run `31396694517`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The assembled v0.45 E0 tree passes the complete local gate **22/22**, clean Python 3.11.4 and 3.12.13 populations at **404/404** each with the single accepted Starlette warning non-fatal, the registered self-test at **18/18 rules / 130 controls**, and standalone golden at **11/11** with zero delta. Dependency-free plus installed R15 remain exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved through E0. Publication of v0.17.8 reset the divergence epoch to **0**, and the current unpublished distance carries no measured runtime-behavior difference or public-surface movement.
+**As of:** 2026-08-11 · **Version:** v0.17.11 (core-shell) · **Status:** **v0.45 is active; v0.44 and v0.17.11 are closed locally and unpublished, v0.17.10 and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `b16d09fb29c63b5d5b91c867f778dad2bea8754c` carries the v0.17.11 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, and v0.17.11 remain unpublished, and v0.17.6 remains local-only. Exact v0.44 evidence candidate `6ec0b150d02de5c6e6e04856b2f350876aff4844` passes hosted run `31396694517`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The assembled v0.45 RETENTION tree passes the complete local gate **22/22**, Python 3.11.4 and 3.12.13 populations at **404/404** each with the single accepted Starlette warning non-fatal, the registered self-test at **18/18 rules / 130 controls**, and golden at **11/11** with zero delta. Dependency-free plus installed R15 remain exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved through RETENTION. Publication of v0.17.8 reset the divergence epoch to **0**, and the current unpublished distance carries no measured runtime-behavior difference or public-surface movement.
 
 ## Remote witness expectations
 
@@ -158,6 +158,36 @@ standalone golden rerun passes **11/11**. No dependency, production source,
 protected byte, fixture, observation, publisher wire, release tag, branch, or
 remote ref moved during reconstruction. No E0 decision gate or stop condition
 fired.
+
+**v0.45 RETENTION — depth remains derived and ledger framing corrected
+(measured 2026-08-11).** No operator message through Step 2 contains Grant H's
+exact required block. The disposition is therefore `not-granted`, not
+`not-applicable`, and the single `CYCLE_RETENTION_DEPTH` authority remains
+**2**. Executed `cycle-check` derives the retained set as exactly v0.44-v0.45
+and verifies the matching Repomix exclusion through v0.43; no caller supplies
+an omitted or independently restated retained set. At the pre-change audit tree,
+the four retained raw files measure **120,924 bytes** against their **197,953-
+byte** boundary, leaving **77,029 bytes**.
+
+C47 selects a dated correction in this cycle's records. The false sentence was
+framing prose inherited from the migration runbook, not a deferred subject or
+trigger and not an architectural rule. `docs/DEFERRED.md` now says, from the
+perspective of a reader opening the canonical ledger directly, that the ledger
+is the table's only live home and runbooks reference it. The table's complete
+first-two-column population hashes to SHA-256
+`5e5f2cade0bf4ae807a62245afaecd0d9cd20b071d286a2f272d76416a6fec71`
+both before and after the correction: all **34/34** subject and trigger cells
+remain byte-identical. No completion, new subject, trigger rewrite, or new
+architectural decision was needed. Grant H recovers **0 bytes** and leaves its
+measured **74,777-byte** v0.44 pair unspent. No dependency, production source,
+protected byte, fixture, observation, publisher wire, tag, branch, or remote ref
+moved. Focused deferral audit passes **48/48** tests; `version-check`,
+`checklist-audit`, `cycle-check`, and the project-root export all pass, with the
+pre-final-record export at **2,809,534 bytes / 158 tracked entries / 2 retained
+cycles**. The complete permission-capable matrix passes **22/22 jobs**, including
+the registered **18/18-rule / 130-control** self-test, Python 3.11.4 **404/404**,
+and embedded golden **11/11**. The independent Python 3.12.13 population also
+passes **404/404**. No RETENTION decision gate or stop condition fired.
 
 **v0.44 ACTIVATE — ceiling-runway cycle assembled (measured 2026-08-10).**
 The declaration now resolves v0.44, names its runbook and append-only progress

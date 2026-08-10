@@ -13,10 +13,11 @@ new recorded architectural decision.
 
 The full carry-forward population with every trigger unchanged; the
 `Second STATE.md archival` clause is the text the predicate registry derives.
-**Per DR40 this is the last runbook to reproduce this table** — Step 2 relocated
-it to its canonical home and later cycles reference it. Each observation below
-is a dated v0.45 activation measurement; later steps replace it when a newer
-measurement becomes available.
+Per DR40, this canonical ledger is the table's only live home; cycle runbooks
+reference it without reproducing it. v0.45 Step 2 corrected the inherited
+runbook-relative framing on 2026-08-11 without changing any subject or trigger
+cell. Each observation below is a dated v0.45 activation measurement; later
+steps replace it when a newer measurement becomes available.
 
 | Deferred item | Unchanged trigger | Measured observation (cycle-identified) | v0.45 action |
 |---|---|---|---|
