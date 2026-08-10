@@ -428,6 +428,14 @@ entry. No publication beyond the standing evidence ref occurred.
 - **Publication observation remote:** `origin`
 - **Publication observation tag ref:** `absent`
 
+**v0.45 cycle-ending review-export audit (measured 2026-08-11).** Exact tagged
+closing tree `1d7ca3ab7cf36d32a8cf46024de11eccaf62235b` produces a project-root
+export of **2,855,343 bytes**, **+15,095 bytes** from the governed
+release-parent figure of **2,840,248**. The immediate audit child records that
+measured delta without treating it as a newer governed value. Local annotated
+object `eb37226509abf3832fa3d29828c23fc9687d64e6` peels exactly to the closing
+tree. No release ref was pushed and this record makes no post-push claim.
+
 **v0.45 R-CLOSE release-parent preparation (measured 2026-08-11).** DR57
 selects patch **v0.17.12**. Dependency-free and installed R15 derivations are
 exact at **0 differences across 6 routes / 31 status-media response variants /

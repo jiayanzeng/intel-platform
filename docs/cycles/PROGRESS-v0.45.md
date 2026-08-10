@@ -397,3 +397,5 @@ Entries are append-only; corrections are new dated entries.
   pass.
 - golden-E2E delta: **0**. Embedded and standalone exact release-parent golden
   each pass **11/11**.
+
+- cycle-ending review-export audit: closing_tree=`1d7ca3ab7cf36d32a8cf46024de11eccaf62235b`; bytes=`2855343`; audit_delta=`+15095`
