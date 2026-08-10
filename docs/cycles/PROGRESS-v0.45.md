@@ -311,3 +311,89 @@ Entries are append-only; corrections are new dated entries.
 - stop conditions: none. No artifact was rejected; the unsigned first dispatch
   was excluded before verification rather than misclassified as evidence.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · R-CLOSE — v0.17.12 unpublished-local tagged close
+
+- owner: Codex
+- runbook: `TASKS-v0.45-EXECUTION.md`
+- commit: f1d2e674114b360ce1e1820619c939d7da603b1c
+- result: PASS at the assembled release-parent boundary. DR57 selects patch
+  **v0.17.12** because the cycle changes governing records, release
+  authorities, canonical-ledger framing, capacity measurements, and evidence
+  authentication but no production runtime behavior, dependency, publisher
+  configuration, protected byte, entitlement/licensing outcome, route,
+  response field/type, or serialized `/v1/*` value-domain value.
+- domain acceptance: PASS. Dependency-free and installed R15 checks report
+  **0 differences across 6 routes / 31 status-media variants / 112 field
+  occurrences**. Neither minor-version clause fires.
+- version acceptance: PASS. `version-check` derives **0.17.12** from all five
+  executable authorities, with **3** offline pins, **22** offline-floor
+  restatements, **2** net-floor restatements, and **3** release restatements
+  across **600** tracked files.
+- evidence acceptance: PASS. Exact pre-version candidate
+  `b92e4d09ccc6fb417e82fdddc78536a6f2178491` and hosted run **31427624849**,
+  attempt 1, pass **9/9** blocking identities and persist **9 receipts / 9
+  Sigstore bundles**, accepted **9 / rejected 0** by the release-grade verifier
+  under GitHub CLI **2.96.0**. Exact release parent
+  `f1d2e674114b360ce1e1820619c939d7da603b1c` passes the full local gate
+  **22/22**; Python 3.11.4 and 3.12.13 each pass **404/404**. Both hosted
+  comparisons derive equivalent **404**-test populations from hosted **403
+  passed + 1** named, reasoned, `on_site` skip. Run 31427057934 is excluded
+  because it produced no bundles.
+- governed review-export measurement: tree=`f1d2e674114b360ce1e1820619c939d7da603b1c`; bytes=`2840248`
+- governed-export acceptance: PASS. The permission-capable project-root entry
+  point produces **158 derived / 158 exported / 2,840,248 bytes / 2 retained
+  cycles**, retaining v0.44-v0.45. Projected breach leads: from the exact
+  release-parent base the **31,420–92,211-byte** band reaches the ceiling in
+  **v0.47–v0.51**, or **v0.50–v0.58** from the all-three base. Current ceiling
+  runway is **159,752 bytes / 5.33% / 0.74 high-water cycles** and attention
+  distance is **+270,860 bytes**.
+- recovery attribution: PASS. Grants E, H, and J were not issued. Their exact
+  raw levers are **84,896**, cycle-relative **74,777**, and **70,541 bytes**,
+  totaling **230,214**. Together they produce **2,610,034 bytes**, still
+  **40,646 bytes above** attention while leaving **389,966 bytes / 13.00% /
+  1.81 cycles** below the ceiling. None executed.
+- artifact-boundary acceptance: PASS. Assembled State is **309,728 / 453,741
+  bytes**. The manifest remains **200,440 / 1,048,576 bytes**; the latest timed
+  pair matches **3/3 artifacts / 339 pins** in **0.09 s / 0.09 s real**.
+- cycle-document acceptance: PASS. The retained set is **146,771 raw bytes / 4
+  paths** against **197,953 bytes**, leaving **51,182 bytes**. The closing
+  v0.45 pair is **71,994 raw bytes**, a **2,783-byte decrease** from v0.44's
+  **74,777-byte raw** pair. The runbook grows **7,134 bytes** from its
+  **39,846-byte** activation blob.
+- pre-tag control acceptance: PASS at the assembled worktree. Direct local
+  v0.17.12 resolution returned absent; `cycle-check` reported
+  `local-tag-reconciliation=pre-tag`,
+  `tag-independent-assertions=verified`, and exact release parent
+  `f1d2e674114b360ce1e1820619c939d7da603b1c` before any tag existed.
+- post-tag control at the assembled worktree: not applicable. Local v0.17.12
+  resolution is absent at this pre-tag boundary, so no post-tag PASS or tag
+  object is claimed in the closing tree.
+- deferral acceptance: PASS. All **34/34** canonical ledger rows carry their
+  latest dated v0.45 close observations. Attention and retained-set
+  dispositions are recorded against executable measurements; no live subject
+  or trigger moved.
+- invariant acceptance: PASS. The exact release-parent gate passes **22/22**,
+  registered suite passes **18/18 rules / 130 controls**, both Rust floor pairs
+  behave as specified, and all protected bytes match.
+- divergence acceptance: PASS. Published v0.17.8 reset the epoch at exact
+  remote main. The release parent is its **82-first-parent-commit descendant**
+  and carries no measured runtime-behavior or public-surface difference, so no
+  count starts and neither trigger fires.
+- publication acceptance: PASS at the pre-tag boundary. Executed readback keeps
+  `main=993813c755e9f759a4ee165954c7a1df984f6b10`, the v0.45 evidence ref exact,
+  published tags exact, and v0.17.6 plus v0.17.9-v0.17.12 absent. No
+  publication, main movement, tag movement, deletion, or force operation
+  occurred.
+- checklist acceptance: PASS at the assembled worktree: **356 checked / 3
+  retracted / 347 matched / 347 commits resolved / 9 exemptions**; v0.45 is
+  nonempty at **8 checked / 8 matched / 8 resolved**.
+- scope acceptance: PASS. Only declared release authorities and active
+  State/runbook/progress/Architecture/canonical-ledger records move at R-CLOSE.
+  No dependency graph, protected byte, fixture, observation, closed-cycle
+  document, publisher request, workflow, or unauthorized remote ref moves.
+- stop conditions: none. The unsigned first dispatch is disclosed and excluded;
+  all accepted local, hosted, artifact, capacity, lifecycle, and scope gates
+  pass.
+- golden-E2E delta: **0**. Embedded and standalone exact release-parent golden
+  each pass **11/11**.

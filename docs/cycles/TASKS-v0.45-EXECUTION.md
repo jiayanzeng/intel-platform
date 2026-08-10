@@ -642,6 +642,100 @@ state exactly what Step 5 established.
 
 ---
 
+## Cycle closing record
+
+- **Cycle closed:** 2026-08-11
+- **Release disposition:** release (as of 2026-08-11)
+- **Release:** `v0.17.12`
+- **Release commit:** `f1d2e674114b360ce1e1820619c939d7da603b1c`
+- **Evidence candidate:** `b92e4d09ccc6fb417e82fdddc78536a6f2178491`
+- **Candidate hosted run:** `31427624849` attempt 1
+- **Disposition reason:** DR57 selects patch v0.17.12. The cycle corrects
+  canonical-ledger framing, measures review-export trajectory and dormant
+  levers, authenticates exact hosted evidence, and changes governing records
+  and release authorities only. R15 derives **0 differences across 6 routes /
+  31 status-media variants / 112 field occurrences**; no production runtime
+  behavior, dependency, publisher configuration, protected byte,
+  entitlement/licensing outcome, public route, response field/type, or
+  serialized `/v1/*` value-domain value moved. Neither minor clause fires.
+- **Release identity:** `version-check` derives 0.17.12 from all five executable
+  authorities and reports **3** offline pins, **22** offline-floor
+  restatements, **2** net-floor restatements, and **3** release restatements
+  across **600** tracked files. The untagged release parent is this closing
+  record's immediate parent. This tree contains no tag-object field.
+- **Anchored evidence:** exact candidate `b92e4d09c…` and hosted run 31427624849
+  pass **9/9** blocking identities and persist **9 receipts / 9 Sigstore
+  bundles**, accepted **9 / rejected 0** by the release-grade verifier under
+  GitHub CLI **2.96.0**. The later version-only release parent passes **22/22**
+  local identities; Python 3.11.4 and 3.12.13 each pass **404/404**, registered
+  self-test passes **18/18 rules / 130 controls**, and embedded plus standalone
+  golden pass **11/11**. Both hosted population comparisons derive equivalent
+  **404** tests from local **404/404** and hosted **403 passed + 1** named,
+  reasoned, `on_site` skip. Run 31427057934 is excluded because its false
+  evidence input produced no bundles.
+- **Pre-tag gate verdict:** PASS at the assembled closing worktree. Direct local
+  v0.17.12 resolution returned absent; `cycle-check` reported
+  `local-tag-reconciliation=pre-tag`,
+  `tag-independent-assertions=verified`, and exact release parent
+  `f1d2e674114b360ce1e1820619c939d7da603b1c` before any tag existed.
+- **Post-tag control at the assembled worktree:** not applicable. Local
+  v0.17.12 resolution is absent at this pre-tag boundary, so no post-tag PASS or
+  tag object is claimed in the closing tree.
+- **Governed review-export measurement:** exact release parent exports
+  **2,840,248 bytes / 158 tracked entries / 2 retained cycles**, retaining
+  v0.44-v0.45. Projected breach leads: the measured **31,420–92,211-byte**
+  non-cycle band reaches the ceiling in **v0.47–v0.51 without a lever** and
+  **v0.50–v0.58** from the all-three base. Current runway is **159,752 bytes /
+  5.33% / 0.74 high-water cycles** and the export is **270,860 bytes above**
+  attention.
+- **Recovery attribution:** Grants E, H, and J were not issued. Their exact raw
+  constructions are **84,896**, cycle-relative **74,777**, and **70,541
+  bytes**, totaling **230,214**. Applying all three produces **2,610,034
+  bytes**, still **40,646 bytes above** attention; none executed.
+- **Artifact-boundary acceptance:** assembled State is **309,728 / 453,741
+  bytes**. The manifest remains **200,440 / 1,048,576 bytes**; the latest timed
+  pair matches **3/3 artifacts / 339 pins** in **0.09 s / 0.09 s real**.
+- **Cycle-document acceptance:** the retained set is **146,771 raw bytes / 4
+  paths** against **197,953 bytes**, leaving **51,182 bytes**. The closing
+  v0.45 pair is **71,994 raw bytes**, a **2,783-byte decrease** from v0.44's
+  **74,777-byte** raw pair. This runbook is **7,134 bytes** above its
+  **39,846-byte** activation blob.
+- **Deferral acceptance:** PASS. All **34/34** canonical ledger rows carry their
+  latest dated v0.45 close observations. Attention and retained-set
+  dispositions are bound to executable measurements; no live subject or
+  trigger moved.
+- **Divergence acceptance:** PASS. Published v0.17.8 reset the epoch at exact
+  remote main. The release parent is its **82-first-parent-commit descendant**
+  and carries no measured runtime-behavior or public-surface difference, so no
+  count starts and neither trigger fires.
+- **Publication acceptance:** PASS at the pre-tag boundary. Executed readback
+  keeps `main=993813c755e9f759a4ee165954c7a1df984f6b10`, the v0.45 evidence ref
+  exact, published tags exact, and v0.17.6 plus v0.17.9-v0.17.12 absent. Grant G
+  was not issued; no publication, main movement, tag movement, deletion, or
+  force operation occurred.
+- **Checklist acceptance:** PASS at the assembled worktree: **356 checked / 3
+  retracted / 347 matched / 347 commits resolved / 9 exemptions**; v0.45 is
+  nonempty at **8 checked / 8 matched / 8 resolved**.
+- **Scope acceptance:** PASS. Only declared release authorities and active
+  State/runbook/progress/Architecture/canonical-ledger records move at R-CLOSE.
+  No dependency graph, protected byte, fixture, observation, closed-cycle
+  document, publisher request, workflow, or unauthorized remote ref moves.
+- **Stop conditions:** none. The unsigned first dispatch is disclosed and
+  excluded; every accepted local, hosted, artifact, capacity, lifecycle, and
+  scope gate passes.
+- **Golden-E2E delta:** **0**. Embedded and standalone exact release-parent
+  golden each pass **11/11**.
+- **v0.46 findings:** the no-lever ceiling trajectory is v0.47-v0.51 and the
+  all-three trajectory v0.50-v0.58; the full E/H/J set still misses attention
+  by **40,646 bytes**; all five grants remain unissued; four grant-eligible
+  local releases stand behind the publication gate after this close, with
+  v0.17.6 separately permanently withheld; the release parent is **82 commits**
+  beyond published main; Rust-floor registries, declared-scope sufficiency,
+  retained-set capacity, and the fixed review-export ceiling remain live
+  findings rather than proposed criteria.
+
+---
+
 ## Governed artifact byte-boundary authority
 
 - governed artifact byte boundary: path=`STATE.md`; bytes=`453741`
@@ -718,7 +812,7 @@ authored values are the absent-grant default, not a prediction.
 - [x] ARCHIVE
 - [x] PUBLISH
 - [x] RE-MEASURE
-- [ ] R-CLOSE
+- [x] R-CLOSE
 
 *Box ids match the `PROGRESS-v0.45.md` entry ids exactly.*
 
