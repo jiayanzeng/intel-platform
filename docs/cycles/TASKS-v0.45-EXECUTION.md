@@ -716,7 +716,7 @@ authored values are the absent-grant default, not a prediction.
 - [x] RETENTION
 - [x] CAPACITY
 - [x] ARCHIVE
-- [ ] PUBLISH
+- [x] PUBLISH
 - [ ] RE-MEASURE
 - [ ] R-CLOSE
 
