@@ -217,3 +217,43 @@ Entries are append-only; corrections are new dated entries.
   moved.
 - stop conditions: none.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · PUBLISH — Grant G not granted
+
+- owner: Codex
+- runbook: `TASKS-v0.45-EXECUTION.md`
+- commit: cb944169b592c3c9d01559a83d3a09f6fb1e18fa
+- grant acceptance: PASS. No operator message through Step 5 contains Grant
+  G's exact block, so publication is `not-granted`; no earlier, partial, or
+  inferred authority was reused.
+- remote-readback acceptance: PASS. Fresh complete `git ls-remote --refs
+  origin` keeps `main=993813c755e9f759a4ee165954c7a1df984f6b10`,
+  **67 first-parent commits** behind exact v0.44 audit child
+  `06e2c7f118347d08984be66b409176d3799a6a1a`. Remote v0.17.7 object
+  `2287b41558e69bb86490df71b6907a2f0eb73310` and v0.17.8 object
+  `4a477722df218059097ff648a07379ec5683dd08` remain present; v0.17.6,
+  v0.17.9, v0.17.10, and v0.17.11 remain absent.
+- local-identity acceptance: PASS. The **three** grant-eligible local tags
+  v0.17.9, v0.17.10, and v0.17.11 retain annotated objects
+  `a7852c55deba9b509c0235dfba38e2a0426c2501`,
+  `ae49b49fb1160c15a3c83729d2cf6f2236511ff4`, and
+  `dd7c29e4bee413291740fb3bb24e044a0886e7f5`, peeling respectively to
+  `0382622bbfaeaf7092830460d6432a2eb777b031`,
+  `e2c454592e2f76155894f5133a01a191eb92667c`, and
+  `26d137d45e2183cd90b126a0a58b96623f4bef2f`. Permanently withheld v0.17.6
+  remains a separate fourth remote-absent local tag and outside the
+  publishable set. No ref moved.
+- export acceptance: PASS. Exact implementation commit exports **2,827,590
+  bytes / 158 tracked entries / 2 retained cycles**, **258,202 bytes above**
+  attention and with **172,410 bytes / 5.75% / 0.80 high-water cycles** of
+  ceiling runway. Its retained cycle documents are **129,294 raw bytes / 4
+  paths**, leaving **68,659 bytes** to their boundary.
+- executable acceptance: PASS. The complete permission-capable local matrix
+  passes **22/22 jobs**, including **18/18 rules / 130 controls**, Python 3.11.4
+  **404/404**, and embedded golden **11/11**. A separately captured Python
+  3.12.13 run passes **404/404**, and standalone golden passes **11/11**.
+- scope acceptance: PASS. No release authority, dependency, production source,
+  public response surface, protected byte, observation, fixture, publisher
+  wire, local tag, branch, or remote ref moved.
+- stop conditions: none; the cycle continues to a local close.
+- golden-E2E delta: **0** at **11/11**.
