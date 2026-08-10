@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-11 · **Version:** v0.17.11 (core-shell) · **Status:** **v0.45 is active; v0.44 and v0.17.11 are closed locally and unpublished, v0.17.10 and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `b16d09fb29c63b5d5b91c867f778dad2bea8754c` carries the v0.17.11 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, and v0.17.11 remain unpublished, and v0.17.6 remains local-only. Exact v0.44 evidence candidate `6ec0b150d02de5c6e6e04856b2f350876aff4844` passes hosted run `31396694517`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The assembled v0.45 CAPACITY tree passes the complete local gate **22/22**, Python 3.11.4 and 3.12.13 populations at **404/404** each with the single accepted Starlette warning non-fatal, the registered self-test at **18/18 rules / 130 controls**, and golden at **11/11** with zero delta. Dependency-free plus installed R15 remain exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved through CAPACITY. Publication of v0.17.8 reset the divergence epoch to **0**, and the current unpublished distance carries no measured runtime-behavior difference or public-surface movement.
+**As of:** 2026-08-11 · **Version:** v0.17.11 (core-shell) · **Status:** **v0.45 is active; v0.44 and v0.17.11 are closed locally and unpublished, v0.17.10 and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `b16d09fb29c63b5d5b91c867f778dad2bea8754c` carries the v0.17.11 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, and v0.17.11 remain unpublished, and v0.17.6 remains local-only. Exact v0.44 evidence candidate `6ec0b150d02de5c6e6e04856b2f350876aff4844` passes hosted run `31396694517`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The assembled v0.45 ARCHIVE tree passes the complete local gate **22/22**, Python 3.11.4 and 3.12.13 populations at **404/404** each with the single accepted Starlette warning non-fatal, the registered self-test at **18/18 rules / 130 controls**, and golden at **11/11** with zero delta. Dependency-free plus installed R15 remain exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved through ARCHIVE. Publication of v0.17.8 reset the divergence epoch to **0**, and the current unpublished distance carries no measured runtime-behavior difference or public-surface movement.
 
 ## Remote witness expectations
 
@@ -245,6 +245,30 @@ loopback-bind operations; the permission-capable rerun resolved all eight.
 No grant executed, no dependency or production source changed, and no release
 tag, branch, or remote ref moved. No CAPACITY decision gate or stop condition
 fired.
+
+**v0.45 ARCHIVE — all three archive grants not granted (measured
+2026-08-11).** No operator message through Step 4 contains the exact Grant E,
+Grant J, or Grant K authorization block. Each disposition is therefore
+`not-granted`: Grant E leaves its measured **84,896-byte** State region
+unspent; Grant J leaves its measured **70,541-byte** Changelog region unspent;
+and Grant K leaves the latest observed **26,318 bytes per cycle** of State
+growth unoffset. The K quantity is a measured recurring component, not a
+selected archive region: because K was not issued, C46 was not invoked, no
+standing depth was chosen, and **0 bytes** were authorized or moved. The two
+one-time unspent constructions total **155,437 bytes**.
+
+No `docs/state-archive/` byte, source document region, structural manifest pin,
+Repomix exclusion, or section reference changed. The protected manifest remains
+schema 2 at **3 artifacts / 339 pins**, and `version-check` continues to derive
+release **0.17.11** from all five authorities. The pre-checkbox full local
+matrix passes **22/22**, including **18/18 rules / 130 controls**, Python 3.11 at
+**404/404**, and its embedded golden at **11/11**; the independent Python 3.12
+lane also passes **404/404**. The first premature checked-box matrix stopped
+only at the required missing progress entry and is not acceptance evidence; the
+complete pre-checkbox rerun is green. No grant text was recorded as issued
+because no grant text was received. No dependency, production source, protected
+byte, fixture, observation, publisher wire, release tag, branch, or remote ref
+moved. No ARCHIVE decision gate or stop condition fired.
 
 **v0.44 ACTIVATE — ceiling-runway cycle assembled (measured 2026-08-10).**
 The declaration now resolves v0.44, names its runbook and append-only progress
