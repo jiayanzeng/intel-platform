@@ -38,9 +38,9 @@ Priority is blast radius, not effort.
 
 | # | Priority | Finding |
 |---|---|---|
-| F1 | **blocking-risk** | The entering export leaves **163,334 bytes / 0.76 high-water cycles** below the 3,000,000-byte ceiling. Activation's retention shift restores it to roughly **0.99** cycles. If this cycle grows the way v0.43 did and no grant is issued, v0.45 enters at about **0.35** cycles. The direction, not the level, is the finding. |
+| F1 | **blocking-risk** | The entering export leaves **163,334 bytes / 0.76 high-water cycles** below the 3,000,000-byte ceiling. The complete activation transform restores it to **209,202 bytes / 0.97 cycles**. If later growth equals v0.43's **104,232 bytes** and no grant is issued, runway falls to **104,970 bytes / 0.49 cycles**. The direction, not the level, is the finding. |
 | F2 | **blocking-risk** | Lever figures carried between cycles are wrong by construction. Grant H's recorded **88,665** was the v0.42 pair. At v0.44 that pair leaves the export at activation with no grant at all, and Grant H instead drops the v0.43 pair — a different and larger quantity. Any cycle that reuses a prior lever figure double-counts. |
-| F3 | **major** | Whether attention clears at close is now decided by this cycle's own growth rather than by lever availability. From the post-activation base, clearing needs about **217,800** bytes and the three archival levers supply about **257,078**, leaving roughly **39,300** for everything v0.44 itself adds. v0.43 added **104,232**. The margin is real and thin. |
+| F3 | **major** | Whether attention clears at close is now decided by this cycle's own growth rather than by lever availability. From the exact post-activation base, the three raw constructions supply **257,079 bytes** and leave a strict **35,668-byte** growth allowance before attention; the next byte fires it. v0.43 added **104,232**. The margin is real and thin. |
 | F4 | **major** | `v0.17.9` and `v0.17.10` are both closed, local, and unpublished; remote `main` trails the entering audit child by 46 first-parent commits. Two closed releases now sit behind one publication gate. |
 | F5 | **major** | Raw repository bytes and Repomix content bytes differ by one terminal newline per file. The v0.42 pair is **88,667** raw against the **88,665** carried in Architecture and the ledger. This is the same artifact v0.43's H7 found on `STATE.md`. Boundaries are measured in raw bytes; content-payload figures must not be carried into them. |
 | F6 | **minor** | The ledger row `Amendment-input exclusion is an enumerated prefix list` states its trigger in terms of the exact pattern this cycle deletes. Removing the pattern without discharging the row leaves a trigger with no subject. |
@@ -273,28 +273,44 @@ pairs. The v0.42 pair leaves with no grant. This runbook enters.
 | Term | Bytes |
 |---|---|
 | entering export | 2,836,666 |
-| v0.42 pair leaves at activation | −88,667 |
-| this runbook enters | ≈+39,200 |
-| post-activation base, before any grant or growth | ≈2,787,200 |
+| complete measured activation transform | −45,868 |
+| exact activation-commit base, before any grant or later growth | 2,790,798 |
 
-That base is **217,800 above attention** and **212,800 below the ceiling**, or
-about **0.99** high-water cycles of runway.
+That base is **221,410 above attention** and **209,202 below the ceiling**, or
+**0.97** high-water cycles of runway. The complete transform is authoritative;
+the retained-set terms alone do not account for every activation record byte.
 
-**The levers, as constructions.** Each figure below is this reviewer's projection
-from the delivered export, not a measurement of the repository. Step 3 measures
-all three.
+**The levers, as constructions.** The figures below are raw repository bytes
+measured at exact entering tree `d1af2757…` on 2026-08-10.
 
-| Grant | Removes | Projected |
+| Grant | Removes | Measured raw bytes |
 |---|---|---|
-| E | `STATE.md` first-v0.38-record to permanent-tail region | ≈84,896 |
-| H | the v0.43 runbook and progress record | ≈101,642 |
-| J | `CHANGELOG.md` from its first `## v0.17.0` heading to end of file | ≈70,540 |
-| E + H + J | | ≈257,078 |
+| E | `STATE.md` first-v0.38-record to permanent-tail region | 84,896 |
+| H | the v0.43 runbook and progress record | 101,642 |
+| J | `CHANGELOG.md` from its first `## v0.17.0` heading to end of file | 70,541 |
+| E + H + J | | 257,079 |
 
-**What that buys.** Clearing attention from the post-activation base needs
-**217,800**. All three levers supply about **257,078**, leaving roughly
-**39,300** for everything this cycle adds after activation — the progress record
-plus growth in `STATE.md`, Architecture, tooling, and tests.
+Runway is stated first per DR47; attention distance is positive while the
+construction remains above the boundary.
+
+| Construction | Ceiling runway (bytes / high-water cycles) | Resulting export | Attention distance |
+|---|---:|---:|---:|
+| none | 163,334 / 0.76 | 2,836,666 | +267,278 |
+| E | 248,230 / 1.15 | 2,751,770 | +182,382 |
+| H | 264,976 / 1.23 | 2,735,024 | +165,636 |
+| J | 233,875 / 1.09 | 2,766,125 | +196,737 |
+| E + H | 349,872 / 1.63 | 2,650,128 | +80,740 |
+| E + J | 318,771 / 1.48 | 2,681,229 | +111,841 |
+| H + J | 335,517 / 1.56 | 2,664,483 | +95,095 |
+| E + H + J | 420,413 / 1.95 | 2,579,587 | +10,199 |
+
+**What that buys.** From the exact activation base, all three raw constructions
+produce **2,533,719 bytes** before later growth. The maximum addition that still
+ends strictly below attention is **35,668 bytes**; **35,669** reaches the
+boundary and fires the trigger. With no lever, the maximum addition that still
+ends strictly below the ceiling is **209,201 bytes**; **209,202** reaches the
+ceiling. These strict allowances cover the progress record plus growth in
+State, Architecture, tooling, and tests.
 
 For reference, v0.43's total growth was **104,232**: only **12,023** of it was
 cycle-document change, and **92,209** was everything else. A cycle that grows
@@ -302,22 +318,26 @@ that way does not clear attention even with all three levers issued.
 
 | This cycle's post-activation growth | No grant | All three |
 |---|---|---|
-| ≈45,000 | 0.78 cycles runway, attention +262,800 | 1.97 cycles runway, attention +5,700 |
-| ≈80,000 | 0.62 cycles runway, attention +297,800 | 1.81 cycles runway, attention +40,700 |
-| ≈137,000 | **0.35 cycles runway**, attention +354,800 | 1.55 cycles runway, attention +97,700 |
+| 45,000 | 0.76 cycles runway, attention +266,410 | 1.96 cycles runway, attention +9,331 |
+| 80,000 | 0.60 cycles runway, attention +301,410 | 1.79 cycles runway, attention +44,331 |
+| 137,000 | **0.34 cycles runway**, attention +358,410 | 1.53 cycles runway, attention +101,331 |
 
 The row that matters is the first column. Without a grant, this cycle ends
-between **0.35 and 0.78** cycles of ceiling runway, and v0.45 would enter worse
-than v0.44 did. With all three, it ends between **1.55 and 1.97**. That is what
-the grants buy; attention clearing is a knife-edge side effect of the best case
-and should not drive the decision.
+between **0.34 and 0.76** cycles of ceiling runway, and v0.45 would enter worse
+than v0.44 did. With all three, it ends between **1.53 and 1.96**. That is what
+the grants buy; attention clearing is a knife-edge side effect of growth below
+the strict **35,668-byte** allowance and should not drive the decision.
 
 Retained cycle documents: boundary **197,953**, v0.43 pair **101,642**. At depth
-2 the v0.44 pair must stay under **96,311**; this runbook is about **39,200** of
-that, leaving about **57,100** for the progress record. At depth 1 the pair must stay under **197,953**.
+2 the v0.44 pair must stay under **96,311**. Exact corrective-RETIRE audit tree
+`52364ce…` is **150,617 bytes / 4 paths**, so the v0.44 pair is **48,975 bytes**
+and leaves **47,336 bytes** to the boundary. At depth 1 the pair would stay under
+**197,953**.
 
-Every figure here is a hypothesis for E0 and Step 3 to confirm or refute against
-the entering tree. None is established by appearing in this document.
+The **215,306-byte** denominator was re-derived by `cycle-check` as the maximum
+positive adjacent governed increase, v0.34 **2,527,180 →** v0.35 **2,742,486**;
+no later adjacent increase exceeds it. The authored Grant J and combined
+projections were each one raw terminal-newline byte low and are corrected above.
 
 ---
 
@@ -703,7 +723,7 @@ authored values are the absent-grant default, not a prediction.
 - [x] ACTIVATE
 - [x] E0
 - [x] RETIRE
-- [ ] CAPACITY
+- [x] CAPACITY
 - [ ] ARCHIVE
 - [ ] PUBLISH
 - [ ] RE-MEASURE

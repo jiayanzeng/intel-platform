@@ -184,6 +184,44 @@ The correction changes only test-control metadata and the measured State
 header; no runtime source, dependency, public surface, protected byte, tag,
 branch, or remote ref moved.
 
+**v0.44 CAPACITY — every lever measured as an entering-tree construction
+(measured 2026-08-10).** C41 is confirmed by the executable series derivation:
+the maximum positive adjacent governed increase remains v0.34 **2,527,180 →**
+v0.35 **2,742,486**, so the denominator is **215,306 bytes** and no later pair
+replaces it. The attention boundary remains **2,569,388**.
+
+Exact entering-tree raw commands measure Grant E's State region at **84,896
+bytes**, Grant H's v0.43 pair at **61,395 + 40,247 = 101,642 bytes**, and Grant
+J's Changelog region at **70,541 bytes**; all three total **257,079**. Runway
+leads the construction report in the active runbook. No lever gives **163,334
+bytes / 0.76 cycles** of runway and an export of **2,836,666**. The single
+levers give E **248,230 / 1.15**, H **264,976 / 1.23**, and J **233,875 / 1.09**
+bytes/cycles of runway. The pairs give E+H **349,872 / 1.63**, E+J **318,771 /
+1.48**, and H+J **335,517 / 1.56**. All three give **420,413 / 1.95** with a
+constructed export of **2,579,587**, still **10,199 bytes above** attention.
+
+The exact activation commit is **2,790,798 bytes**. Applying all raw levers
+there yields **2,533,719**, so v0.44 may add at most **35,668 bytes** and remain
+strictly below attention; **35,669** reaches it. With no lever it may add at most
+**209,201 bytes** and remain strictly below the ceiling; **209,202** reaches it.
+The authored Grant J and combined figures were each one raw terminal-newline
+byte low — well below one percent, but corrected under DR48. No larger
+disagreement exists.
+
+C42 selects a figure with its construction in a measured cell that carries the
+literal v0.44 identity and 2026-08-10 date. Existing trigger-identity controls
+reject the unchanged cell in a later cycle, including the registered stale-cycle
+mutation; a reader cannot silently carry the quantity forward. Both live
+governed rows now carry the measured constructions, not an inherited projection.
+The corrective RETIRE audit tree's retained set is **150,617 raw bytes / 4
+paths**, with the v0.44 pair at **48,975 bytes** and **47,336 bytes** remaining
+to its boundary. No grant was issued, no lever executed, and no dependency,
+production source, protected byte, fixture, observation, publisher wire, tag,
+branch, or remote ref moved. The final post-correction local matrix passes
+**22/22 jobs**, including embedded golden **11/11** and Python 3.11.4
+**404/404**; the separately executed Python 3.12.13 population also passes
+**404/404**. No CAPACITY decision gate or stop condition fired.
+
 **v0.43 R-CLOSE — v0.17.10 assembled close (measured 2026-08-05).** DR44
 selects patch **v0.17.10** from dependency-free and installed R15 results of
 **0 differences across 6 routes / 31 status-media variants / 112 recursive
