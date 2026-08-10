@@ -4,6 +4,31 @@ All notable changes to intel-platform releases are recorded here.
 
 ## Unreleased
 
+## v0.17.12 — 2026-08-11
+
+### Fixed
+
+- Review-export capacity reporting now leads with a falsifiable ceiling-breach
+  trajectory derived from the two measured adjacent non-cycle growth terms.
+- Dormant State, retention, Changelog, and publication levers are measured at
+  the tree where they could execute and recorded as unissued when no grant is
+  present; no authority is inferred from an earlier cycle.
+- The canonical deferred ledger describes itself rather than the runbook that
+  created it, while every subject and trigger cell remains byte-identical.
+- Hosted release evidence is authenticated at the exact v0.45 candidate with a
+  complete nine-job receipt and Sigstore bundle set; an unsigned preliminary
+  dispatch is disclosed and excluded from release evidence.
+
+### Compatibility
+
+- This is a patch release. The changes affect governing records, release
+  evidence, and review-capacity accounting. They do not change production
+  runtime behavior, dependencies, publisher configuration, protected evidence,
+  entitlements, licensing outcomes, or any public route, response field, field
+  type, or serialized `/v1/*` value-domain value. The v0.17.4-baselined domain
+  manifest remains exact at 6 routes, 31 status/media variants, and 112 field
+  occurrences.
+
 ## v0.17.11 — 2026-08-10
 
 ### Fixed
