@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-10 · **Version:** v0.17.10 (core-shell) · **Status:** **v0.44 is active; v0.17.10 and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `414179733ec1b5bc9291c06aca4f06103816bb73` carries the v0.17.10 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9 and v0.17.10 remain unpublished, and v0.17.6 remains local-only. The v0.44 activation tree passes Python 3.11.4 and 3.12.13 at **403/403** each with the single accepted Starlette deprecation warning non-fatal, the registered self-test at **17/17 rules / 128 controls**, and golden at **11/11** with delta zero; its first complete post-commit local matrix still requires the committed activation anchor. The exact v0.17.10 release parent remains Rust warning-clean and exact v0.43 hosted evidence remains **9/9** accepted. R15 is exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, and J are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved. Publication of v0.17.8 reset the divergence epoch to **0**, and the current unpublished distance carries no measured runtime-behavior difference or public-surface movement.
+**As of:** 2026-08-10 · **Version:** v0.17.10 (core-shell) · **Status:** **v0.44 is active; v0.17.10 and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `414179733ec1b5bc9291c06aca4f06103816bb73` carries the v0.17.10 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9 and v0.17.10 remain unpublished, and v0.17.6 remains local-only. Fresh v0.44 E0 verification passes Python 3.11.4 and 3.12.13 at **403/403** each with the single accepted Starlette deprecation warning non-fatal, the registered self-test at **17/17 rules / 128 controls**, golden at **11/11** with delta zero, and the complete local matrix at **22/22** jobs. The exact v0.17.10 release parent remains Rust warning-clean and exact v0.43 hosted evidence remains **9/9** accepted. R15 is exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, and J are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved. Publication of v0.17.8 reset the divergence epoch to **0**, and the current unpublished distance carries no measured runtime-behavior difference or public-surface movement.
 
 ## Remote witness expectations
 
@@ -82,6 +82,60 @@ non-fatal, and standalone golden passes **11/11** with delta zero.
 No dependency, production source, protected byte, observation, fixture,
 publisher wire, entitlement/licensing outcome, release tag, branch, or remote
 ref moved. No activation stop condition fired.
+
+**v0.44 E0 — entering state reconstructed from execution (measured
+2026-08-10).** All ten hypotheses were settled against real repository objects,
+the remote, detached worktrees, and a fresh Repomix payload:
+
+- **H1 confirmed.** Annotated object `ae49b49fb1160c15a3c83729d2cf6f2236511ff4`
+  peels to closing commit `e2c454592e2f76155894f5133a01a191eb92667c`,
+  whose parent is release parent `414179733ec1b5bc9291c06aca4f06103816bb73`;
+  entering HEAD `d1af27577a5c77e051df80a3461e8674c87d95e3` is its immediate audit child.
+- **H2 confirmed.** Executed R17 readback keeps remote
+  `main=993813c755e9f759a4ee165954c7a1df984f6b10`, v0.17.7/v0.17.8 present,
+  v0.17.6/v0.17.9/v0.17.10 absent, and measures the release parent at **46
+  first-parent commits** beyond remote main. No ref moved.
+- **H3 confirmed.** A real detached v0.17.10 worktree passes `cycle-check` as
+  closed v0.43 with verified annotated-tag topology, bound governed export,
+  and measured remote witness; the temporary worktree was removed afterward.
+- **H4 confirmed.** Exact entering tree `d1af2757…` exports **2,836,666 bytes /
+  158 tracked entries / 2 retained cycles**, **267,278 bytes above** attention
+  with **163,334 bytes / 0.76 high-water cycles** of ceiling runway.
+- **H5 confirmed without residue.** The entering export is **668 bytes** above
+  v0.43's **2,835,998-byte** closing-tree audit. The audit child changes only
+  State, **254,361 → 254,898 = +537 bytes**, and v0.43 progress, **40,116 →
+  40,247 = +131 bytes**; **537 + 131 = 668**.
+- **H6 confirmed.** Entering retained raw files are **63,835 + 24,832 =
+  88,667 bytes** for v0.42 and **61,395 + 40,247 = 101,642 bytes** for v0.43,
+  totaling **190,309 bytes / 4 paths** against the **197,953-byte** boundary.
+- **H7 confirmed.** Depth-two activation drops the **88,667-byte** v0.42 pair,
+  retains the **101,642-byte** v0.43 pair, and adds the activation commit's
+  **39,254 + 332 = 39,586-byte** v0.44 pair, yielding **141,228 bytes**.
+  Grant H's construction at this cycle is therefore the v0.43 pair.
+- **H8 confirmed.** The entering Repomix bodies are respectively **63,834,
+  24,831, 61,394, and 40,246 bytes**: exactly one terminal-newline byte below
+  each raw file. The v0.42 content pair is **88,665 bytes**, while its raw pair
+  is **88,667**.
+- **H9 refuted.** Status confirms exactly the three declared amendment inputs
+  and no fourth untracked path, but the tracked historical v0.36 and v0.39
+  runbooks contain **four dated-history line references** to their names.
+  This is recorded rather than erased; Step 2's criterion explicitly preserves
+  dated history.
+- **H10 confirmed.** The registered suite is **17 rules / 128 executable
+  controls**; checklist reconciliation is **341 checked / 3 retracted / 332
+  matched / 332 commits resolved / 9 exemptions**, v0.43 closes at **8/8**,
+  and the canonical ledger contains **35** rows.
+
+No dependency, production source, protected artifact, fixture, observation,
+publisher wire, release tag, branch, or remote ref moved during reconstruction.
+Fresh, constraint-checked Python 3.11.4 and 3.12.13 environments each pass
+**403/403** with the accepted warning. An attempted concurrent rebuild of the
+nested environments lost Python 3.12's `ensurepip` while Python 3.11 was
+clearing their parent and established no test result; the required sequential
+clean rebuilds then passed. The assembled E0 full matrix passes **22/22** jobs,
+including both Rust floor pairs, warning-clean default and net graphs, clippy,
+format, protected artifacts, **17/17 rules / 128 controls**, and embedded golden
+at **11/11**. No E0 decision gate or stop condition fired.
 
 **v0.43 R-CLOSE — v0.17.10 assembled close (measured 2026-08-05).** DR44
 selects patch **v0.17.10** from dependency-free and installed R15 results of

@@ -695,7 +695,7 @@ authored values are the absent-grant default, not a prediction.
 ## Cycle checklist
 
 - [x] ACTIVATE
-- [ ] E0
+- [x] E0
 - [ ] RETIRE
 - [ ] CAPACITY
 - [ ] ARCHIVE
