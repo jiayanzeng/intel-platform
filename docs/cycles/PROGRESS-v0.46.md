@@ -103,3 +103,37 @@ Entries are append-only; corrections are new dated entries.
   permission-capable project-root command passed and supplies the recorded
   figure.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · RETENTION — depth disposition
+
+- owner: Codex
+- runbook: `TASKS-v0.46-EXECUTION.md`
+- commit: b5cfd069e547a40dbbc9c6f22ad8f7c1c77e2456
+- retention acceptance: PASS. Grant H was not issued, so Step 2 records the
+  measured disposition `not-granted` and leaves the single accepted depth at
+  **2** cycles. Grant H recovers **0 bytes** and its entering **72,126-byte**
+  construction remains unspent.
+- derivation acceptance: PASS. `expected_retained_cycle_paths` derives exactly
+  v0.45-v0.46, and `cycle-check` independently verifies the matching Repomix
+  exclusion through v0.44. No omitted, optional, skipped-cycle, restated, or
+  cross-family retained set appeared.
+- boundary acceptance: PASS. The exact committed four-path retained set is
+  **125,593 raw bytes** against the **197,953-byte** boundary, leaving **72,360
+  bytes**. Exact implementation commit export passes at **2,844,772 bytes / 158
+  tracked entries / 2 retained cycles**.
+- ledger acceptance: PASS. Both retention-bearing observations are refreshed
+  from the Step 2 measurement without changing any of the **34/34** subject or
+  trigger cells. The focused permission-capable deferral audit passes **48/48**.
+- executable acceptance: PASS. The permission-capable full matrix passes
+  **22/22 jobs**, including Python 3.11.4 **404/404** and embedded golden
+  **11/11**. Independent Python 3.12.13 passes **404/404**; standalone
+  registered self-test passes **18/18 rules / 130 controls**, and standalone
+  golden passes **11/11**.
+- scope acceptance: PASS. Exact committed State is **320,732 / 453,741 bytes**.
+  No dependency, runtime source, protected byte, fixture, observation,
+  publisher wire, tag, branch, remote ref, retention configuration, or accepted
+  boundary moved.
+- stop conditions: none. The sandbox-confined focused audit could not inspect
+  process topology and was rejected as evidence; its identical
+  permission-capable rerun passed **48/48**.
+- golden-E2E delta: **0** at **11/11**.
