@@ -181,6 +181,29 @@ delta. H5, H7, H8, and H12 are the dated refutations; all other hypotheses are
 confirmed. No hypothesis is unmeasurable, no unexplained byte remains, and no
 E0 stop condition fired.
 
+**v0.49 RETENTION — depth-two disposition (measured 2026-08-12).** No
+operator message contains Grant H's exact authorization block, so the executed
+disposition is `not-granted`, not `not-applicable`; recovery is **0 bytes**.
+The grant construction is identified against active v0.49 before measurement:
+under the accepted depth-two policy it would remove the v0.48 pair, exactly
+**78,383 bytes** at entering tree `d944834a4ce8d9c33eef705dfeb688cc3f69842d`.
+The v0.47 pair is not substituted.
+
+The single executable `CYCLE_RETENTION_DEPTH` authority remains **2**.
+`cycle-check` derives exactly v0.48-v0.49 ending at the active cycle and the
+Repomix exclusion through v0.47; no depth or pattern change is needed. At audit
+commit `8e06ba2600fa22287df5b4002762ba76c88ba4a0` the retained set is
+**132,246 raw bytes / 4 paths** against the unchanged **197,953-byte**
+boundary, leaving **65,707 bytes**. A permission-capable structural
+`audit-deferred` on that exact clean commit completes with **6 deferred / 1
+previously promoted / 0 implemented deferred subsystems** and verifies all
+protected artifacts before and after. Its synthetic `all-seven` negative
+control separately promotes all seven and exits nonzero with `CONTROL FIRED`,
+so the audit remains failure-capable. `cycle-check` reports
+`retention_change=not-granted`; no dependency, production source, protected
+byte, retained path, release ref, or remote ref moved. No RETENTION stop
+condition fired.
+
 **v0.48 ACTIVATE — directional-capacity cycle assembled (measured
 2026-08-11).** The declaration resolves v0.48 and names the new runbook and
 append-only progress record above the permanent contract. Before that
