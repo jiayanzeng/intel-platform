@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-11 · **Version:** v0.17.12 (core-shell) · **Status:** **v0.46 is active; v0.45 and v0.17.12 are closed locally and unpublished, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `f1d2e674114b360ce1e1820619c939d7da603b1c` carries the v0.17.12 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, v0.17.11, and v0.17.12 remain unpublished, and v0.17.6 remains local-only. Exact v0.45 evidence candidate `b92e4d09ccc6fb417e82fdddc78536a6f2178491` passes hosted run `31427624849`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted and **0** artifacts rejected; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The exact v0.17.12 release parent passes the complete local gate **22/22**; the v0.46 ARCHIVE worktree passes the complete local gate **22/22**, independently passes Python 3.12.13 at **404/404** with the single accepted Starlette warning non-fatal, passes the registered self-test at **18/18 rules / 130 controls**, and passes standalone golden at **11/11** with zero delta. Dependency-free plus installed R15 remain exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved during activation. Publication of v0.17.8 reset the divergence epoch to **0**, and the current **82-commit** unpublished distance carries no measured runtime-behavior difference or public-surface movement.
+**As of:** 2026-08-11 · **Version:** v0.17.12 (core-shell) · **Status:** **v0.46 is active; v0.45 and v0.17.12 are closed locally and unpublished, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `f1d2e674114b360ce1e1820619c939d7da603b1c` carries the v0.17.12 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, v0.17.11, and v0.17.12 remain unpublished, and v0.17.6 remains local-only. Exact v0.45 evidence candidate `b92e4d09ccc6fb417e82fdddc78536a6f2178491` passes hosted run `31427624849`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted and **0** artifacts rejected; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The exact v0.17.12 release parent passes the complete local gate **22/22**; the v0.46 PUBLISH worktree passes the complete local gate **22/22**, independently passes Python 3.12.13 at **404/404** with the single accepted Starlette warning non-fatal, passes the registered self-test at **18/18 rules / 130 controls**, and passes standalone golden at **11/11** with zero delta. Dependency-free plus installed R15 remain exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved during activation. Publication of v0.17.8 reset the divergence epoch to **0**, and the current **82-commit** unpublished distance carries no measured runtime-behavior difference or public-surface movement.
 
 ## Remote witness expectations
 
@@ -269,6 +269,41 @@ manifest-verifier flag was rejected as non-evidence before the real `validate`
 and complete verification commands passed. No dependency, runtime source,
 protected byte, fixture, observation, publisher wire, release tag, branch, or
 remote ref moved. No ARCHIVE stop condition fired.
+
+**v0.46 PUBLISH — Grant G not granted; four grant-eligible release tags remain
+local (measured 2026-08-11).** No operator message through Step 5 contains
+Grant G's exact publication block, so the disposition is `not-granted`; no
+earlier, partial, or inferred publication authority was reused. Fresh complete
+`git ls-remote --refs origin` readback confirms remote
+`main=993813c755e9f759a4ee165954c7a1df984f6b10`. Exact entering audit child
+`34be4a91025e42c0aa1380621dd955ecad92cbc5` is its **82-first-parent-commit
+descendant**.
+
+Remote v0.17.7 object `2287b41558e69bb86490df71b6907a2f0eb73310`
+and v0.17.8 object `4a477722df218059097ff648a07379ec5683dd08`
+remain present. Remote v0.17.6, v0.17.9, v0.17.10, v0.17.11, and v0.17.12
+remain absent. Local v0.17.9 object
+`a7852c55deba9b509c0235dfba38e2a0426c2501` peels to
+`0382622bbfaeaf7092830460d6432a2eb777b031`; v0.17.10 object
+`ae49b49fb1160c15a3c83729d2cf6f2236511ff4` peels to
+`e2c454592e2f76155894f5133a01a191eb92667c`; v0.17.11 object
+`dd7c29e4bee413291740fb3bb24e044a0886e7f5` peels to
+`26d137d45e2183cd90b126a0a58b96623f4bef2f`; and v0.17.12 object
+`eb37226509abf3832fa3d29828c23fc9687d64e6` peels to
+`1d7ca3ab7cf36d32a8cf46024de11eccaf62235b`. Those are the **four** release
+tags behind Grant G's publication gate. Local v0.17.6 object
+`66ee2cbbe374b99722bec49b8176571777aaa899` still peels to
+`7c9305f01219412048ec75236f2bf1e61112c178`; it remains separately and
+permanently withheld and outside the publishable set.
+
+The permission-capable full local matrix passes **22/22 jobs**, including
+registered self-test **18/18 rules / 130 controls**, Python 3.11.4 **404/404**,
+and embedded golden **11/11**. Independent Python 3.12.13 passes **404/404**.
+Standalone golden passes **11/11** after a sandbox-confined loopback-bind
+attempt was rejected as non-evidence. R15 remains exact, so the current
+publication-epoch divergence count stays **0**. No push, force operation, tag
+creation, deletion, movement, branch move, or other remote mutation occurred.
+No PUBLISH stop condition fired; the cycle continues to a local close.
 
 **v0.45 ACTIVATE — trajectory-governance cycle assembled (measured
 2026-08-11).** The declaration resolves v0.45 and names the new runbook and
