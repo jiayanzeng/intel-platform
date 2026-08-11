@@ -88,6 +88,75 @@ publisher wire, entitlement/licensing outcome, release tag, branch, or remote
 ref moved. The runbook's H10 release-parent headroom is refuted and retained as
 an E0 finding under C60; no activation stop condition fired.
 
+**v0.47 E0 — entering state reconstructed from execution (measured
+2026-08-11).** Every authored hypothesis was settled at a named tree; no
+figure below is established by its appearance in the runbook.
+
+- **H1 confirmed.** Git object reads prove release parent
+  `505b285d031cd07be6acd06c673d60a3de473813` -> immediate closing child
+  `ad92ba306a1931a30afb74f84ea3f2c7973530b4` <- annotated object
+  `60be86275cd438d9c197e8a8779b21dbb1308c99`; entering audit child
+  `40bfae62cb6531a93b8b490fe1e2acf2cb222952` is the closing commit's
+  immediate child.
+- **H2 confirmed by fresh readback.** Remote
+  `main=993813c755e9f759a4ee165954c7a1df984f6b10`; v0.17.7 and v0.17.8 are
+  present, while v0.17.6 and v0.17.9-v0.17.13 are absent. The entering audit
+  child is exactly **102 first-parent commits** beyond remote main.
+- **H3 confirmed by execution.** A detached exact v0.17.13 checkout passes
+  `cycle-check`; its temporary worktree was then removed.
+- **H4 confirmed.** Project-root `export-check` at exact entering tree
+  `40bfae62cb6531a93b8b490fe1e2acf2cb222952` reports **2,893,514 bytes /
+  158 tracked entries / 2 retained cycles**, leaving **106,486 bytes / 3.55%
+  / 0.49 high-water cycles** below the ceiling and standing **324,126 bytes
+  above** attention.
+- **H5 confirmed without residue.** Closing tree
+  `ad92ba306a1931a30afb74f84ea3f2c7973530b4` to its entering audit child is
+  exactly **+669 export bytes**: `STATE.md` **+537** and
+  `PROGRESS-v0.46.md` **+132**, with no other path changed.
+- **H6 confirmed.** At the entering tree the retained v0.45-v0.46 cycle
+  documents total **153,980 raw bytes / 4 paths** against the unchanged
+  **197,953-byte** boundary: v0.45 is **72,126**, v0.46 is **81,854**, and
+  headroom is **43,973**.
+- **H7 confirmed.** Exact v0.45-audit-child to v0.46-audit-child exports move
+  **+37,502 = +7,077 retained-pair transform + 30,425 non-cycle growth**.
+  The transform is positive for the first measured time.
+- **H8 confirmed.** Entering `STATE.md` is **338,688 / 453,741 bytes** and is
+  **28,423 bytes** larger than at the prior audit child, exactly **93.4%** of
+  the **30,425-byte** non-cycle term; the remainder is **2,002 bytes**.
+- **H9 confirmed.** Raw entering-tree constructions delimit Grant E at
+  **84,896 bytes** (`STATE.md` offsets 209,828-294,724), Grant H at the exact
+  v0.46 pair's **81,854 bytes**, and Grant J at **70,541 bytes** from
+  `CHANGELOG.md` offset 18,468 through EOF, totaling **237,291 bytes**.
+- **H10 partially refuted under C60.** At exact v0.46 release parent
+  `505b285d031cd07be6acd06c673d60a3de473813`, State is **333,988 /
+  453,741 bytes**, leaving **119,753**, not **115,590**. The rejected figure
+  mixed closing-tree State **338,151** with the release-parent stage. Using
+  the release-parent State term **29,049**, no-lever
+  `ceil(119,753 / 29,049) = 5` names entering-tree-over v0.51 and stop-fire
+  **v0.50**; after the exact **84,896-byte** Grant E offset,
+  `ceil(204,649 / 29,049) = 8` names entering-tree-over v0.54 and stop-fire
+  **v0.53**. Thus the byte premise is refuted while both stop-fire labels are
+  independently confirmed under C55.
+- **H11 confirmed.** Outside activation, every measured
+  `git status --porcelain` population is empty. During activation the
+  operator-supplied runbook was the sole initial untracked path; after the
+  progress skeleton was created the set was exactly those two expected paths.
+  No unexpected untracked path appeared.
+- **H12 confirmed.** Executed controls derive **18 rules / 130 fail-before
+  controls / 9 exemptions / 3 retractions / 34 ledger rows**. At the entering
+  state the v0.46 closing checklist reconciles **364 checked / 355 matched /
+  355 commits resolved / 9 exemptions / 3 retractions**.
+
+The full permission-capable entering matrix passes all **21/21 substantive
+jobs**; only the deliberately absent post-implementation progress entry fails
+the final pre-audit job. After clean constrained rebuilds, Python **3.11.4**
+and **3.12.13** each resolve the exact **21-package** set and independently
+pass **404/404** with no skips or failures and the same single accepted
+Starlette warning. The complete registered self-test passes **18/18 rules /
+130 controls** and standalone golden passes **11/11**, delta zero. All other
+H1-H12 constructions match their authored values exactly; H10's stage-mixed
+headroom is the sole refutation. No E0 stop condition fired.
+
 **v0.46 ACTIVATE — two-boundary capacity cycle assembled (measured
 2026-08-11).** The declaration resolves v0.46 and names the new runbook and
 append-only progress record above the permanent operating contract. The single
