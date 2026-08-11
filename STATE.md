@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-11 · **Version:** v0.17.13 (core-shell) · **Status:** **v0.46 and v0.17.13 are closed locally and unpublished; v0.45 and v0.17.12, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `505b285d031cd07be6acd06c673d60a3de473813` carries the v0.17.13 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, v0.17.11, v0.17.12, and v0.17.13 remain unpublished, and v0.17.6 remains local-only. Exact v0.46 evidence candidate `9fe9715f5cec6d23474184a93c0126458403c0eb` passes hosted run `31453296027`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade receipts and attestations accepted and **0** artifacts rejected; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. Exact release parent `505b285d031cd07be6acd06c673d60a3de473813` passes the complete local gate **22/22**, independently passes Python 3.12.13 at **404/404** with the single accepted Starlette warning non-fatal, passes the registered self-test at **18/18 rules / 130 controls**, and passes standalone golden at **11/11** with zero delta. Dependency-free plus installed R15 remain exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**, so DR63 selects patch v0.17.13. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved through R-CLOSE preparation; only the standing-authorized exact candidate evidence branch was added. Publication of v0.17.8 reset the divergence epoch to **0**, and the exact release parent is its **100-first-parent-commit descendant** with no measured runtime-behavior difference or public-surface movement.
+**As of:** 2026-08-11 · **Version:** v0.17.13 (core-shell) · **Status:** **v0.47 is active; v0.46 and v0.17.13 are closed locally and unpublished; v0.45 and v0.17.12, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `505b285d031cd07be6acd06c673d60a3de473813` carries the v0.17.13 authorities and is the immediate parent of its tagged closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, v0.17.11, v0.17.12, and v0.17.13 remain unpublished, and v0.17.6 remains local-only. Exact entering audit child `40bfae62cb6531a93b8b490fe1e2acf2cb222952` is **102 first-parent commits** beyond published `main`. Exact v0.46 evidence candidate `9fe9715f5cec6d23474184a93c0126458403c0eb` remains the latest hosted release-grade evidence at run `31453296027`, attempt **1**, with **9/9** blocking identities and **9/9** receipts and attestations accepted. Fresh activation reconstruction passes the registered self-test at **18/18 rules / 130 controls**, detached v0.17.13 lifecycle reconciliation, protected schema and bytes at **3 artifacts / 339 pins**, and dependency-free plus installed R15 at **6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved during activation.
 
 ## Remote witness expectations
 
@@ -25,6 +25,62 @@
 - **Remote witness absent ref:** `refs/tags/v0.10.2^{}`
 - **Remote witness main relation:** `ancestor-of-head`
 - **Remote witness published audit:** `v0.41` = `absent`
+
+**v0.47 ACTIVATE — capacity-convention correction cycle assembled (measured
+2026-08-11).** The declaration now resolves v0.47 and names the new runbook and
+append-only progress record above the permanent contract. Retention depth
+remains **2** entering because Grant H is unissued; the derived configuration
+advances through v0.45 and retains exactly v0.46–v0.47. All **34/34** canonical
+ledger rows were freshly measured and all **5/5** trigger-bearing Architecture
+rows carry dated v0.47 observations. The registered R18 fail-before anchor was
+advanced with the derived retention pattern so the control still reconstructs
+and fails.
+
+Exact entering HEAD `40bfae62cb6531a93b8b490fe1e2acf2cb222952`
+is the immediate audit child of tagged v0.17.13 closing commit
+`ad92ba306a1931a30afb74f84ea3f2c7973530b4`; annotated object
+`60be86275cd438d9c197e8a8779b21dbb1308c99` peels to that closing
+commit, whose immediate parent is release parent
+`505b285d031cd07be6acd06c673d60a3de473813`. Fresh complete origin
+enumeration keeps `main=993813c755e9f759a4ee165954c7a1df984f6b10`,
+v0.17.7 and v0.17.8 present, and v0.17.6 plus v0.17.9–v0.17.13,
+v0.8.0, and v0.10.2 absent. The entering audit child is its
+**102-first-parent-commit descendant**. No ref moved. A detached exact v0.17.13
+checkout passes `cycle-check` and was removed.
+
+The exact entering tree produces a project-root export of **2,893,514 bytes /
+158 Git-tracked entries / 2 retained cycles**, leaving **106,486 bytes / 3.55%
+/ 0.49 high-water cycles** of ceiling runway and standing **324,126 bytes
+above** attention. Its retained v0.45–v0.46 set is **153,980 raw bytes / 4
+paths**, leaving **43,973 bytes** against the **197,953-byte** boundary. The
+v0.45 pair is **72,126 bytes** and v0.46 pair **81,854**, so the measured
+pair-transform reservoir reversed sign rather than continuing to shrink.
+
+DR65's reviewer-authored correction is itself corrected from execution. The
+live v0.46 **v0.50 / v0.51** pair used the entering-tree-over convention at
+one exact release-parent stage: export **2,877,009** and State **333,988 /
+453,741**, leaving **119,753**. The claimed **115,590** headroom instead uses
+closing-tree State **338,151** beside the release-parent export. Under the
+stop-fire convention the exact release-parent inputs name export **v0.49** and
+State **v0.50** before Step 3 replaces the growth rule. The immutable v0.46
+records are not edited.
+
+The assembled activation tree produces a project-root export of **2,868,687
+bytes / 158 Git-tracked entries / 2 retained cycles**, leaving **131,313 bytes
+/ 4.38% / 0.61 high-water cycles** of ceiling runway and standing **299,299
+bytes above** attention. Its retained v0.46–v0.47 set is **127,383 raw bytes /
+4 paths**, leaving **70,570 bytes** at the unchanged boundary. Exact activation
+State is **341,687 / 453,741 bytes**. The manifest remains **200,440 /
+1,048,576 bytes** at **3 artifacts / 339 pins**; two complete verifications
+take **0.11 s / 0.10 s real**. The exact post-activation local matrix, both
+complete Python populations, and standalone golden are recorded after their
+permission-capable executions below; sandbox-confined pre-activation runs are
+non-evidence.
+
+No dependency, production source, protected byte, observation, fixture,
+publisher wire, entitlement/licensing outcome, release tag, branch, or remote
+ref moved. The runbook's H10 release-parent headroom is refuted and retained as
+an E0 finding under C60; no activation stop condition fired.
 
 **v0.46 ACTIVATE — two-boundary capacity cycle assembled (measured
 2026-08-11).** The declaration resolves v0.46 and names the new runbook and
