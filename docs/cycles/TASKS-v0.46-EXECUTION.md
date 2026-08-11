@@ -832,7 +832,7 @@ depth remains `2` cycles.
 - [x] CAPACITY
 - [x] ARCHIVE
 - [x] PUBLISH
-- [ ] RE-MEASURE
+- [x] RE-MEASURE
 - [ ] R-CLOSE
 
 *Box ids match the `PROGRESS-v0.46.md` entry ids exactly.*

@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-11 · **Version:** v0.17.12 (core-shell) · **Status:** **v0.46 is active; v0.45 and v0.17.12 are closed locally and unpublished, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `f1d2e674114b360ce1e1820619c939d7da603b1c` carries the v0.17.12 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, v0.17.11, and v0.17.12 remain unpublished, and v0.17.6 remains local-only. Exact v0.45 evidence candidate `b92e4d09ccc6fb417e82fdddc78536a6f2178491` passes hosted run `31427624849`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted and **0** artifacts rejected; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The exact v0.17.12 release parent passes the complete local gate **22/22**; the v0.46 PUBLISH worktree passes the complete local gate **22/22**, independently passes Python 3.12.13 at **404/404** with the single accepted Starlette warning non-fatal, passes the registered self-test at **18/18 rules / 130 controls**, and passes standalone golden at **11/11** with zero delta. Dependency-free plus installed R15 remain exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved during activation. Publication of v0.17.8 reset the divergence epoch to **0**, and the current **82-commit** unpublished distance carries no measured runtime-behavior difference or public-surface movement.
+**As of:** 2026-08-11 · **Version:** v0.17.12 (core-shell) · **Status:** **v0.46 is active; v0.45 and v0.17.12 are closed locally and unpublished, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `f1d2e674114b360ce1e1820619c939d7da603b1c` carries the v0.17.12 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, v0.17.11, and v0.17.12 remain unpublished, and v0.17.6 remains local-only. Exact v0.46 evidence candidate `9fe9715f5cec6d23474184a93c0126458403c0eb` passes hosted run `31453296027`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade receipts and attestations accepted and **0** artifacts rejected; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The same candidate passes the complete local gate **22/22**, independently passes Python 3.12.13 at **404/404** with the single accepted Starlette warning non-fatal, passes the registered self-test at **18/18 rules / 130 controls**, and passes standalone golden at **11/11** with zero delta. Dependency-free plus installed R15 remain exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved during activation. Publication of v0.17.8 reset the divergence epoch to **0**, and the current **82-commit** release-parent unpublished distance carries no measured runtime-behavior difference or public-surface movement.
 
 ## Remote witness expectations
 
@@ -18,6 +18,7 @@
 - **Remote witness expected ref:** `refs/heads/codex/v0.43-evidence-3641401` = `3641401499c844ed91f339eec2daa7e13d722808`
 - **Remote witness expected ref:** `refs/heads/codex/v0.44-evidence-6ec0b15` = `6ec0b150d02de5c6e6e04856b2f350876aff4844`
 - **Remote witness expected ref:** `refs/heads/codex/v0.45-evidence-b92e4d0` = `b92e4d09ccc6fb417e82fdddc78536a6f2178491`
+- **Remote witness expected ref:** `refs/heads/codex/v0.46-evidence-9fe9715` = `9fe9715f5cec6d23474184a93c0126458403c0eb`
 - **Remote witness absent ref:** `refs/tags/v0.8.0`
 - **Remote witness absent ref:** `refs/tags/v0.8.0^{}`
 - **Remote witness absent ref:** `refs/tags/v0.10.2`
@@ -309,6 +310,67 @@ child and was rejected as evidence when an exact post-commit endpoint check
 measured **82 / 83 / 84** at release-parent / closing / audit-child stages; this
 record and the active runbook correct the conflation. No PUBLISH stop condition
 fired; the cycle continues to a local close.
+
+**v0.46 RE-MEASURE — exact candidate authenticated at release grade (measured
+2026-08-11).** Step 7 will create a release parent, so the hosted condition
+fires. The evidence candidate was pinned before dispatch as exact clean commit
+`9fe9715f5cec6d23474184a93c0126458403c0eb`, the corrected PUBLISH audit
+child. The attestation preflight used required and observed GitHub CLI
+**2.96.0**, accepted immutable historical run `30726156221` at **7/7** with
+every strict flag, and proved its wrong-signer negative control rejects the
+bundle set.
+
+Immediately before the single non-force evidence push, complete origin
+enumeration showed **66 refs** and the candidate ref absent. Fresh post-push
+enumeration measures **67 refs**: the sole new ref is
+`refs/heads/codex/v0.46-evidence-9fe9715` at the exact pinned candidate.
+Remote `main` remains
+`993813c755e9f759a4ee165954c7a1df984f6b10`; every release tag remains
+exactly as Step 5 measured. The standing evidence-ref authority moved no
+publication ref, and Grant G remains unissued.
+
+Explicit `publish_evidence=true` workflow dispatch `31453296027`, attempt
+**1**, ran on the exact evidence ref and candidate. All **9/9** blocking
+identities pass: core, golden, lint, offline MSRV, net, net MSRV 1.85 refusal,
+net MSRV 1.86 success, and shell Python 3.11 and 3.12. Dependency drift remains
+the configured report-only job and is not counted as blocking. Each blocking
+identity emitted a receipt and Sigstore bundle.
+
+The strict release-grade verifier binds repository
+`jiayanzeng/intel-platform`, workflow `.github/workflows/ci.yml`, source
+digest `9fe9715f5cec6d23474184a93c0126458403c0eb`, and source ref
+`refs/heads/codex/v0.46-evidence-9fe9715`. It accepts **9/9 receipts** and
+**9/9 attestations**, rejects **0**, observes one complete run matrix, and
+records GitHub CLI required/observed **2.96.0**. The executable seven-trigger
+audit completes at **5 deferred / 2 promoted / 0 deferred subsystems
+implemented**; the corrected pgvector evidence measures p95 **7.110291 ms**
+against the protected **16.264 ms** anchor. An earlier verifier invocation at
+the nested artifact-download root measured **0 receipts** because the loader's
+contract is a flat directory; that invocation is explicitly rejected as
+non-evidence. Flattening the disposable download and rerunning the same strict
+entry point produced the accepted population above.
+
+Candidate-local Python 3.11.4 and 3.12.13 each pass **404/404** with no skips
+after the protected corpora and exact candidate-built core are supplied.
+Hosted Python 3.11 and 3.12 each collect **404**, pass **403**, and skip exactly
+`tests/test_deferred_audit.py::test_on_site_production_measurements_match_committed_receipt`.
+That skip carries markers `on_site` and `skipif` and the reason `on-site
+production audit requires protected corpora and built cored`. Two independent
+`tools/test_population.py` executions derive `equivalent=true` and
+`equivalent_passed=404`; no unnamed, unmarked, or unreasoned skip exists.
+
+The exact candidate local matrix passes **22/22**, including Python 3.11.4
+**404/404**, embedded golden **11/11**, all blocking Rust lanes, lint,
+protected artifacts, persisted fingerprints, and the append-only-progress
+check. Independent Python 3.12.13 passes **404/404**. Standalone golden passes
+**11/11** with zero delta, and the registered mutation suite passes **18/18
+rules / 130 controls**. No dependency, production source, protected byte,
+fixture, observation, publisher wire, release tag, or publication ref moved.
+The pre-final-record project-root export passes at **2,870,077 bytes / 158
+tracked entries / 2 retained cycles**, leaving **129,923 bytes / 4.33% / 0.60
+high-water cycles** of ceiling runway while remaining **300,689 bytes above**
+attention. Direct remote-witness `cycle-check` passes at **67 refs**. No
+artifact was rejected and no RE-MEASURE stop condition fired.
 
 **v0.45 ACTIVATE — trajectory-governance cycle assembled (measured
 2026-08-11).** The declaration resolves v0.45 and names the new runbook and
