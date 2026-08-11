@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-12 · **Version:** v0.17.15 (core-shell) · **Status:** **v0.49 is active; v0.48 and v0.17.15 are closed locally and unpublished; v0.47 and v0.17.14, v0.46 and v0.17.13, v0.45 and v0.17.12, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `1b01cb3fc7de6c61758a8bfb75eae4bd89e1ebef` carries the v0.17.15 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9 through v0.17.15 remain unpublished, and v0.17.6 remains local-only. Exact v0.48 evidence candidate `46b5e1961591b476f767554b0289301996a33f93` passes hosted run `31487022672`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade receipts and attestations accepted and **0** rejected; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. Exact release parent `1b01cb3fc7de6c61758a8bfb75eae4bd89e1ebef` passes the complete permission-capable local gate **22/22**, independently passes Python 3.12.13 at **404/404** with the single accepted Starlette warning non-fatal, passes the registered self-test at **18/18 rules / 130 controls**, and passes golden at **11/11** with zero delta. Dependency-free and installed R15 checks report **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**, so DR76 selects patch v0.17.15. Grants E, G, H, J, and K remain unissued; no archive or publication ref moves. The v0.49 KIND worktree passes all **22/22** permission-capable local jobs with Python 3.11.4 at **405/405**, the registered self-test at **19/19 rules / 131 controls**, and golden at **11/11** with zero delta. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved through KIND.
+**As of:** 2026-08-12 · **Version:** v0.17.15 (core-shell) · **Status:** **v0.49 is active; v0.48 and v0.17.15 are closed locally and unpublished; v0.47 and v0.17.14, v0.46 and v0.17.13, v0.45 and v0.17.12, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `1b01cb3fc7de6c61758a8bfb75eae4bd89e1ebef` carries the v0.17.15 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9 through v0.17.15 remain unpublished, and v0.17.6 remains local-only. Exact v0.49 evidence candidate `1ba96f97d67a854c828783bc82c587c8b4a55c94` passes hosted run `31523049691`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade receipts and attestations accepted and **0** rejected; both repository-computed shell comparisons derive **405** equivalent tests from local **405/405** and hosted **404 passed + 1** named, reasoned, `on_site` skip. The candidate passes the complete permission-capable local gate **22/22**, independently passes Python 3.12.13 at **405/405** with the single accepted Starlette warning non-fatal, passes the registered self-test at **19/19 rules / 131 controls**, and passes golden at **11/11** with zero delta. Grants E, G, H, J, and K remain unissued; no archive or publication ref moves. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved through RE-MEASURE.
 
 ## Remote witness expectations
 
@@ -21,6 +21,7 @@
 - **Remote witness expected ref:** `refs/heads/codex/v0.46-evidence-9fe9715` = `9fe9715f5cec6d23474184a93c0126458403c0eb`
 - **Remote witness expected ref:** `refs/heads/codex/v0.47-evidence-eee9dd4` = `eee9dd42263938dfb914002a00672cb12f00842d`
 - **Remote witness expected ref:** `refs/heads/codex/v0.48-evidence-46b5e19` = `46b5e1961591b476f767554b0289301996a33f93`
+- **Remote witness expected ref:** `refs/heads/codex/v0.49-evidence-1ba96f9` = `1ba96f97d67a854c828783bc82c587c8b4a55c94`
 - **Remote witness absent ref:** `refs/tags/v0.8.0`
 - **Remote witness absent ref:** `refs/tags/v0.8.0^{}`
 - **Remote witness absent ref:** `refs/tags/v0.10.2`
@@ -357,6 +358,41 @@ Published main is **136 first-parent commits** behind v0.48 release parent
 `1b01cb3f…` and **138** behind audit child `d944834a…`. v0.17.6 remains
 separately permanently withheld. No local tag, branch, publication ref,
 evidence ref, or other remote ref moved; no PUBLISH stop condition fired.
+
+**v0.49 RE-MEASURE — exact release-grade candidate authenticated (measured
+2026-08-12).** Clean candidate
+`1ba96f97d67a854c828783bc82c587c8b4a55c94` passed local `ci-local`
+**22/22**, registered invariant self-test **19/19 rules / 131 controls**, and
+golden **11/11** with zero delta. Attestation preflight accepted immutable
+historical run `30726156221` at **7/7** under every strict flag using required
+and observed GitHub CLI **2.96.0**, and rejected the deliberately wrong signer.
+The previously absent, authorized non-force evidence ref
+`refs/heads/codex/v0.49-evidence-1ba96f9` was created at exactly that candidate;
+no tag or publication ref moved.
+
+Hosted run `31523049691`, attempt **1**, has exact head SHA and branch and
+passes all **9/9** blocking identities: `core`, `golden`, `lint`, `msrv`,
+`net`, `net-msrv-1-85`, `net-msrv-1-86`, and `shell` at Python 3.11 and
+3.12. The strict release-grade audit accepted **9/9 receipts** and **9/9
+Sigstore bundles**, rejected **0**, and bound repository, workflow, source
+digest, source ref, signer, job/matrix identity, and run attempt. Its executable
+result is **5 deferred / 2 promoted / 0 deferred subsystems implemented**;
+the largest evidenced exact-cosine measurement is **7.02775 ms p95 / 2,600
+documents**, below the recorded **16.264 ms** request anchor.
+
+Both `tools/test_population.py` comparisons derive the same population:
+**405 collected and equivalent**, local **405 passed / 0 skipped**, hosted
+**404 passed + 1 `on_site` skip**. The single skip is
+`tests/test_deferred_audit.py::test_on_site_production_measurements_match_committed_receipt`,
+reason `on-site production audit requires protected corpora and built cored`.
+An initial sandboxed capture measured **397 passed / 8 failed** in both lanes
+because loopback socket binds were denied; the permission-capable rerun passes
+both Python 3.11 and 3.12 at **405/405**. Fresh complete origin readback keeps
+`main=993813c755e9f759a4ee165954c7a1df984f6b10`, observes the evidence ref at
+the exact candidate, and finds no v0.49 tag. The candidate is **153
+first-parent commits** beyond published main. These fixtures and hosted jobs
+authenticate the state machine and build matrix; they do not establish a new
+publisher-wire observation or live production-runtime result.
 
 **v0.48 ACTIVATE — directional-capacity cycle assembled (measured
 2026-08-11).** The declaration resolves v0.48 and names the new runbook and
