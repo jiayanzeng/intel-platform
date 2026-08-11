@@ -4,6 +4,32 @@ All notable changes to intel-platform releases are recorded here.
 
 ## Unreleased
 
+## v0.17.16 — 2026-08-12
+
+### Fixed
+
+- Capacity evidence now uses one same-kind audit-child stage for every member
+  of each export and State growth series; the formerly mixed release-parent
+  term is excluded rather than relabelled.
+- Registered invariant R19 reconstructs and rejects a nonempty mixed-stage
+  series while deriving the governed members and windows from live records.
+- Retention, State, Changelog, publication, and archive grants are re-measured
+  and remain unissued; no structural archive or publication ref moves without
+  its exact authority.
+- Hosted release evidence is authenticated at the exact v0.49 candidate with
+  all nine blocking receipts and Sigstore bundles accepted and both shell
+  populations reconciled by the executable comparator.
+
+### Compatibility
+
+- This is a patch release. The changes affect governing records, measurement
+  kind enforcement, lifecycle accounting, and release evidence. They do not
+  change production runtime behavior, dependencies, publisher configuration,
+  protected evidence, entitlements, licensing outcomes, or any public route,
+  response field, field type, or serialized `/v1/*` value-domain value. The
+  v0.17.4-baselined domain manifest remains exact at 6 routes, 31 status/media
+  variants, and 112 field occurrences.
+
 ## v0.17.15 — 2026-08-11
 
 ### Fixed

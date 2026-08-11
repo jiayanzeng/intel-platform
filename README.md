@@ -1,4 +1,4 @@
-# intel-platform (v0.17.15 — core-shell)
+# intel-platform (v0.17.16 — core-shell)
 
 A multi-sector intelligence gathering and analysis platform, split into a
 **Rust core** (the engine) and a **Python shell** (the product), joined by a
@@ -7,12 +7,12 @@ minimal internal JSON API. Sources are legal, non-gatekeeper channels only
 uploads). Clients subscribe to sectors; the shell decides entitlements, the
 core enforces them.
 
-`v0.17.15` is the selected release identity. It replaces an undirected
-capacity test with a directional envelope, re-derives every stage-bound lever,
-and binds hosted evidence to the exact v0.48 candidate; no production behavior
-or public response value domain moves. Under the tagged-closing protocol, the
+`v0.17.16` is the selected release identity. It makes same-kind measurement
+series executable, re-derives every stage-bound capacity term, and binds hosted
+evidence to the exact v0.49 candidate; no production behavior or public
+response value domain moves. Under the tagged-closing protocol, the
 untagged release commit carries the release edits, its immediate child carries
-the closed cycle record, and the annotated `v0.17.15` tag targets that closing commit
+the closed cycle record, and the annotated `v0.17.16` tag targets that closing commit
 rather than its release-commit parent.
 
 `v0.17.6` is permanently withheld: its local tag is immutable, remains absent
@@ -22,8 +22,8 @@ production behavior and the public response contract.
 
 Current and historical execution runbooks and their append-only progress logs
 live under [`docs/cycles/`](docs/cycles/). The declared pair is
-[`TASKS-v0.48-EXECUTION.md`](docs/cycles/TASKS-v0.48-EXECUTION.md) and
-[`PROGRESS-v0.48.md`](docs/cycles/PROGRESS-v0.48.md).
+[`TASKS-v0.49-EXECUTION.md`](docs/cycles/TASKS-v0.49-EXECUTION.md) and
+[`PROGRESS-v0.49.md`](docs/cycles/PROGRESS-v0.49.md).
 
 **Current source scope is two configured publisher origins.** `arxiv-cs` and
 `sec-edgar-usgaap` are configured network sources; the other three sources are
