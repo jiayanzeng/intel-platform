@@ -224,3 +224,46 @@ Entries are append-only; corrections are new dated entries.
   archive file, or structural manifest changed.
 - stop conditions: none.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · PUBLISH — Grant G not granted
+
+- owner: Codex
+- runbook: `TASKS-v0.46-EXECUTION.md`
+- commit: f87aa0822346241af84eeedf99961abcd7dd37b5
+- grant acceptance: PASS. No operator message through Step 5 contained Grant
+  G's exact publication block, so the disposition is `not-granted`; no earlier
+  or partial authority was reused and no push was attempted.
+- readback acceptance: PASS. Fresh complete `git ls-remote --refs origin`
+  keeps remote `main=993813c755e9f759a4ee165954c7a1df984f6b10`, keeps v0.17.7
+  and v0.17.8 present at their exact annotated objects, and keeps v0.17.6 plus
+  v0.17.9-v0.17.12 absent. Local annotated objects and peeled targets for all
+  five remote-absent tags were independently measured.
+- gate acceptance: PASS. Exactly **four** grant-eligible release tags,
+  v0.17.9-v0.17.12, remain behind the publication gate. v0.17.6 remains a
+  fifth remote-absent local tag but is separately permanently withheld and
+  outside the publishable set.
+- distance acceptance: PASS after correction. Exact first-parent counts from
+  remote main are **82** to release parent `f1d2e674…`, **83** to closing
+  commit `1d7ca3a…`, and **84** to entering audit child `34be4a9…`. The first
+  PUBLISH implementation commit `2c1d18f4baeb04153532380fb9b3b70b50415136`
+  repeated F8's 82 against the audit-child endpoint and was rejected as
+  evidence; this implementation commit corrects State, the live ledger, and
+  the active runbook before this audit record.
+- divergence acceptance: PASS. Executed R15 remains exact across **6 routes /
+  31 status-media variants / 112 field occurrences**. No runtime-behavior or
+  public-surface difference entered the unpublished distance, so the current
+  publication-epoch count remains **0**.
+- executable acceptance: PASS. The permission-capable full matrix passes
+  **22/22 jobs**, including registered self-test **18/18 rules / 130 controls**,
+  Python 3.11.4 **404/404**, and embedded golden **11/11**. Independent Python
+  3.12.13 passes **404/404**; standalone golden passes **11/11** after one
+  sandbox-confined loopback-bind attempt was rejected as non-evidence.
+- boundary acceptance: PASS. Exact corrected implementation State is **328,483
+  / 453,741 bytes**. Exact implementation export is **2,863,731 bytes / 158
+  tracked entries / 2 retained cycles** and carries the substantive unheld
+  archive-lever disposition for the fired attention predicate.
+- scope acceptance: PASS. No dependency, runtime source, protected byte,
+  fixture, observation, publisher wire, annotated tag, branch, remote ref, or
+  publication target moved.
+- stop conditions: none.
+- golden-E2E delta: **0** at **11/11**.
