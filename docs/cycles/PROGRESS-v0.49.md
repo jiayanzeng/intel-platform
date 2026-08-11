@@ -289,3 +289,50 @@ Entries are append-only; corrections are new dated entries.
   tag, branch, evidence ref, publication ref, or any other remote ref moved.
 - stop conditions: none.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-12 · RE-MEASURE — exact release-grade candidate
+
+- owner: Codex
+- runbook: `TASKS-v0.49-EXECUTION.md`
+- commit: 58ceab2bfd3e2cc1b5bffd4949c32ce49b0baf94
+- candidate acceptance: PASS. Exact clean candidate `1ba96f97d67a854c828783bc82c587c8b4a55c94`
+  is authenticated by hosted run `31523049691`, attempt **1**, on exact branch
+  `codex/v0.49-evidence-1ba96f9`.
+- blocking-identity acceptance: PASS. All **9/9** identities succeed: `core`,
+  `golden`, `lint`, `msrv`, `net`, `net-msrv-1-85`, `net-msrv-1-86`, and
+  `shell` at Python 3.11 and 3.12. No identity is omitted or unmeasurable.
+- evidence acceptance: PASS. Attestation preflight accepted historical run
+  `30726156221` at **7/7** under every strict flag and rejected a wrong signer.
+  The release-grade audit accepts **9/9 receipts** and **9/9 Sigstore bundles**,
+  rejects **0**, and binds the exact repository, workflow, source digest,
+  source ref, job/matrix identities, run attempt, and required/observed GitHub
+  CLI **2.96.0**.
+- population acceptance: PASS. Both repository comparator runs derive **405
+  collected / 405 equivalent**: local **405 passed / 0 skipped**, hosted **404
+  passed + 1** named `on_site` skip. The skip is
+  `tests/test_deferred_audit.py::test_on_site_production_measurements_match_committed_receipt`,
+  reason `on-site production audit requires protected corpora and built cored`.
+- local acceptance: PASS. Permission-capable `ci-local` passes **22/22**,
+  Python 3.11 and independently rebuilt Python 3.12.13 pass **405/405**, the
+  registered self-test passes **19/19 rules / 131 controls**, and golden passes
+  **11/11**. The first sandboxed log capture measured **397 passed / 8 failed**
+  in both lanes solely because loopback binds were denied; the permitted rerun
+  supplies the comparator inputs.
+- audit acceptance: PASS. Executable audit reports **5 deferred / 2 promoted /
+  0 deferred subsystems implemented**; largest exact-cosine p95 is **7.02775
+  ms / 2,600 documents**, below the **16.264 ms** request anchor.
+- remote acceptance: PASS. The authorized, previously absent evidence ref was
+  created non-force at the exact candidate. Fresh complete readback keeps
+  `main=993813c755e9f759a4ee165954c7a1df984f6b10`, observes that exact evidence
+  ref, finds no v0.49 tag, and measures the candidate **153 first-parent
+  commits** beyond main. No tag or publication ref moved.
+- governed review-export measurement: tree=`58ceab2bfd3e2cc1b5bffd4949c32ce49b0baf94`; bytes=`2969335`
+- boundary acceptance: PASS. Exact implementation export is **2,969,335 /
+  3,000,000**, leaving **30,665**; State is **418,023 / 453,741**, retained
+  cycle documents are **142,164 / 197,953**, and the protected manifest is
+  **200,440 / 1,048,576**. No boundary moved.
+- wire qualification: PASS. Hosted and fixture results authenticate the state
+  machine and matrix; they establish no new publisher-wire or live-runtime
+  result.
+- stop conditions: none.
+- golden-E2E delta: **0** at **11/11**.
