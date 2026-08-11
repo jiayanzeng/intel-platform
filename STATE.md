@@ -204,6 +204,92 @@ so the audit remains failure-capable. `cycle-check` reports
 byte, retained path, release ref, or remote ref moved. No RETENTION stop
 condition fired.
 
+**v0.49 CAPACITY — same-kind basis and stage-local trajectories settled
+(measured 2026-08-12).** **Binding stop-fire cycles first:** at exact entering
+audit child `d944834a4ce8d9c33eef705dfeb688cc3f69842d`, no-lever export
+fires in **v0.50** before State in **v0.51**; spending the entering reservoir
+makes export fire in **v0.49**. With E+H+J applied once, State binds in
+**v0.53-v0.54** and export follows in **v0.58**. A fire label is the first
+cycle whose closing tree reaches or exceeds the boundary; `over` is its next
+entering tree. No range is collapsed.
+
+`cycle-check` re-derives the governed-series denominator as the maximum
+positive adjacent increase, v0.34 **2,527,180 ->** v0.35 **2,742,486**, or
+**215,306 bytes**. No later adjacent governed increase exceeds it; the
+two-cycle attention reserve and **2,569,388-byte** boundary remain unchanged.
+
+**C68 — one stage per directional series.** The last three exact
+audit-child-to-audit-child non-cycle export terms are **30,425 -> 29,223 ->
+30,495**, producing window **29,223-30,495**. Same-kind State terms **28,423
+-> 27,719 -> 28,861** produce **27,719-28,861**. Both corrected v0.48 terms
+remain inside C61's prior envelopes, so its unsafe-above branch never fired and
+v0.48's close stands. A future term above an upper endpoint is the falsifier
+that blocks close pending recomputation; a lower term is safe-late and advances
+the next window.
+
+**C69 — the reservoir is re-derived at every stage.** Entering retained cycle
+documents are **155,302 / 197,953**, so the reservoir is **42,651**; charging
+it once against export headroom **45,446** leaves **2,795** and makes the next
+growth term fire in v0.49. Initial activation commit `8758fde…` independently
+measures **124,350 / 197,953**, reservoir **73,603**, against export headroom
+**78,314**, leaving **4,711**. Current audit commit
+`26550feaf0cdf52e619934c5af0ffb62d8904bc7` independently measures **134,248 /
+197,953**, reservoir **63,705**, while export **2,942,686** has **57,314**
+headroom: spending that stage's full reservoir would exceed the ceiling by
+**6,391**, so its actual within-cycle allowance is at most **57,313** bytes.
+No reservoir is carried between stages or subtracted twice.
+
+**C70 — the provisional residue floor remains incomplete.** The corrected
+v0.48 same-kind non-State residue is **1,634 bytes** over the same included-path
+population, so it is the first of the two additional observations required at
+or above C63's **1,504-byte** candidate floor, not the hypothesized 1,899.
+The next same-kind observation at or above 1,504 would complete the six-point
+condition; a lower or population-different observation falsifies it, and no
+floor enters a projection before then.
+
+**C72 — the fifteen bytes are settled.** Closing commit `70524811…` to audit
+child `d944834a…` is exactly **+654 = State +537 + v0.48 progress +132 +
+Deferred −15**. The proposed unexplained 15-byte residue was the omitted
+Deferred contraction; unexplained residue is zero.
+
+Every entering lever is reconstructed from raw Git bytes at `d944834a…`: E is
+State offsets **266,408-351,304 = 84,896**, H is the active-cycle-relative
+v0.48 pair **54,369 +24,014 = 78,383**, and J is Changelog offset **21,131**
+through byte **91,672 = 70,541**; total **233,820**. Grant K is unissued, so no
+depth, recurring offset, selection, or proxy quantity is invented.
+
+The v0.48 audit-child delta is attributed without residue: retained-pair
+transform **−81,854 +78,383 = −3,471** plus non-cycle **30,495** equals net
+**+27,024**. Non-cycle attribution is Architecture **+335**, Changelog
+**+1,314**, README **−47**, State **+28,861**, and Deferred **+32**, summing
+exactly **30,495**.
+
+Entering-tree export projections under the **29,223-30,495** band are:
+
+| one-time relief | base / headroom | stop-fire | over |
+|---|---:|---|---|
+| none | **2,954,554 / 45,446** | **v0.50** | v0.51 |
+| E | **2,869,658 / 130,342** | **v0.53** | v0.54 |
+| H | **2,876,171 / 123,829** | **v0.53** | v0.54 |
+| J | **2,884,013 / 115,987** | **v0.52** | v0.53 |
+| E+H | **2,791,275 / 208,725** | **v0.55-v0.56** | v0.56-v0.57 |
+| E+J | **2,799,117 / 200,883** | **v0.55** | v0.56 |
+| H+J | **2,805,630 / 194,370** | **v0.55** | v0.56 |
+| E+H+J | **2,720,734 / 279,266** | **v0.58** | v0.59 |
+
+State without E is **395,268 / 58,473 headroom** and fires in **v0.51** under
+**27,719-28,861**. With E it is **310,372 / 143,369** and fires in
+**v0.53-v0.54**, over in v0.54-v0.55. The reservoir-spent entering export is
+**2,997,205 / 2,795** and fires in **v0.49**. Each projection uses the named
+entering tree, admits only audit-child-stage terms, and is falsified by a band
+or stage change; its cycle names the first boundary-reaching close, not a
+guaranteed future event.
+
+Applying E+H+J at entering still leaves export **151,346 above** attention, so
+**151,347** more bytes must leave to finish strictly below it. All levers are
+unissued and no projection is relief. No §6 disagreement remains beyond the
+recorded H5, H7, H8, H12, and F7 refutations. No CAPACITY stop condition fired.
+
 **v0.48 ACTIVATE — directional-capacity cycle assembled (measured
 2026-08-11).** The declaration resolves v0.48 and names the new runbook and
 append-only progress record above the permanent contract. Before that
