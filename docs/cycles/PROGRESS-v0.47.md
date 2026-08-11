@@ -195,3 +195,35 @@ Entries are append-only; corrections are new dated entries.
   choice over already-executed terms, not a newly measured term disagreeing
   with §6; no lever or measured term differs from its raw construction.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · ARCHIVE — dormant grant dispositions
+
+- owner: Codex
+- runbook: `TASKS-v0.47-EXECUTION.md`
+- commit: 04155bc91f690d453dba8604a6217a8c991814c6
+- grant acceptance: PASS. Grants E, J, and K were not issued, so all three
+  executed branches record `not-granted`. Grant E leaves **84,896 bytes**
+  unspent; Grant J leaves **70,541 bytes** unspent; their one-time total is
+  **155,437 bytes**. Grant K moves **0 bytes** and creates no standing rule,
+  depth, recurring basis, first exercise, or next selection; C58 does not run.
+- immutability acceptance: PASS. `git diff --exit-code` confirms no path under
+  `docs/state-archive/` and no `config/protected-artifacts.json` byte changed.
+  No archived record, protected byte, observation, or fixture moved.
+- manifest acceptance: PASS. Consecutive complete **0.12 s / 0.11 s real**
+  verifications match schema **2**, **3/3 artifacts**, and **339/339 pins**.
+  The manifest remains **200,440 / 1,048,576 bytes** and the structural export
+  exclusion remains manifest-derived.
+- version acceptance: PASS. `version-check` derives **0.17.13** from all five
+  authorities before and after the dormant branch, with **3 offline pins / 22
+  restatements**, **2 net pins / 2 restatements**, **3 release restatements**,
+  and no new classification decision.
+- boundary acceptance: PASS. Exact implementation export is **2,894,072 bytes
+  / 158 tracked entries / 2 retained cycles**, leaving **105,928 bytes** below
+  the hard ceiling. State is **354,110 / 453,741 bytes** and the manifest stays
+  below its boundary.
+- scope acceptance: PASS. No archive, pin, dependency, production source,
+  public surface, fixture, observation, publisher request, entitlement or
+  licensing outcome, tag, branch, or remote ref moved.
+- stop conditions: none. No grant was partially inferred and no protected or
+  structural byte changed.
+- golden-E2E delta: **0** at **11/11**.
