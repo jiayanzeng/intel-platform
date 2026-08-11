@@ -244,3 +244,48 @@ Entries are append-only; corrections are new dated entries.
   tag, branch, publication ref, or any other remote ref moved.
 - stop conditions: none.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · RE-MEASURE — authenticated hosted candidate
+
+- owner: Codex
+- runbook: `TASKS-v0.48-EXECUTION.md`
+- commit: 99a88e4ff06b343f7dd4b2c12d9db7c5fca11821
+- candidate acceptance: PASS. Exact clean PUBLISH audit child
+  `46b5e1961591b476f767554b0289301996a33f93` was pinned before dispatch and
+  is **133 first-parent commits** beyond published main.
+- preflight acceptance: PASS. Required and observed GitHub CLI **2.96.0**
+  accepts immutable historical run `30726156221` at **7/7** under every strict
+  flag and rejects the wrong-signer negative control.
+- hosted acceptance: PASS. Explicit `publish_evidence=true` run
+  **31487022672**, attempt **1**, executes the exact candidate through **9/9**
+  blocking identities. Dependency drift is report-only and excluded from the
+  blocking denominator.
+- attestation acceptance: PASS. The nonempty flat witness set contains **9
+  runner receipts / 9 Sigstore bundles**. Release-grade verification binds
+  `jiayanzeng/intel-platform`, `.github/workflows/ci.yml`, the exact candidate,
+  and `refs/heads/codex/v0.48-evidence-46b5e19`; it accepts **9/9 receipts**
+  and **9/9 attestations** and rejects **0**. No empty witness invocation was
+  admitted as evidence.
+- deferred-audit acceptance: PASS. The strict run derives **5 deferred / 2
+  promoted / 0 implemented**; exact cosine over the largest evidenced
+  **2,600-document** corpus measures p95 **6.769459 ms** below the protected
+  **16.264 ms** anchor.
+- population acceptance: PASS. Candidate-local Python 3.11.4 and independent
+  Python 3.12.13 each pass **404/404**. Hosted Python 3.11 and 3.12 each collect
+  **404**, pass **403**, and skip the one named `on_site` node for the recorded
+  protected-corpora/built-core reason. Both executable comparators derive
+  `equivalent=true` and `equivalent_passed=404`.
+- governed review-export measurement: tree=`99a88e4ff06b343f7dd4b2c12d9db7c5fca11821`; bytes=`2931111`
+- executable acceptance: PASS. The exact candidate passes the permission-
+  capable local matrix **22/22**, invariant self-test **18/18 rules / 130
+  controls**, Python 3.11 and 3.12 **404/404**, and standalone golden **11/11**.
+  Version and network-capable cycle consistency pass; the implementation
+  export is **2,931,111 / 3,000,000 bytes** and State is **388,713 / 453,741**.
+- scope acceptance: PASS. The standing evidence authority creates only
+  `refs/heads/codex/v0.48-evidence-46b5e19` at the candidate. Fresh complete
+  origin readback measures **69 refs**, keeps published main exact, and keeps
+  all publication-tag dispositions unchanged. No dependency, runtime source,
+  protected byte, fixture, observation, publisher wire, entitlement/licensing
+  outcome, local tag, or publication ref moved.
+- stop conditions: none.
+- golden-E2E delta: **0** at **11/11**.
