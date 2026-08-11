@@ -130,3 +130,55 @@ Entries are append-only; corrections are new dated entries.
   release tag, branch, or remote ref moved.
 - stop conditions: none.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · CAPACITY — directional basis and trajectories
+
+- owner: Codex
+- runbook: `TASKS-v0.48-EXECUTION.md`
+- commit: 1c879fe104d8035bf53d899c305941f9e80886d3
+- binding acceptance: PASS. At exact entering audit child `abdaf808…`,
+  no-lever export fires in **v0.50** before State in **v0.51**; spending the
+  entering reservoir moves export fire to **v0.49**. With E+H+J, State binds
+  in **v0.53-v0.54** before export in **v0.57-v0.58**. No range is collapsed.
+- C61 acceptance: PASS. A rolling three-observation directional envelope over
+  four exact terms yields export **29,223-31,332** and State
+  **27,719-29,049**. The oldest term retires as the newest enters. Above the
+  upper endpoint is unsafe and blocks close pending recomputation; below the
+  lower endpoint is a safe-late update and cannot invalidate the conservative
+  stop.
+- denominator acceptance: PASS. The governed series re-derives maximum
+  positive adjacent growth **215,306** at v0.34 -> v0.35; no later pair
+  exceeds it, so attention remains **2,569,388**.
+- C62 acceptance: PASS. Reservoir is bound once per stage: entering
+  **39,180** from retained **158,773 / 197,953**, and activation **73,362**
+  from **124,591 / 197,953**. Spending each independently moves its stage's
+  export stop to **v0.49**.
+- C63 acceptance: PASS. Four declining residues **5,102 -> 2,283 -> 2,002 ->
+  1,504** do not support a positive floor. A provisional 1,504 floor requires
+  six total same-kind observations with each of the next two at least 1,504;
+  any lower term refutes it and restarts the count.
+- C65 acceptance: PASS. The report leads with the entering peak and binding
+  decision, then names activation as the operating allowance base. Entering
+  export is **2,927,530 / 72,470 runway / 0.34 cycles**; activation is
+  **2,893,076 / 106,924 / 0.50**. Their **-34,454-byte** retention transform
+  is explicitly one-time, not recurring relief or a slope change.
+- lever acceptance: PASS. Raw entering and activation constructions reproduce
+  E **84,896**, H **76,919**, and J **70,541**, totaling **232,356**. All
+  remain unissued; Grant K supplies no invented recurring quantity.
+- attribution acceptance: PASS without residue. Net v0.47 export growth
+  **34,016 = 4,793 pair transform +29,223 non-cycle**. Non-cycle attribution
+  is Architecture **-322**, Changelog **+1,349**, README **+29**, State
+  **+27,719**, and Deferred **+448**; components sum exactly.
+- allowance acceptance: PASS. Initial activation may add **106,923 bytes**
+  and remain strictly below the ceiling. E+H+J still needs **125,787** further
+  bytes removed below attention at entering, or **91,333** at activation.
+- governed review-export measurement: tree=`1c879fe104d8035bf53d899c305941f9e80886d3`; bytes=`2917400`
+- executable acceptance: PASS. `cycle-check`, version consistency, and exact
+  project-root `export-check` pass; implementation State is **382,017 /
+  453,741** and export is **2,917,400 / 3,000,000**. Golden passes **11/11**.
+- discrepancy acceptance: PASS. The inherited **30,425-byte** term differed
+  from realized **29,223** by **1,202 / 3.95%** and was corrected forward.
+  No other §6 or governed construction disagrees.
+- stop conditions: none. Five capacity cycles have measured the pressure and
+  executed no lever.
+- golden-E2E delta: **0** at **11/11**.
