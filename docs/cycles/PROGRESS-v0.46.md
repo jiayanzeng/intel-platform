@@ -137,3 +137,56 @@ Entries are append-only; corrections are new dated entries.
   process topology and was rejected as evidence; its identical
   permission-capable rerun passed **48/48**.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · CAPACITY — two-boundary trajectory
+
+- owner: Codex
+- runbook: `TASKS-v0.46-EXECUTION.md`
+- commit: 5e4188b6c27ff01ab83449ec5514fa28b72053ce
+- binding acceptance: PASS. The report leads with **v0.51** under no lever and
+  **v0.54** under all three one-time grants, when State binds before the
+  **v0.58** export ceiling.
+- basis acceptance: PASS. C49 replaces the fired inherited band with the
+  rolling adjacent-cycle **31,332–31,420-byte** construction from v0.45 and
+  v0.44. Each next term enters and the oldest leaves; an outside term replaces
+  the affected endpoint. C50 reports the measured **−29,516-byte** pair
+  transform separately and excludes it from recurring projection.
+- denominator acceptance: PASS. The complete governed series independently
+  re-derives v0.34 **2,527,180 ->** v0.35 **2,742,486 = +215,306** as the
+  maximum positive adjacent delta. No later increase exceeds it, so attention
+  remains **2,569,388**.
+- lever acceptance: PASS. Entering-tree byte constructions derive Grant E
+  **84,896**, Grant H **72,126**, and Grant J **70,541**, totaling **227,563
+  bytes**. Grant K was not issued; no archival depth or recurring offset was
+  inferred.
+- attribution acceptance: PASS without residue. v0.45's **+1,816** net export
+  delta is **−29,516** pair transform plus **+31,332** non-cycle growth. State
+  contributes **+29,049**; Architecture **+534**, Changelog **+1,276**, README
+  **−38**, invariant registry **−12**, and canonical ledger **+523** total the
+  remaining **+2,283**. Changelog is the largest non-State path, and no floor
+  is claimed from two observations.
+- trajectory acceptance: PASS. Export bases/headrooms **2,856,012 / 143,988**
+  and **2,628,449 / 371,551** reach **v0.51 / v0.58** at the rolling band.
+  State base/headroom/growth **310,265 / 143,476 / 29,049** reaches **v0.51**;
+  Grant E changes base/headroom to **225,369 / 228,372** and reaches **v0.54**.
+- allowance acceptance: PASS. Activation **2,832,624 − 227,563 = 2,605,061**,
+  already **35,673 above** attention, so **35,674 bytes** must be removed to
+  finish strictly below it. Without levers **167,375** added bytes remain
+  strictly below the ceiling and **167,376** reach it.
+- governed review-export measurement: tree=`5e4188b6c27ff01ab83449ec5514fa28b72053ce`; bytes=`2853430`
+- executable acceptance: PASS. Exact implementation export is **2,853,430
+  bytes / 158 tracked entries / 2 retained cycles**, with **146,570 bytes /
+  4.89% / 0.68 high-water cycles** of ceiling runway. The corrected full matrix
+  passes **22/22**, both Python 3.11.4 and 3.12.13 pass **404/404**, standalone
+  invariant self-test passes **18/18 rules / 130 controls**, and standalone
+  golden passes **11/11**.
+- control acceptance: PASS. An earlier matrix rejected a premature
+  current-worktree value in the governed-series field before its progress
+  authority existed. The corrected Architecture margin remains bound to the
+  latest governed v0.45 release-parent measurement; this new worktree value is
+  recorded here under the open-cycle latest-at-close exemption.
+- scope acceptance: PASS. Exact committed State is **324,244 / 453,741 bytes**.
+  No lever, accepted boundary, dependency, runtime source, protected byte,
+  fixture, observation, publisher wire, tag, branch, or remote ref moved.
+- stop conditions: none.
+- golden-E2E delta: **0** at **11/11**.
