@@ -267,3 +267,61 @@ Entries are append-only; corrections are new dated entries.
   publication target moved.
 - stop conditions: none.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · RE-MEASURE — release-grade hosted evidence
+
+- owner: Codex
+- runbook: `TASKS-v0.46-EXECUTION.md`
+- commit: bee4767fdbd57c17580d3201c37307d10968b853
+- candidate acceptance: PASS. Exact clean evidence candidate
+  `9fe9715f5cec6d23474184a93c0126458403c0eb` was pinned before dispatch and
+  published non-force only at the standing-authorized source ref
+  `refs/heads/codex/v0.46-evidence-9fe9715`.
+- attestation-preflight acceptance: PASS. Required and observed GitHub CLI are
+  **2.96.0**; immutable historical run `30726156221` verifies **7/7** with
+  every strict flag, and the wrong-signer negative control rejects it.
+- hosted acceptance: PASS. Explicit `publish_evidence=true` run `31453296027`
+  attempt **1** passes **9/9** blocking identities. Release-grade verification
+  binds repository, workflow, candidate digest, and source ref, accepts **9/9
+  receipts** and **9/9 Sigstore attestations**, rejects **0**, and derives one
+  complete run matrix. The report-only dependency-drift job is not counted as
+  blocking.
+- verifier control: PASS. An initial invocation at the nested artifact-download
+  root measured **0 receipts** and is excluded as non-evidence because the
+  loader contract requires a flat directory. The flattened disposable download
+  supplies all **9 receipts / 9 bundles** to the strict accepted invocation.
+- population acceptance: PASS. Candidate-local Python 3.11.4 and 3.12.13 each
+  pass **404/404** with no skips. Hosted 3.11 and 3.12 each collect **404**, pass
+  **403**, and skip only
+  `tests/test_deferred_audit.py::test_on_site_production_measurements_match_committed_receipt`,
+  marked `on_site`/`skipif` with reason `on-site production audit requires
+  protected corpora and built cored`. The repository comparator derives
+  `equivalent=true` and `equivalent_passed=404` for both versions.
+- deferred-audit acceptance: PASS. The release-grade seven-trigger run
+  completes at **5 deferred / 2 promoted / 0 deferred subsystems implemented**;
+  corrected pgvector evidence is p95 **7.110291 ms** against the protected
+  **16.264 ms** anchor.
+- remote-readback acceptance: PASS. Complete origin enumeration moves from
+  **66** to **67** refs; the sole new ref is the exact authorized evidence
+  branch. Remote `main`, every published tag, and absent v0.17.9-v0.17.12 stay
+  exact. No publication ref moved and Grant G remains unissued.
+- export acceptance: PASS. Exact implementation commit exports **2,870,378
+  bytes / 158 tracked entries / 2 retained cycles**, leaving **129,622 bytes /
+  4.32% / 0.60 high-water cycles** of ceiling runway while remaining **300,990
+  bytes above** attention. Exact implementation State is **332,448 / 453,741
+  bytes**.
+- executable acceptance: PASS. The exact candidate local matrix passes
+  **22/22**, including Python 3.11.4 **404/404** and embedded golden **11/11**;
+  independent Python 3.12.13 passes **404/404**. Standalone golden passes
+  **11/11**, standalone invariant self-test passes **18/18 rules / 130
+  controls**, and version, lifecycle, and project-root export gates pass.
+- checklist control: PASS. The checked box without this progress entry was
+  rejected before the audit append, proving the checklist cannot self-attest;
+  the post-entry invocation is the acceptance result.
+- scope acceptance: PASS. No dependency, production source, public response
+  domain, protected byte, fixture, observation, publisher wire, release tag,
+  or publication ref moved. The one new evidence branch is within standing
+  authority and names only the pinned candidate.
+- stop conditions: none. No artifact was rejected; the nested-root invocation
+  was excluded before verification rather than misclassified as evidence.
+- golden-E2E delta: **0** at **11/11**.
