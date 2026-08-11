@@ -109,6 +109,78 @@ production source, protected byte, observation, fixture, publisher wire,
 entitlement/licensing outcome, release tag, branch, or remote ref moved. No
 remaining activation stop condition fired.
 
+**v0.49 E0 — entering state reconstructed from execution (measured
+2026-08-12).** Each hypothesis was settled at a named repository state; the
+runbook text itself was not used as evidence.
+
+- **H1 confirmed.** Git object reads and the first-parent walk prove release
+  parent `1b01cb3fc7de6c61758a8bfb75eae4bd89e1ebef` -> immediate closing child
+  `70524811bbddc68041f1ba6155c43c4bff00f21e` <- annotated object
+  `972fa5f01ebfa249e01ceec454c42783ccb8aa8f`; entering audit child
+  `d944834a4ce8d9c33eef705dfeb688cc3f69842d` is the closing commit's
+  immediate child.
+- **H2 confirmed by fresh execution.** Complete origin enumeration gives
+  `main=993813c755e9f759a4ee165954c7a1df984f6b10`; v0.17.7 and v0.17.8 are
+  present, while v0.17.6 and v0.17.9-v0.17.15 are absent. The entering audit
+  child is exactly **138 first-parent commits** beyond remote main.
+- **H3 confirmed by execution.** A temporary detached exact v0.17.15 checkout
+  at closing commit `70524811bbddc68041f1ba6155c43c4bff00f21e`
+  passes `cycle-check`; the temporary worktree was then removed.
+- **H4 confirmed.** Project-root `export-check` at exact entering tree
+  `d944834a4ce8d9c33eef705dfeb688cc3f69842d` reports **2,954,554 bytes /
+  158 tracked entries / 2 retained cycles**, leaving **45,446 bytes / 0.21
+  high-water cycles** below the ceiling and standing **385,166 above**
+  attention.
+- **H5 refuted and fully attributed.** Closing tree `70524811…` to entering
+  audit child `d944834a…` is **+654 export bytes**, exactly `STATE.md` **+537**,
+  `PROGRESS-v0.48.md` **+132**, and `docs/DEFERRED.md` **−15**. The proposed
+  15-byte residue is that omitted Deferred contraction; unexplained residue is
+  **0**.
+- **H6 confirmed.** At the entering tree the retained v0.47-v0.48 cycle
+  documents total **155,302 raw bytes / 4 paths** against the unchanged
+  **197,953-byte** boundary: v0.47 is **76,919**, v0.48 is **78,383**, and
+  headroom is **42,651**.
+- **H7 refuted in quantity and attribution.** Exact v0.47 audit child
+  `abdaf808f7dbeef5a3a9a8a8ffca9d6d89f68014` to v0.48 audit child
+  `d944834a4ce8d9c33eef705dfeb688cc3f69842d` has same-kind non-cycle growth
+  **30,495**, not 30,760: Architecture **+335**, Changelog **+1,314**, README
+  **−47**, State **+28,861**, and Deferred **+32**. The release-parent
+  **25,647** term differs by **4,848 = Architecture −569 + State 5,113 +
+  Deferred 304**; the whole difference is not State.
+- **H8 partially confirmed and otherwise refuted.** Exact entering State is
+  **395,268 / 453,741** and same-kind State growth is **28,861**. Against the
+  corrected non-cycle term this is **94.64%**, leaving a fully attributed
+  **1,634-byte** residue, not 93.8% and 1,899. The included-path population
+  matches C63, so this remains observation one of two at or above **1,504**.
+- **H9 confirmed.** Entering-tree constructions delimit Grant E at **84,896
+  bytes** from State offset **266,408** to **351,304**, active-cycle-relative H
+  at the v0.48 pair's **78,383 bytes**, and J at **70,541 bytes** from
+  Changelog offset **21,131** through EOF, totaling **233,820**.
+- **H10 confirmed.** Initial activation commit
+  `8758fdee267369f473958d12e8e54617cd1b412c` removes the **76,919-byte**
+  v0.47 pair, adds **45,967 bytes** of initial v0.49 runbook/progress, and has
+  a measured **−1,916-byte** remainder. The exact **−32,868-byte** transform
+  puts its **2,921,686-byte** export below entering. The runbook alone is
+  **45,635 bytes**; the credit is one-time and not recurring slope.
+- **H11 confirmed.** Outside the bounded activation window every measured
+  `git status --porcelain` population is empty. During activation the only
+  untracked paths were the operator-supplied runbook and then that runbook plus
+  the required progress skeleton; no unexpected path appeared.
+- **H12 partially confirmed and the ledger count refuted.** Executed controls
+  derive **18 rules / 130 fail-before controls / 9 exemptions / 3 retractions /
+  34 ledger rows**, not 35. The v0.48 closing checklist reconciles at its own
+  recorded **380 checked / 3 retracted / 371 matched / 371 resolved / 9
+  exemptions** population.
+
+The full permission-capable activation gate passed all **21/21 substantive**
+jobs before its progress record existed and now reconciles through that record.
+Clean constrained Python 3.11.4 and independently rebuilt Python 3.12.13 each
+pass **404/404** with the same single accepted warning; the registered self-test
+passes **18/18 rules / 130 controls** and golden passes **11/11** with zero
+delta. H5, H7, H8, and H12 are the dated refutations; all other hypotheses are
+confirmed. No hypothesis is unmeasurable, no unexplained byte remains, and no
+E0 stop condition fired.
+
 **v0.48 ACTIVATE — directional-capacity cycle assembled (measured
 2026-08-11).** The declaration resolves v0.48 and names the new runbook and
 append-only progress record above the permanent contract. Before that
