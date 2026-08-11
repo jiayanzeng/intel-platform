@@ -125,3 +125,35 @@ Entries are append-only; corrections are new dated entries.
 - stop conditions: none in E0. The earlier activation hard stop remains recorded
   under ACTIVATE and was already cleared.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-12 · RETENTION — depth-two disposition
+
+- owner: Codex
+- runbook: `TASKS-v0.49-EXECUTION.md`
+- commit: 234f77877edd26d1958c4c6b87ef20881a03c3d9
+- grant acceptance: PASS. No operator message contains Grant H's exact block,
+  so the executed disposition is `not-granted`, not `not-applicable`; recovery
+  is **0 bytes**. The active-cycle-first construction identifies the v0.48
+  pair at entering as **78,383 bytes**; v0.47's pair is not substituted.
+- derivation acceptance: PASS. The single `CYCLE_RETENTION_DEPTH` authority
+  remains **2**; `cycle-check` derives exactly v0.48-v0.49 ending at the active
+  cycle, and Repomix excludes through v0.47. No configuration change is needed.
+- governed review-export measurement: tree=`234f77877edd26d1958c4c6b87ef20881a03c3d9`; bytes=`2940684`
+- boundary acceptance: PASS. The exact implementation tree retains **132,246
+  raw bytes / 4 paths** against the unchanged **197,953-byte** boundary,
+  leaving **65,707 bytes**. Its project-root export is **2,940,684 bytes**,
+  leaving **59,316 bytes** below the unchanged ceiling.
+- control acceptance: PASS. Exact post-commit `cycle-check` reports depth **2**,
+  `retention_change=not-granted`, the matching retained population, and the
+  derived exclusion. A permission-capable structural `audit-deferred` on the
+  exact clean commit passes with **6 deferred / 1 previously promoted / 0
+  implemented deferred subsystems** and protected artifacts match before and
+  after. Its synthetic all-seven control separately exits nonzero after
+  promoting all seven with `CONTROL FIRED`.
+- executable acceptance: PASS. Project-root `export-check` and `cycle-check`
+  pass at the exact implementation commit; standalone golden passes **11/11**.
+- scope acceptance: PASS. No dependency, production source, protected byte,
+  fixture, observation, publisher wire, entitlement or licensing outcome,
+  release tag, branch, or remote ref moved.
+- stop conditions: none.
+- golden-E2E delta: **0** at **11/11**.
