@@ -4,6 +4,33 @@ All notable changes to intel-platform releases are recorded here.
 
 ## Unreleased
 
+## v0.17.15 — 2026-08-11
+
+### Fixed
+
+- Capacity projections now use a directional rolling envelope whose upper
+  excursion is an unsafe early-stop signal and whose lower excursion is a
+  conservative safe-late update.
+- Entering and activation constructions independently bind the bounded
+  retained-pair reservoir, lever quantities, headrooms, and every reported
+  stop-fire cycle without mixing stages.
+- Retention, State, Changelog, publication, and archive grants are re-measured
+  and remain unissued; no structural archive or publication ref moves without
+  its exact authority.
+- Hosted release evidence is authenticated at the exact v0.48 candidate with
+  all nine blocking receipts and Sigstore bundles accepted and both shell
+  populations reconciled by the executable comparator.
+
+### Compatibility
+
+- This is a patch release. The changes affect governing records, release
+  evidence, lifecycle accounting, and review-capacity projections. They do not
+  change production runtime behavior, dependencies, publisher configuration,
+  protected evidence, entitlements, licensing outcomes, or any public route,
+  response field, field type, or serialized `/v1/*` value-domain value. The
+  v0.17.4-baselined domain manifest remains exact at 6 routes, 31 status/media
+  variants, and 112 field occurrences.
+
 ## v0.17.14 — 2026-08-11
 
 ### Fixed
