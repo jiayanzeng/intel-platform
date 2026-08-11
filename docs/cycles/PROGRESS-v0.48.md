@@ -102,3 +102,31 @@ Entries are append-only; corrections are new dated entries.
   or remote ref moved.
 - stop conditions: none.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · RETENTION — depth-two disposition
+
+- owner: Codex
+- runbook: `TASKS-v0.48-EXECUTION.md`
+- commit: 1fc35e2a2c88989f2f2ce7c915bc03f6575122ec
+- grant acceptance: PASS. No operator message contains Grant H's exact block,
+  so the executed disposition is `not-granted`, not `not-applicable`; recovery
+  is **0 bytes** and the entering **76,919-byte** construction remains unspent.
+- derivation acceptance: PASS. The single `CYCLE_RETENTION_DEPTH` authority
+  remains **2**; `expected_retained_cycle_paths` derives exactly v0.47-v0.48,
+  ending at the active cycle, and Repomix excludes through v0.46.
+- governed review-export measurement: tree=`1fc35e2a2c88989f2f2ce7c915bc03f6575122ec`; bytes=`2908764`
+- boundary acceptance: PASS. The exact implementation tree retains **130,872
+  raw bytes / 4 paths** against the unchanged **197,953-byte** boundary,
+  leaving **67,081 bytes**. Neither the cycle-document boundary nor the
+  **3,000,000-byte** export ceiling moves.
+- control acceptance: PASS. `cycle-check` independently reports depth **2**,
+  `retention_change=not-granted`, the exact retained population, and the
+  matching exclusion. Focused retention/carry-forward tests pass **6/6**.
+- executable acceptance: PASS. Version consistency and project-root
+  `export-check` pass; exact implementation export is **2,908,764 bytes**,
+  leaving **91,236 bytes**. Golden passes **11/11**.
+- scope acceptance: PASS. No dependency, production source, protected byte,
+  fixture, observation, publisher wire, entitlement or licensing outcome,
+  release tag, branch, or remote ref moved.
+- stop conditions: none.
+- golden-E2E delta: **0** at **11/11**.
