@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-11 · **Version:** v0.17.14 (core-shell) · **Status:** **v0.48 is open at ACTIVATE; v0.47 and v0.17.14 are closed locally and unpublished; v0.46 and v0.17.13, v0.45 and v0.17.12, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `357feb5bf4ec6d5a166524bd923b87ab1a175f97` carries the v0.17.14 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9 through v0.17.14 remain unpublished, and v0.17.6 remains local-only. Exact v0.47 evidence candidate `eee9dd42263938dfb914002a00672cb12f00842d` passes hosted run `31466716729`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade receipts and attestations accepted and **0** rejected; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The v0.48 activation worktree passes all **21/21 substantive `ci-local` jobs**; its final append-only progress job remains intentionally pending until the implementation commit exists. Permission-capable Python 3.11 and independent Python 3.12 each pass **404/404** with the single accepted Starlette warning non-fatal, the registered self-test passes **18/18 rules / 130 controls**, and golden passes **11/11** with zero delta. Dependency-free plus installed R15 remain exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved through activation.
+**As of:** 2026-08-11 · **Version:** v0.17.14 (core-shell) · **Status:** **v0.48 is open after E0; v0.47 and v0.17.14 are closed locally and unpublished; v0.46 and v0.17.13, v0.45 and v0.17.12, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `357feb5bf4ec6d5a166524bd923b87ab1a175f97` carries the v0.17.14 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9 through v0.17.14 remain unpublished, and v0.17.6 remains local-only. Exact v0.47 evidence candidate `eee9dd42263938dfb914002a00672cb12f00842d` passes hosted run `31466716729`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade receipts and attestations accepted and **0** rejected; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The v0.48 E0 worktree passes the complete permission-capable local gate **22/22**. Clean constrained Python 3.11.4 and Python 3.12.13 each pass **404/404** with the single accepted Starlette warning non-fatal, the independent registered self-test passes **18/18 rules / 130 controls**, and standalone golden passes **11/11** with zero delta. Dependency-free plus installed R15 remain exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved through E0.
 
 ## Remote witness expectations
 
@@ -89,6 +89,74 @@ pattern, and the full **130-control** self-test then passed. No invariant reach
 was reduced. No dependency, production source, protected byte, observation,
 fixture, publisher wire, entitlement/licensing outcome, release tag, branch, or
 remote ref moved. No activation stop condition fired.
+
+**v0.48 E0 — entering state reconstructed from execution (measured
+2026-08-11).** Every source-export hypothesis was settled at a named tree;
+none is established merely by appearing in the runbook.
+
+- **H1 confirmed.** Object reads and the first-parent walk prove release
+  parent `357feb5bf4ec6d5a166524bd923b87ab1a175f97` -> immediate closing child
+  `fa024c693742fc0cea586ee0811053419481768b` <- annotated object
+  `3690a2799ca553849ad5a53526e89c7d2bd464d2`; entering audit child
+  `abdaf808f7dbeef5a3a9a8a8ffca9d6d89f68014` is the closing commit's
+  immediate child.
+- **H2 confirmed by fresh readback.** Remote
+  `main=993813c755e9f759a4ee165954c7a1df984f6b10`; v0.17.7 and v0.17.8 are
+  present, while v0.17.6 and v0.17.9-v0.17.14 are absent. The entering audit
+  child is exactly **120 first-parent commits** beyond remote main.
+- **H3 confirmed by execution.** A detached exact v0.17.14 checkout passes
+  `cycle-check`.
+- **H4 confirmed.** Project-root `export-check` at exact entering tree
+  `abdaf808f7dbeef5a3a9a8a8ffca9d6d89f68014` reports **2,927,530 bytes /
+  158 tracked entries / 2 retained cycles**, leaving **72,470 bytes / 2.42%
+  / 0.34 high-water cycles** below the ceiling and standing **358,142 bytes
+  above** attention.
+- **H5 confirmed without residue.** Closing tree
+  `fa024c693742fc0cea586ee0811053419481768b` to its entering audit child is
+  exactly **+669 export bytes**: `STATE.md` **+537** and
+  `PROGRESS-v0.47.md` **+132**, with no other path changed.
+- **H6 confirmed.** At the entering tree the retained v0.46-v0.47 cycle
+  documents total **158,773 raw bytes / 4 paths** against the unchanged
+  **197,953-byte** boundary: v0.46 is **81,854**, v0.47 is **76,919**, and
+  headroom is **39,180**.
+- **H7 confirmed.** Exact v0.46-audit-child
+  `40bfae62cb6531a93b8b490fe1e2acf2cb222952` to v0.47-audit-child
+  `abdaf808f7dbeef5a3a9a8a8ffca9d6d89f68014` exports move **+34,016 =
+  +4,793 retained-pair transform + 29,223 non-cycle growth**. The realized
+  non-cycle term lies below C57's prior **30,425-31,420** band.
+- **H8 confirmed.** Entering `STATE.md` is **366,407 / 453,741 bytes** and
+  is **27,719 bytes** larger than at the prior audit child, exactly **94.9%**
+  of the **29,223-byte** non-cycle term; the fully attributed residue is
+  **1,504 bytes**.
+- **H9 confirmed.** Raw entering-tree constructions delimit Grant E at
+  **84,896 bytes** from State offset **237,547** to permanent-tail marker
+  **322,443**, Grant H at the exact v0.47 pair's **76,919 bytes**, and Grant
+  J at **70,541 bytes** from `CHANGELOG.md` offset **19,817** through its
+  **90,358-byte** EOF, totaling **232,356 bytes**.
+- **H10 confirmed by construction.** Initial activation commit
+  `13a5c0b1daa1be0c793e6bf92ddc650173ab2c79` removes the **81,854-byte**
+  v0.46 pair and adds **47,672 bytes** of initial v0.48 runbook/progress,
+  plus a measured **-272-byte** remainder. The exact transform is therefore
+  **-34,454 bytes**, and the initial activation export sits below entering.
+  This one-time credit is not a slope change.
+- **H11 confirmed.** Outside the bounded activation window every measured
+  `git status --porcelain` population is empty. During activation the initial
+  untracked set was exactly the operator-supplied runbook and then exactly
+  that runbook plus the required progress skeleton; no unexpected path
+  appeared.
+- **H12 confirmed.** Executed controls derive **18 rules / 130 fail-before
+  controls / 9 exemptions / 3 retractions / 34 ledger rows**. The v0.47
+  closing checklist reconciles **372 checked / 363 matched / 363 commits
+  resolved / 9 exemptions / 3 retractions**.
+
+The complete permission-capable `./run ci-local` passes **22/22 jobs**. After
+clean constrained rebuilds, Python **3.11.4** and **3.12.13** each resolve the
+exact **21-package** set and independently pass **404/404** with no skips or
+failures and the same single accepted Starlette warning. The separately
+executed registered self-test passes **18/18 rules / 130 controls**, and
+standalone golden passes **11/11**, delta zero. All H1-H12 values are
+confirmed; no hypothesis is refuted or unmeasurable. No E0 stop condition
+fired.
 
 **v0.47 ACTIVATE — capacity-convention correction cycle assembled (measured
 2026-08-11).** The declaration now resolves v0.47 and names the new runbook and
