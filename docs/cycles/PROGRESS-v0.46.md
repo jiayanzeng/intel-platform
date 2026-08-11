@@ -190,3 +190,37 @@ Entries are append-only; corrections are new dated entries.
   fixture, observation, publisher wire, tag, branch, or remote ref moved.
 - stop conditions: none.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · ARCHIVE — grant disposition
+
+- owner: Codex
+- runbook: `TASKS-v0.46-EXECUTION.md`
+- commit: 60a70010be6b9764211433791afe7fe19a613db3
+- grant acceptance: PASS. Grants E, J, and K were all `not-granted`. Grant E
+  leaves its **84,896-byte** State construction unspent, Grant J leaves its
+  **70,541-byte** Changelog construction unspent, and K selects neither an
+  archive depth nor a region. The two one-time constructions total **155,437
+  bytes**; the latest observed **29,049-byte** State growth component remains
+  unoffset. Exactly **0 bytes** were authorized or moved.
+- artifact acceptance: PASS. No `docs/state-archive/` byte, source region,
+  structural manifest pin, Repomix exclusion, section reference, or accepted
+  boundary changed. Schema validation passes at **schema 2 / 3 artifacts / 339
+  pins**, and complete verification matches **3/3 artifacts / 339/339 pins**.
+- boundary acceptance: PASS. Exact implementation State is **325,963 /
+  453,741 bytes**. Exact implementation export is **2,858,677 bytes / 158
+  tracked entries / 2 retained cycles**; the fired export-attention clause is
+  recorded as an unheld Grant E lever while the State boundary remains bound.
+- executable acceptance: PASS. `version-check` derives **0.17.12** from all
+  five authorities. The permission-capable full matrix passes **22/22 jobs**,
+  including Python 3.11.4 **404/404**, registered self-test **18/18 rules / 130
+  controls**, and embedded golden **11/11**. Independent Python 3.12.13 passes
+  **404/404**; standalone golden passes **11/11**.
+- evidence acceptance: PASS. A mistyped unsupported manifest-verifier flag
+  failed and was rejected as non-evidence. The actual schema-validation and
+  complete-verification entry points then passed and supply the recorded
+  results.
+- scope acceptance: PASS. No dependency, runtime source, protected byte,
+  fixture, observation, publisher wire, release tag, branch, remote ref,
+  archive file, or structural manifest changed.
+- stop conditions: none.
+- golden-E2E delta: **0** at **11/11**.
