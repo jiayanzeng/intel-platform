@@ -50,3 +50,56 @@ Entries are append-only; corrections are new dated entries.
   substantive lane and failed only its intentional append-only-progress check
   because this first entry did not yet exist.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · E0 — entering-state reconstruction
+
+- owner: Codex
+- runbook: `TASKS-v0.46-EXECUTION.md`
+- commit: 13e2ec135253beaad3840837459f95324f483561
+- hypothesis acceptance: PASS. H1-H11 are confirmed by execution; H12 is
+  refuted only in its ledger-cardinality field. The canonical table has **34**
+  rows, not 35; its **18 rules / 130 controls / 9 exemptions / 3 retractions**
+  and checklist figures are confirmed.
+- topology acceptance: PASS. Object reads prove annotated object `eb372265…`
+  -> closing commit `1d7ca3a…` -> release parent `f1d2e67…`, with entering
+  audit child `34be4a9…` immediate. Direct origin readback keeps the stated
+  present/absent tags exact and measures **82** first-parent commits beyond
+  remote main. An exact detached v0.17.12 checkout passes `cycle-check` and was
+  removed. No ref moved.
+- export acceptance: PASS. Exact entering tree exports **2,856,012 bytes / 158
+  tracked entries / 2 retained cycles**, **286,624 bytes above** attention and
+  with **143,988 bytes / 0.67 high-water cycles** of ceiling runway. Exact E0
+  implementation commit exports **2,839,727 bytes**.
+- byte-attribution acceptance: PASS without residue. The **669-byte**
+  audit-child increase is exactly State **+537** plus v0.45 progress **+132**.
+  v0.45's **+1,816** net export change equals the **-29,516** retained-pair
+  transform plus **+31,332** non-cycle growth.
+- recurring-growth acceptance: PASS without residue. State contributes
+  **+29,049** (**92.7%**) of the non-cycle term; Architecture **+534**,
+  Changelog **+1,276**, README **-38**, the invariant registry **-12**, and the
+  canonical ledger **+523** total the remaining **+2,283**. Changelog is the
+  largest non-State contributor.
+- retained-set acceptance: PASS. The entering raw set is **146,903 bytes / 4
+  paths**, comprising v0.44 **74,777** plus v0.45 **72,126**, with **51,050
+  bytes** of boundary headroom. Like-for-like pairs decreased **2,651**, while
+  the prior **2,783** statement compared closing and audit-child stages.
+- lever acceptance: PASS. Exact raw entering constructions are Grant E
+  **84,896**, Grant H **72,126**, and Grant J **70,541**, totaling **227,563
+  bytes**. No grant executed.
+- classifier acceptance: PASS. Exact entering checklist reconciliation is
+  **356 checked / 347 matched / 347 commits resolved / 9 exemptions**; the
+  registry remains **18 rules / 130 controls**, and the ledger has **34**
+  subjects. Entering and committed untracked populations are empty.
+- executable acceptance: PASS. The permission-capable full matrix passes
+  **22/22 jobs**, including Python 3.11.4 **404/404** and embedded golden
+  **11/11**. Independent Python 3.12.13 passes **404/404**; standalone
+  registered self-test passes **18/18 rules / 130 controls**, and standalone
+  golden passes **11/11**.
+- scope acceptance: PASS. Exact E0 State is **319,160 / 453,741 bytes**. No
+  dependency, runtime source, protected byte, fixture, observation, publisher
+  wire, tag, branch, or remote ref moved.
+- stop conditions: none. The first post-edit export attempt was rejected as
+  non-evidence after sandboxed DNS prevented Repomix resolution; the identical
+  permission-capable project-root command passed and supplies the recorded
+  figure.
+- golden-E2E delta: **0** at **11/11**.
