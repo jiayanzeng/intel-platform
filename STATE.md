@@ -157,6 +157,26 @@ Starlette warning. The complete registered self-test passes **18/18 rules /
 H1-H12 constructions match their authored values exactly; H10's stage-mixed
 headroom is the sole refutation. No E0 stop condition fired.
 
+**v0.47 RETENTION — depth two retained by derivation (measured
+2026-08-11).** No operator message through Step 2 contains Grant H's exact
+required block. The executed disposition is therefore `not-granted`, not
+`not-applicable`; the single `CYCLE_RETENTION_DEPTH` authority remains **2**
+cycles and the accepted **3,000,000-byte** ceiling and **197,953-byte**
+cycle-document boundary do not move.
+
+`expected_retained_cycle_paths` derives exactly v0.46-v0.47, and
+`cycle-check` independently verifies the matching Repomix exclusion through
+v0.45. No omitted, optional, skipped-cycle, independently restated, or
+cross-version-family retained set appears. At the exact Step 2 implementation
+tree, the four retained files measure **133,749 raw bytes** against the
+**197,953-byte** boundary, leaving **64,204 bytes**. Grant H recovers **0
+bytes** because it was not issued; its entering-tree **81,854-byte**
+construction remains unspent. The focused retention/deferral controls,
+`cycle-check`, project-root `export-check`, and the unchanged golden pipeline
+pass. No dependency, production source, protected byte, fixture, observation,
+publisher wire, entitlement or licensing outcome, tag, branch, or remote ref
+moves, and no Step 2 stop condition fires.
+
 **v0.46 ACTIVATE — two-boundary capacity cycle assembled (measured
 2026-08-11).** The declaration resolves v0.46 and names the new runbook and
 append-only progress record above the permanent operating contract. The single

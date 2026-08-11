@@ -670,8 +670,8 @@ observations, and active actions live only in `docs/DEFERRED.md`. This runbook d
 not reproduce that table.
 
 - **Ledger migration result:** `completed`
-- **Retention-depth disposition:** measured at Step 2
-- **Retention depth:** `2` cycles entering; Step 2 records the accepted value
+- **Retention-depth disposition:** `not-granted`
+- **Retention depth:** `2` cycles
 
 Step 2 measures Grant H's presence on execution date and replaces both retention
 fields from that outcome. The entering accepted depth is `2` cycles.
@@ -727,7 +727,7 @@ fields from that outcome. The entering accepted depth is `2` cycles.
 
 - [x] ACTIVATE
 - [x] E0
-- [ ] RETENTION
+- [x] RETENTION
 - [ ] CAPACITY
 - [ ] ARCHIVE
 - [ ] PUBLISH
