@@ -239,3 +239,27 @@ Entries are append-only; corrections are new dated entries.
   branch, or remote ref moved.
 - stop conditions: none.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-12 · ARCHIVE — dormant-grant dispositions
+
+- owner: Codex
+- runbook: `TASKS-v0.49-EXECUTION.md`
+- commit: 64c1193e1cd17f70fc459881aa6880d6feaa71f4
+- grant acceptance: PASS. Grant E is `not-granted`; exact entering State
+  offsets **266,408-351,304** leave **84,896 bytes** unspent. Grant J is
+  `not-granted`; Changelog offsets **21,131-91,672** leave **70,541 bytes**
+  unspent. Grant K is `not-granted` and creates no depth, selection, recurring
+  offset, standing authorization, or proxy. Every branch moves **0 bytes**.
+- manifest acceptance: PASS. No archive or protected byte moves; fresh
+  verification matches **3 artifacts / 339 pins**, and the manifest remains
+  **200,440 / 1,048,576 bytes**.
+- identity acceptance: PASS. `version-check` derives **0.17.15** from all five
+  authorities and three current restatements.
+- governed review-export measurement: tree=`64c1193e1cd17f70fc459881aa6880d6feaa71f4`; bytes=`2963010`
+- executable acceptance: PASS. Exact export is **2,963,010 / 3,000,000**,
+  State is **414,604 / 453,741**, and `cycle-check` passes.
+- scope acceptance: PASS. No section reference, dependency, production source,
+  archive, fixture, observation, publisher wire, entitlement/licensing outcome,
+  protected byte, tag, branch, or remote ref moved.
+- stop conditions: none.
+- golden-E2E delta: **0** at **11/11**.
