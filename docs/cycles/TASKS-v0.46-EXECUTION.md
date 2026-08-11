@@ -830,7 +830,7 @@ depth remains `2` cycles.
 - [x] E0
 - [x] RETENTION
 - [x] CAPACITY
-- [ ] ARCHIVE
+- [x] ARCHIVE
 - [ ] PUBLISH
 - [ ] RE-MEASURE
 - [ ] R-CLOSE
