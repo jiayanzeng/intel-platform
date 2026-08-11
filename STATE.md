@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-11 · **Version:** v0.17.13 (core-shell) · **Status:** **v0.47 is active; v0.46 and v0.17.13 are closed locally and unpublished; v0.45 and v0.17.12, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `505b285d031cd07be6acd06c673d60a3de473813` carries the v0.17.13 authorities and is the immediate parent of its tagged closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, v0.17.11, v0.17.12, and v0.17.13 remain unpublished, and v0.17.6 remains local-only. Exact entering audit child `40bfae62cb6531a93b8b490fe1e2acf2cb222952` is **102 first-parent commits** beyond published `main`. Exact v0.46 evidence candidate `9fe9715f5cec6d23474184a93c0126458403c0eb` remains the latest hosted release-grade evidence at run `31453296027`, attempt **1**, with **9/9** blocking identities and **9/9** receipts and attestations accepted. Fresh activation reconstruction passes the registered self-test at **18/18 rules / 130 controls**, detached v0.17.13 lifecycle reconciliation, protected schema and bytes at **3 artifacts / 339 pins**, and dependency-free plus installed R15 at **6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved during activation.
+**As of:** 2026-08-11 · **Version:** v0.17.13 (core-shell) · **Status:** **v0.47 is active; v0.46 and v0.17.13 are closed locally and unpublished; v0.45 and v0.17.12, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `505b285d031cd07be6acd06c673d60a3de473813` carries the v0.17.13 authorities and is the immediate parent of its tagged closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, v0.17.11, v0.17.12, and v0.17.13 remain unpublished, and v0.17.6 remains local-only. Exact entering audit child `40bfae62cb6531a93b8b490fe1e2acf2cb222952` is **102 first-parent commits** beyond published `main`. Exact v0.47 evidence candidate `eee9dd42263938dfb914002a00672cb12f00842d` is the latest hosted release-grade evidence at run `31466716729`, attempt **1**, with **9/9** blocking identities, **9/9** receipts, and **9/9** attestations accepted and **0** rejected. Fresh exact-candidate verification passes the registered self-test at **18/18 rules / 130 controls**, the local matrix at **22/22 jobs**, both local/hosted Python population comparisons at an equivalent **404**, protected schema and bytes at **3 artifacts / 339 pins**, and dependency-free plus installed R15 at **6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved during RE-MEASURE.
 
 ## Remote witness expectations
 
@@ -19,6 +19,7 @@
 - **Remote witness expected ref:** `refs/heads/codex/v0.44-evidence-6ec0b15` = `6ec0b150d02de5c6e6e04856b2f350876aff4844`
 - **Remote witness expected ref:** `refs/heads/codex/v0.45-evidence-b92e4d0` = `b92e4d09ccc6fb417e82fdddc78536a6f2178491`
 - **Remote witness expected ref:** `refs/heads/codex/v0.46-evidence-9fe9715` = `9fe9715f5cec6d23474184a93c0126458403c0eb`
+- **Remote witness expected ref:** `refs/heads/codex/v0.47-evidence-eee9dd4` = `eee9dd42263938dfb914002a00672cb12f00842d`
 - **Remote witness absent ref:** `refs/tags/v0.8.0`
 - **Remote witness absent ref:** `refs/tags/v0.8.0^{}`
 - **Remote witness absent ref:** `refs/tags/v0.10.2`
@@ -301,6 +302,64 @@ object `66ee2cbbe374b99722bec49b8176571777aaa899` -> target
 tag object, target, branch, protected byte, dependency, production source,
 fixture, observation, entitlement, licensing outcome, or publisher wire
 moves. The cycle continues to an unpublished local close under DR70.
+
+**v0.47 RE-MEASURE — exact candidate authenticated at release grade (measured
+2026-08-11).** Step 7 will create a release parent, so the hosted condition
+fires. Before dispatch, the evidence candidate was pinned as exact clean commit
+`eee9dd42263938dfb914002a00672cb12f00842d`, the PUBLISH audit child and
+immediate child of implementation commit
+`8fa364e1ccd9cae694e764c038cf0a00e05598a5`. The attestation preflight used
+required and observed GitHub CLI **2.96.0**, accepted immutable historical run
+`30726156221` at **7/7** with every strict flag, and proved its wrong-signer
+negative control rejects the bundle set.
+
+Immediately before the single non-force evidence push, complete origin
+enumeration showed **67 refs** and the candidate ref absent. Fresh post-push
+enumeration measures **68 refs**: the sole new ref is
+`refs/heads/codex/v0.47-evidence-eee9dd4` at the exact candidate. Remote
+`main` remains `993813c755e9f759a4ee165954c7a1df984f6b10`; v0.17.7 and
+v0.17.8 remain present, while v0.17.6 and v0.17.9-v0.17.13 remain absent.
+The standing evidence-ref authority moved no publication ref, and Grant G
+remains unissued.
+
+Explicit `publish_evidence=true` workflow dispatch **31466716729**, attempt
+**1**, ran on that exact evidence ref and candidate. All **9/9** blocking
+identities pass: core, golden, lint, offline MSRV, net, net MSRV declared-floor
+refusal, net MSRV floor success, and shell Python 3.11 and 3.12. Dependency
+drift remains report-only and was skipped; it is not counted as blocking. Each
+blocking identity emitted one receipt and one Sigstore bundle.
+
+The strict release-grade verifier binds repository
+`jiayanzeng/intel-platform`, workflow `.github/workflows/ci.yml`, source
+digest `eee9dd42263938dfb914002a00672cb12f00842d`, and source ref
+`refs/heads/codex/v0.47-evidence-eee9dd4`. It accepts **9/9 receipts** and
+**9/9 attestations**, rejects **0**, observes one complete run matrix, and
+records required/observed GitHub CLI **2.96.0**. The executable seven-trigger
+audit completes at **5 deferred / 2 promoted / 0 deferred subsystems
+implemented**; exact cosine at the largest evidenced **2,600-document** corpus
+measures p95 **8.597917 ms** below the protected **16.264 ms** anchor.
+
+One mistyped receipt-directory invocation produced the verifier's explicit
+zero-receipt path. That invocation is rejected as vacuous and excluded before
+release verification; the accepted invocation names the actual flat
+directories containing exactly **9 receipt JSON files / 9 bundles**. A separate
+sandbox-confined Python 3.12 attempt denied loopback binds and `ps` and is
+likewise `not measured`; the permission-capable rerun passes **404/404**.
+
+At the exact clean candidate, permission-capable `./run ci-local` passes all
+**22/22 jobs**, invariant self-test passes **18/18 rules / 130 controls**, and
+golden passes **11/11** with zero delta. Independently captured local Python
+3.11 and 3.12 populations each pass **404/404** with no skip. The repository
+comparator derives, for each version, hosted **403 passed + 1** named,
+reasoned, `on_site` skip as equivalent to local **404**, with collected and
+equivalent-passed populations both **404**. The known single Starlette warning
+remains non-fatal in both local suites.
+
+The evidence candidate is **115 first-parent commits** beyond published
+`main`. No receipt or attestation is rejected; no dependency, production
+source, public response domain, protected byte, fixture, observation,
+publisher wire, release tag, publication ref, entitlement, or licensing
+outcome moved. No RE-MEASURE stop condition fired.
 
 **v0.46 ACTIVATE — two-boundary capacity cycle assembled (measured
 2026-08-11).** The declaration resolves v0.46 and names the new runbook and

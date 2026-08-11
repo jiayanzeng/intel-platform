@@ -731,7 +731,7 @@ fields from that outcome. The entering accepted depth is `2` cycles.
 - [x] CAPACITY
 - [x] ARCHIVE
 - [x] PUBLISH
-- [ ] RE-MEASURE
+- [x] RE-MEASURE
 - [ ] R-CLOSE
 
 *Box ids match the `PROGRESS-v0.47.md` entry ids exactly.*
