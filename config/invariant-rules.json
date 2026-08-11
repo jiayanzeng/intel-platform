@@ -1620,6 +1620,25 @@
         }
       ],
       "fail_before_note": "invariant-scan: R18 FAIL: a retired basename or vacated family pattern was accepted outside the dated-history allowance"
+    },
+    {
+      "id": "R19",
+      "claim": "Every registered governed directional growth series carries at least three consecutive cycle@stage=value witnesses, all members of a series use one measurement stage, the export and State series share the same cycle/stage population, and each displayed window is derived from its members.",
+      "source": "docs/cycles/TASKS-v0.49-EXECUTION.md Step 4; DR78, DR79, and C67",
+      "scope": "The two machine-readable Governed directional series markers in the review-export governed row of ARCHITECTURE.md. Each member identifies its cycle, measurement stage, and value; the checker rejects malformed or missing populations, a cross-kind member, nonconsecutive cycles, cross-metric population disagreement, and a window not equal to the member-derived minimum and maximum. The registered mutation replaces the exact v0.48 audit-child-stage export member with the superseded 25,647-byte release-parent-stage member.",
+      "fail_before": [
+        {
+          "file": "ARCHITECTURE.md",
+          "find": "v0.48@audit-child-to-audit-child=30495`; window=`29223-30495`.",
+          "replace_with": [
+            "v0.48@release-parent-to-release-parent=25647`; window=`25647-30425`."
+          ],
+          "expected_fail": "governed directional export series mixes measurement stages: v0.46=audit-child-to-audit-child, v0.47=audit-child-to-audit-child, v0.48=release-parent-to-release-parent",
+          "expected_file": "ARCHITECTURE.md",
+          "expected_anchor": "Governed directional series: metric=`export`; members=`v0.46@audit-child-to-audit-child=30425,v0.47@audit-child-to-audit-child=29223,v0.48@release-parent-to-release-parent=25647`; window=`25647-30425`."
+        }
+      ],
+      "fail_before_note": "invariant-scan: R19 FAIL: a governed directional series accepted a cross-kind member, a vacuous or malformed witness population, a mismatched cross-metric population, or a non-derived window"
     }
   ]
 }

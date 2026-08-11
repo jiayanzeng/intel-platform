@@ -155,6 +155,17 @@ DATED_CYCLE_RECORD = re.compile(
     r"^(?:TASKS|PROGRESS)-v[0-9]+(?:\.[0-9]+)*"
     r"(?:-EXECUTION)?\.md$"
 )
+GOVERNED_DIRECTIONAL_SERIES_PREFIX = "Governed directional series:"
+GOVERNED_DIRECTIONAL_SERIES_RE = re.compile(
+    r"Governed directional series: metric=`(?P<metric>[a-z]+)`; "
+    r"members=`(?P<members>[^`]+)`; "
+    r"window=`(?P<lower>[0-9]+)-(?P<upper>[0-9]+)`\."
+)
+GOVERNED_DIRECTIONAL_MEMBER_RE = re.compile(
+    r"(?P<cycle>v[0-9]+(?:\.[0-9]+)*)@"
+    r"(?P<stage>[a-z][a-z0-9-]*-to-[a-z][a-z0-9-]*)="
+    r"(?P<value>[0-9]+)"
+)
 SECRET_ASSIGNMENT = re.compile(
     r"(?m)^\s*(?:export\s+)?"
     r"[A-Z][A-Z0-9_]*(?:API_KEY|TOKEN|SECRET|PASSWORD)"
@@ -4440,6 +4451,128 @@ def r18_findings(root: Path) -> list[str]:
     return findings
 
 
+def r19_findings(root: Path) -> list[str]:
+    """Require each governed directional series to use one measured stage."""
+    relative = Path("ARCHITECTURE.md")
+    path = root / relative
+    try:
+        source = path.read_text()
+    except OSError as error:
+        raise ConfigError(f"{relative}: {error}") from error
+
+    matches = list(GOVERNED_DIRECTIONAL_SERIES_RE.finditer(source))
+    findings: list[str] = []
+    if source.count(GOVERNED_DIRECTIONAL_SERIES_PREFIX) != len(matches):
+        findings.append(
+            f"{relative}:1: governed directional series marker is malformed"
+        )
+        return findings
+    if len(matches) != 2:
+        findings.append(
+            f"{relative}:1: governed directional series requires exactly "
+            f"export and state markers, found {len(matches)}"
+        )
+        return findings
+
+    shapes: dict[str, list[tuple[tuple[int, ...], str, int]]] = {}
+    for match in matches:
+        line_start = source.rfind("\n", 0, match.start()) + 1
+        line_end = source.find("\n", match.end())
+        if line_end < 0:
+            line_end = len(source)
+        if not source[line_start:line_end].startswith(
+            "| review-export size and retention bound ("
+        ):
+            findings.append(
+                f"{location(root, path, source, match.start())}: governed "
+                "directional series must occur in the review-export "
+                "governed row's measured cell"
+            )
+            continue
+
+        metric = match.group("metric")
+        if metric not in {"export", "state"} or metric in shapes:
+            findings.append(
+                f"{location(root, path, source, match.start())}: governed "
+                f"directional series metric is duplicate or unknown: {metric}"
+            )
+            continue
+
+        raw_members = match.group("members").split(",")
+        members = [
+            GOVERNED_DIRECTIONAL_MEMBER_RE.fullmatch(raw)
+            for raw in raw_members
+        ]
+        if len(members) < 3 or any(member is None for member in members):
+            findings.append(
+                f"{location(root, path, source, match.start())}: governed "
+                f"directional {metric} series requires at least three valid "
+                "cycle@stage=value witnesses"
+            )
+            continue
+
+        parsed: list[tuple[tuple[int, ...], str, int]] = []
+        labels: list[str] = []
+        for member in members:
+            assert member is not None
+            cycle_label = member.group("cycle")
+            version = tuple(
+                int(part) for part in cycle_label[1:].split(".")
+            )
+            stage = member.group("stage")
+            parsed.append((version, stage, int(member.group("value"))))
+            labels.append(f"{cycle_label}={stage}")
+
+        stages = {stage for _, stage, _ in parsed}
+        # Invariant R19 control site: cross-kind directional member rejection.
+        if len(stages) != 1:
+            findings.append(
+                f"{location(root, path, source, match.start())}: governed "
+                f"directional {metric} series mixes measurement stages: "
+                + ", ".join(labels)
+            )
+            continue
+
+        versions = [version for version, _, _ in parsed]
+        consecutive = all(
+            len(previous) == len(current)
+            and previous[:-1] == current[:-1]
+            and current[-1] == previous[-1] + 1
+            for previous, current in zip(versions, versions[1:])
+        )
+        if not consecutive:
+            findings.append(
+                f"{location(root, path, source, match.start())}: governed "
+                f"directional {metric} series cycles are not consecutive"
+            )
+            continue
+
+        values = [value for _, _, value in parsed]
+        declared_window = (int(match.group("lower")), int(match.group("upper")))
+        derived_window = (min(values), max(values))
+        if declared_window != derived_window:
+            findings.append(
+                f"{location(root, path, source, match.start())}: governed "
+                f"directional {metric} window {declared_window[0]}-"
+                f"{declared_window[1]} disagrees with member-derived "
+                f"{derived_window[0]}-{derived_window[1]}"
+            )
+            continue
+        shapes[metric] = parsed
+
+    if set(shapes) == {"export", "state"}:
+        export_shape = [(version, stage) for version, stage, _ in shapes["export"]]
+        state_shape = [(version, stage) for version, stage, _ in shapes["state"]]
+        if export_shape != state_shape:
+            first = matches[0]
+            findings.append(
+                f"{location(root, path, source, first.start())}: governed "
+                "directional export and state series do not share one "
+                "cycle/stage population"
+            )
+    return findings
+
+
 CHECKLIST_CONTROL_MARKERS = {
     "all-unbolded": (
         "Invariant R13 control site: bold and plain checked task boxes."
@@ -5111,6 +5244,7 @@ CHECKS: dict[str, Callable[[Path], list[str]]] = {
     "R16": r16_findings,
     "R17": r17_findings,
     "R18": r18_findings,
+    "R19": r19_findings,
 }
 
 

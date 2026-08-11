@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-12 · **Version:** v0.17.15 (core-shell) · **Status:** **v0.49 is active; v0.48 and v0.17.15 are closed locally and unpublished; v0.47 and v0.17.14, v0.46 and v0.17.13, v0.45 and v0.17.12, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `1b01cb3fc7de6c61758a8bfb75eae4bd89e1ebef` carries the v0.17.15 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9 through v0.17.15 remain unpublished, and v0.17.6 remains local-only. Exact v0.48 evidence candidate `46b5e1961591b476f767554b0289301996a33f93` passes hosted run `31487022672`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade receipts and attestations accepted and **0** rejected; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. Exact release parent `1b01cb3fc7de6c61758a8bfb75eae4bd89e1ebef` passes the complete permission-capable local gate **22/22**, independently passes Python 3.12.13 at **404/404** with the single accepted Starlette warning non-fatal, passes the registered self-test at **18/18 rules / 130 controls**, and passes golden at **11/11** with zero delta. Dependency-free and installed R15 checks report **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**, so DR76 selects patch v0.17.15. Grants E, G, H, J, and K remain unissued; no archive or publication ref moves. The v0.49 activation worktree passes all **21/21 substantive** permission-capable local jobs, Python 3.11.4 and 3.12.13 each pass **404/404**, the registered self-test passes **18/18 rules / 130 controls**, and golden passes **11/11** with zero delta. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved through activation.
+**As of:** 2026-08-12 · **Version:** v0.17.15 (core-shell) · **Status:** **v0.49 is active; v0.48 and v0.17.15 are closed locally and unpublished; v0.47 and v0.17.14, v0.46 and v0.17.13, v0.45 and v0.17.12, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `1b01cb3fc7de6c61758a8bfb75eae4bd89e1ebef` carries the v0.17.15 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9 through v0.17.15 remain unpublished, and v0.17.6 remains local-only. Exact v0.48 evidence candidate `46b5e1961591b476f767554b0289301996a33f93` passes hosted run `31487022672`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade receipts and attestations accepted and **0** rejected; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. Exact release parent `1b01cb3fc7de6c61758a8bfb75eae4bd89e1ebef` passes the complete permission-capable local gate **22/22**, independently passes Python 3.12.13 at **404/404** with the single accepted Starlette warning non-fatal, passes the registered self-test at **18/18 rules / 130 controls**, and passes golden at **11/11** with zero delta. Dependency-free and installed R15 checks report **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**, so DR76 selects patch v0.17.15. Grants E, G, H, J, and K remain unissued; no archive or publication ref moves. The v0.49 KIND worktree passes all **22/22** permission-capable local jobs with Python 3.11.4 at **405/405**, the registered self-test at **19/19 rules / 131 controls**, and golden at **11/11** with zero delta. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved through KIND.
 
 ## Remote witness expectations
 
@@ -289,6 +289,31 @@ Applying E+H+J at entering still leaves export **151,346 above** attention, so
 **151,347** more bytes must leave to finish strictly below it. All levers are
 unissued and no projection is relief. No §6 disagreement remains beyond the
 recorded H5, H7, H8, H12, and F7 refutations. No CAPACITY stop condition fired.
+
+**v0.49 KIND — same-stage prohibition made executable (measured
+2026-08-12).** Registered invariant R19 derives exactly two nonempty governed
+directional series from the review-export Architecture row. Each has three
+consecutive cycle/stage/value witnesses (v0.46-v0.48); both share the
+`audit-child-to-audit-child` population, and their displayed windows are
+re-derived from member values.
+
+The exact pre-rule commit `763452c…` was reconstructed in a detached worktree
+with the v0.48 export member planted as
+`release-parent-to-release-parent=25647`. The old entry point passed all
+**18/18 rules / 130 controls**, proving the nonempty mixed-stage construction
+was previously accepted. At the tracked worktree, R19's registered
+`fail_before` plants that same **25,647-byte** member and fails at
+`ARCHITECTURE.md:607` because it mixes two audit-child stages with one release
+parent stage. The unmutated same-kind population passes; focused R19 tests pass
+**1/1**, and the complete self-test passes **19/19 rules / 131 controls**.
+
+The first full gate exposed an implementation assumption that the governed
+row would forever retain its historical `(v0.28)` suffix. R19 was corrected
+to select the cycle-neutral row prefix while retaining the exact governed-row
+scope; no trigger or existing rule was weakened. The rerun passes all
+**22/22** local jobs, Python 3.11.4 **405/405**, golden **11/11**, zero Rust
+warnings, and unchanged protected artifacts. No dependency, production source,
+public surface, or ref moved. No KIND stop condition fired.
 
 **v0.48 ACTIVATE — directional-capacity cycle assembled (measured
 2026-08-11).** The declaration resolves v0.48 and names the new runbook and
