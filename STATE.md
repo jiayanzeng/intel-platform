@@ -315,6 +315,22 @@ scope; no trigger or existing rule was weakened. The rerun passes all
 warnings, and unchanged protected artifacts. No dependency, production source,
 public surface, or ref moved. No KIND stop condition fired.
 
+**v0.49 ARCHIVE — all three dormant grants not granted (measured
+2026-08-12).** No required Grant E, J, or K block was issued. E is
+`not-granted`: its entering-tree State offsets **266,408-351,304** leave the
+exact **84,896-byte** region in place and move **0 bytes**. J is
+`not-granted`: its entering-tree Changelog offsets **21,131-91,672** leave
+**70,541 bytes** in place and move **0 bytes**. K is `not-granted` and creates
+no standing authorization, depth, selection, recurring offset, or proxy.
+
+No archive path or protected byte moved. Fresh verification matches all
+**3 artifacts / 339 pins**; the manifest remains **200,440 / 1,048,576
+bytes**. `version-check` derives **0.17.15** from all five authorities and
+three restatements. Golden remains **11/11**. No section reference,
+dependency, production source, fixture, observation, publisher wire,
+entitlement/licensing outcome, tag, branch, or remote ref moved; no ARCHIVE
+stop condition fired.
+
 **v0.48 ACTIVATE — directional-capacity cycle assembled (measured
 2026-08-11).** The declaration resolves v0.48 and names the new runbook and
 append-only progress record above the permanent contract. Before that
