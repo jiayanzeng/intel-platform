@@ -211,3 +211,36 @@ Entries are append-only; corrections are new dated entries.
   outcome, release tag, branch, or remote ref moved.
 - stop conditions: none.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · PUBLISH — no-grant remote disposition
+
+- owner: Codex
+- runbook: `TASKS-v0.48-EXECUTION.md`
+- commit: 1c9e800dec2eec437879c59eb725add00f4f7c53
+- grant acceptance: PASS, `not-granted`. No operator message contains Grant
+  G's exact block, so no push was attempted and the cycle proceeds to a local
+  close.
+- readback acceptance: PASS. Fresh complete `git ls-remote origin` keeps
+  `HEAD` and `main` at `993813c755e9f759a4ee165954c7a1df984f6b10`,
+  v0.17.7 and v0.17.8 at their exact annotated objects and targets, and
+  v0.17.6 plus v0.17.9-v0.17.14 remote-absent.
+- local-tag acceptance: PASS. All six grant-eligible local tags remain
+  annotated: v0.17.9 object `a7852c55…`, v0.17.10 `ae49b49f…`, v0.17.11
+  `dd7c29e4…`, v0.17.12 `eb372265…`, v0.17.13 `60be8627…`, and v0.17.14
+  `3690a279…`; every independently peeled target matches its recorded closing
+  commit.
+- distance acceptance: PASS. Exact pre-disposition audit commit `4275227…`
+  is **131 first-parent commits** beyond published main; the resulting PUBLISH
+  implementation commit is **132** beyond it. Six release tags stand behind
+  the gate, with v0.17.6 separately permanently withheld.
+- governed review-export measurement: tree=`1c9e800dec2eec437879c59eb725add00f4f7c53`; bytes=`2925479`
+- executable acceptance: PASS. Network-capable `cycle-check` reports a
+  measured **45-ref** remote witness agreeing with main. Version consistency
+  and exact project-root `export-check` pass; implementation export is
+  **2,925,479 / 3,000,000 bytes** and State is **385,011 / 453,741**. Golden
+  passes **11/11**.
+- scope acceptance: PASS. No dependency, runtime source, protected byte,
+  fixture, observation, publisher wire, entitlement/licensing outcome, local
+  tag, branch, publication ref, or any other remote ref moved.
+- stop conditions: none.
+- golden-E2E delta: **0** at **11/11**.
