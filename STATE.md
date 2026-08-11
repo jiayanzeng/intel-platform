@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-12 · **Version:** v0.17.16 (core-shell) · **Status:** **v0.17.16 is selected for an unpublished-local close; v0.49 is active; v0.48 and v0.17.15 are closed locally and unpublished; v0.47 and v0.17.14, v0.46 and v0.17.13, v0.45 and v0.17.12, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `1b01cb3fc7de6c61758a8bfb75eae4bd89e1ebef` carries the v0.17.15 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9 through v0.17.15 remain unpublished, and v0.17.6 remains local-only. Exact v0.49 evidence candidate `1ba96f97d67a854c828783bc82c587c8b4a55c94` passes hosted run `31523049691`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade receipts and attestations accepted and **0** rejected; both repository-computed shell comparisons derive **405** equivalent tests from local **405/405** and hosted **404 passed + 1** named, reasoned, `on_site` skip. The candidate passes the complete permission-capable local gate **22/22**, independently passes Python 3.12.13 at **405/405** with the single accepted Starlette warning non-fatal, passes the registered self-test at **19/19 rules / 131 controls**, and passes golden at **11/11** with zero delta. Dependency-free and installed R15 checks report **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**, so DR82 selects patch v0.17.16. Grants E, G, H, J, and K remain unissued; no archive or publication ref moves. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved through RE-MEASURE.
+**As of:** 2026-08-12 · **Version:** v0.17.16 (core-shell) · **Status:** **v0.49 and v0.17.16 are closed locally and unpublished; v0.48 and v0.17.15, v0.47 and v0.17.14, v0.46 and v0.17.13, v0.45 and v0.17.12, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `7380b25c9a5c32cbfcba9fee14c6ec11394aa8e8` carries the v0.17.16 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9 through v0.17.16 remain unpublished, and v0.17.6 remains local-only. Exact v0.49 evidence candidate `1ba96f97d67a854c828783bc82c587c8b4a55c94` passes hosted run `31523049691`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade receipts and attestations accepted and **0** rejected; both repository-computed shell comparisons derive **405** equivalent tests from local **405/405** and hosted **404 passed + 1** named, reasoned, `on_site` skip. Exact release parent `7380b25c9a5c32cbfcba9fee14c6ec11394aa8e8` passes the complete permission-capable local gate **22/22**, independently passes Python 3.12.13 at **405/405** with the single accepted Starlette warning non-fatal, passes the registered self-test at **19/19 rules / 131 controls**, and passes golden at **11/11** with zero delta. Dependency-free and installed R15 checks report **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**, so DR82 selects patch v0.17.16. Grants E, G, H, J, and K are expressly `not-granted`; no archive or publication ref moves. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved through closing preparation.
 
 ## Remote witness expectations
 
@@ -417,6 +417,71 @@ rejected. Fresh local and remote reads find no direct or peeled v0.17.16 tag.
 Grant G remains `not-granted`, so DR83 selects an unpublished-local close:
 release-parent preparation moves no ref and does not authorize publishing
 v0.17.9 through v0.17.16.
+
+**v0.49 R-CLOSE — v0.17.16 assembled close (measured 2026-08-12).** DR82
+selects patch **v0.17.16** from dependency-free and installed R15 results of
+**0 differences across 6 routes / 31 status-media variants / 112 recursive
+field occurrences**. The cycle corrects capacity series to one audit-child
+measurement kind, makes the mixed-stage prohibition executable, measures all
+dormant grants, authenticates exact hosted evidence, and updates governing
+records; no production runtime behavior, dependency, publisher configuration,
+protected byte, entitlement/licensing outcome, public route, response
+field/type, or serialized `/v1/*` value-domain value moved.
+
+Exact untagged release parent
+`7380b25c9a5c32cbfcba9fee14c6ec11394aa8e8` carries all five authorities at
+0.17.16. `version-check` reports **3** offline pins, **22** offline-floor
+restatements, **2** net-floor restatements, **3** release restatements, and
+**608** tracked files. Its permission-capable gate passes **22/22**; Python
+3.11.4 and 3.12.13 pass **405/405**, invariant self-test passes **19/19 rules /
+131 controls**, both Rust floor pairs behave as specified, protected bytes
+match, and golden passes **11/11** with zero delta.
+
+Exact candidate `1ba96f97d67a854c828783bc82c587c8b4a55c94` and hosted run
+`31523049691`, attempt **1**, pass **9/9** blocking identities; the nine
+receipt/bundle pairs are accepted **9 / rejected 0** under GitHub CLI **2.96.0**
+and exact repository, workflow, source digest, and source ref. Both comparator
+runs derive **405** equivalent tests from local **405/405** and hosted **404
+passed + 1** named, reasoned, `on_site` skip.
+
+The release-parent project-root export is **2,975,404 bytes / 158 tracked
+entries / 2 retained cycles**, leaving **24,596 bytes / 0.82% / 0.11
+high-water cycles** and standing **406,016 bytes above** attention. Spending
+the **52,788-byte** retained-set reservoir crosses during v0.49; without it,
+export fires in **v0.50** before State in **v0.51**. With unissued E+H+J,
+State binds in **v0.54** before export in **v0.58**. The audit-child-stage
+bands remain export **29,223-30,495** and State **27,719-28,861**; no same-kind
+v0.49 audit child exists at this pre-tag tree, so the slope did not change.
+
+Grants E, H, and J remain unissued at **84,896**, **78,383**, and **70,541
+bytes**, totaling **233,820**. Applying all three produces export **2,741,584**,
+still **172,196 bytes above** attention. Release-parent State is **419,807 /
+453,741**; Grant E yields **334,911 / 118,830 headroom**. The corrected v0.48
+term remains **30,495 = State 28,861 + residue 1,634**, fully attributed across
+Architecture **+335**, Changelog **+1,314**, README **−47**, State **+28,861**,
+and Deferred **+32**. None of the five grants executed; six cycles have now
+measured the capacity issue without executing a lever, and no-lever export is
+the next-cycle stop.
+
+Assembled State is **423,711 / 453,741 bytes**. The protected
+manifest remains **200,440 / 1,048,576 bytes**; consecutive complete checks
+match **3/3 artifacts / 339 pins** in **0.10 s / 0.09 s real**. The closing
+retained set is **152,125 / 197,953 raw bytes / 4 paths**;
+the v0.49 pair is **73,742 raw bytes** against v0.48's
+**78,383**, and the runbook is **3,809 bytes** above its
+**45,635-byte** authored blob.
+
+Final readback keeps published
+`main=993813c755e9f759a4ee165954c7a1df984f6b10`; the release parent is its
+**156-first-parent-commit descendant**. Remote v0.17.9-v0.17.16 remain absent,
+v0.17.6 remains withheld, and no public/runtime difference starts a divergence
+count. Grant G is `not-granted`; no publication ref moved.
+
+- **Publication observation date:** 2026-08-12
+- **Publication observation release:** `v0.17.16`
+- **Publication observation status:** `unpublished-local-close`
+- **Publication observation remote:** `origin`
+- **Publication observation tag ref:** `absent`
 
 **v0.48 ACTIVATE — directional-capacity cycle assembled (measured
 2026-08-11).** The declaration resolves v0.48 and names the new runbook and

@@ -336,3 +336,52 @@ Entries are append-only; corrections are new dated entries.
   result.
 - stop conditions: none.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-12 · R-CLOSE — v0.17.16 unpublished-local tagged close
+
+- owner: Codex
+- runbook: `TASKS-v0.49-EXECUTION.md`
+- commit: 7380b25c9a5c32cbfcba9fee14c6ec11394aa8e8
+- result: PASS at the assembled release-parent boundary. DR82 selects patch
+  **v0.17.16**; R15 reports **0 differences across 6 routes / 31 status-media
+  variants / 112 fields**, and no production or public value-domain change
+  fires either minor clause.
+- version acceptance: PASS. All five authorities and three restatements derive
+  0.17.16 across **608** tracked files; Cargo changes only cored's package
+  version in the lockfile.
+- gate acceptance: PASS. Exact release parent passes local **22/22**, Python
+  3.11.4 and 3.12.13 **405/405**, invariant self-test **19/19 rules / 131
+  controls**, golden **11/11**, both Rust floors, lint, and protected artifacts.
+- evidence acceptance: PASS. Candidate `1ba96f97…` and hosted run
+  `31523049691` attempt 1 pass **9/9** identities; **9 receipts / 9 bundles**
+  are accepted and **0** rejected. Both comparators derive **405** equivalent
+  tests from hosted **404 passed + 1** named, reasoned, `on_site` skip.
+- governed review-export measurement: tree=`7380b25c9a5c32cbfcba9fee14c6ec11394aa8e8`; bytes=`2975404`
+- capacity acceptance: PASS. Exact release-parent export is **2,975,404 /
+  3,000,000**, leaving **24,596 / 0.11 high-water cycles**. Reservoir-spent
+  export crosses in v0.49; without it export binds in **v0.50** before State in
+  **v0.51**. E+H+J makes State bind in **v0.54** before export in **v0.58**.
+  Same-kind bands remain export **29,223-30,495** and State **27,719-28,861**;
+  no v0.49 audit child exists yet, so the slope did not change.
+- recovery acceptance: PASS. E/H/J are **84,896 / 78,383 / 70,541 = 233,820
+  bytes**, all unissued. Applying all yields **2,741,584**, still **172,196
+  above** attention. Grant K supplies no quantity. Six cycles measured and
+  executed no lever; the next-cycle no-lever export stop is explicit.
+- artifact acceptance: PASS. Assembled State is **423,711 /
+  453,741**; manifest is **200,440 / 1,048,576**, and consecutive complete
+  checks match **3 artifacts / 339 pins** in **0.10 s / 0.09 s real**.
+- cycle-document acceptance: PASS. Closing retained set is
+  **152,125 / 197,953 bytes / 4 paths**; v0.49 contributes
+  **73,742** against v0.48's **78,383**. The runbook grows
+  **3,809 bytes** from its **45,635-byte** authored blob.
+- pre-tag control acceptance: PASS. Direct v0.17.16 resolution is absent;
+  `cycle-check` reports `local-tag-reconciliation=pre-tag`,
+  `tag-independent-assertions=verified`, and exact release parent
+  `7380b25c9a5c32cbfcba9fee14c6ec11394aa8e8` before any tag exists.
+- publication acceptance: PASS. Complete readback keeps main exact, measures
+  release parent **156 first-parent commits** beyond it, and finds remote
+  v0.17.9-v0.17.16 absent. Grant G is `not-granted`; no publication ref moves.
+- checklist acceptance: PASS: **389 checked / 3 retracted / 380 matched / 380
+  commits resolved / 9 exemptions**; v0.49 is **9/9 checked and resolved**.
+- stop conditions: none.
+- golden-E2E delta: **0** at **11/11**.

@@ -637,6 +637,65 @@ the closing export as a measured delta rather than a newer governed figure.
 closing measurement.
 
 
+## Cycle closing record
+
+- **Cycle closed:** 2026-08-12
+- **Release disposition:** release (as of 2026-08-12)
+- **Release:** `v0.17.16`
+- **Release commit:** `7380b25c9a5c32cbfcba9fee14c6ec11394aa8e8`
+- **Evidence candidate:** `1ba96f97d67a854c828783bc82c587c8b4a55c94`
+- **Candidate hosted run:** `31523049691` attempt 1
+- **Disposition reason:** DR82 selects patch v0.17.16. R15 derives **0
+  differences across 6 routes / 31 status-media variants / 112 fields**; the
+  cycle changes governing records, measurement-kind enforcement, lifecycle
+  accounting, and release evidence without moving production runtime behavior,
+  dependencies, publisher configuration, protected bytes, entitlements,
+  licensing outcomes, or any public route, field/type, or value-domain value.
+- **Release identity:** all five executable authorities and three current
+  restatements derive 0.17.16 across **608** tracked files. The untagged release
+  parent is this record's immediate parent. This tree has no tag-object field.
+- **Anchored evidence:** candidate `1ba96f97…` and hosted run 31523049691 pass
+  **9/9** blocking identities; **9 receipts / 9 Sigstore bundles** are accepted
+  and **0** rejected. The release parent passes **22/22**, both local Python
+  lanes **405/405**, invariant self-test **19/19 rules / 131 controls**, and
+  golden **11/11**. Both hosted population comparisons derive **405** equivalent
+  tests from hosted **404 passed + 1** named, reasoned, `on_site` skip.
+- **Pre-tag gate verdict:** PASS. Direct v0.17.16 resolution is absent;
+  `cycle-check` reports `local-tag-reconciliation=pre-tag`,
+  `tag-independent-assertions=verified`, and exact release parent
+  `7380b25c9a5c32cbfcba9fee14c6ec11394aa8e8` before any tag exists.
+- **Post-tag control at assembled worktree:** not applicable; the pre-tag tree
+  makes no claim about the later local tag object.
+- **Governed export:** release parent exports **2,975,404 bytes / 158 tracked
+  entries / 2 retained cycles**, leaving **24,596 bytes / 0.11 high-water
+  cycles**. Reservoir-spent export crosses in v0.49; otherwise export binds in
+  **v0.50** before State in **v0.51**. With E+H+J, State binds in **v0.54**
+  before export in **v0.58**. The same-kind slope did not change.
+- **Recovery attribution:** unissued E/H/J are **84,896 / 78,383 / 70,541 =
+  233,820 bytes**; applying all produces **2,741,584**, still **172,196 above**
+  attention. Grant K contributes no quantity and no grant executed.
+- **Artifact boundaries:** assembled State is **423,711 /
+  453,741**. Manifest remains **200,440 / 1,048,576**; two full checks match
+  **3 artifacts / 339 pins** in **0.10 s / 0.09 s real**.
+- **Cycle documents:** retained set is **152,125 / 197,953
+  bytes / 4 paths**. v0.49 contributes **73,742** against
+  v0.48's **78,383**; the runbook grows **3,809 bytes** from its
+  **45,635-byte** authored blob.
+- **Publication:** complete origin readback keeps main exact, puts the release
+  parent **156 first-parent commits** beyond it, and finds remote
+  v0.17.9-v0.17.16 absent. Grant G is `not-granted`; no publication ref moved.
+- **Checklist:** PASS at **389 checked / 3 retracted / 380 matched / 380 commits
+  resolved / 9 exemptions**; v0.49 is **9/9 checked and resolved**.
+- **Scope:** only declared release authorities and active closing records move;
+  no dependency graph, protected byte, fixture, observation, publisher request,
+  workflow, closed-cycle record, or unauthorized ref moves.
+- **Stop conditions:** none.
+- **v0.50 findings:** no-lever export binds next cycle; State follows in v0.51;
+  E+H+J remains **172,196 bytes above** attention; all five grants remain
+  unissued; eight release tags stand behind the publication gate after close;
+  the release parent is **156** first-parent commits beyond published main.
+
+
 ## Governed artifact byte-boundary authority
 
 - governed artifact byte boundary: path=`STATE.md`; bytes=`453741`
@@ -727,7 +786,7 @@ fields from that outcome. The entering accepted depth is `2` cycles.
 - [x] ARCHIVE
 - [x] PUBLISH
 - [x] RE-MEASURE
-- [ ] R-CLOSE
+- [x] R-CLOSE
 
 *Box ids match the `PROGRESS-v0.49.md` entry ids exactly.*
 
