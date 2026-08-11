@@ -262,3 +262,56 @@ Entries are append-only; corrections are new dated entries.
 - stop conditions: none. Every grant-named remote ref remains absent or exact
   as required; the cycle proceeds to an unpublished local close under DR70.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · RE-MEASURE — authenticated hosted evidence
+
+- owner: Codex
+- runbook: `TASKS-v0.47-EXECUTION.md`
+- commit: 9c81de53d856c6a100ed62473f5ca4e4749fb5c5
+- candidate acceptance: PASS. Before dispatch, exact clean PUBLISH audit child
+  `eee9dd42263938dfb914002a00672cb12f00842d` was pinned and pushed
+  non-force only to standing-authorized evidence ref
+  `refs/heads/codex/v0.47-evidence-eee9dd4`. Complete origin enumeration moved
+  from **67 to 68 refs**, with that evidence ref the sole addition; remote
+  `main` and every release-tag presence/absence outcome stayed exact.
+- preflight acceptance: PASS. Required and observed GitHub CLI are both
+  **2.96.0**. Immutable run `30726156221` verifies **7/7** with all strict
+  flags, and the wrong-signer negative control rejects the bundle set.
+- hosted acceptance: PASS. Workflow-dispatch run **31466716729**, attempt
+  **1**, is bound to the exact candidate/ref and passes **9/9 blocking
+  identities**. Every blocking identity emitted one receipt and one Sigstore
+  bundle; dependency drift remained report-only and was skipped.
+- artifact acceptance: PASS. Strict release-grade verification accepts **9/9
+  receipts** and **9/9 attestations**, rejects **0**, observes one complete
+  run matrix, and binds exact repository, workflow, source digest, and source
+  ref. A mistyped zero-receipt invocation was rejected as vacuous and excluded
+  before acceptance.
+- deferred-audit acceptance: PASS. The exact-candidate seven-trigger audit
+  derives **5 deferred / 2 promoted / 0 deferred subsystems implemented**.
+  Exact-cosine p95 at the largest evidenced **2,600-document** corpus is
+  **8.597917 ms**, below the protected **16.264 ms** anchor.
+- population acceptance: PASS. Permission-capable local Python 3.11 and 3.12
+  each pass **404/404** with no skips. For each version, the repository
+  comparator derives hosted **403 passed + 1** named, reasoned, `on_site` skip
+  as equivalent to local **404**, with collected and equivalent-passed
+  populations both **404**. The sandbox-confined 3.12 attempt was `not
+  measured`; its permission-capable rerun is the accepted result.
+- local acceptance: PASS. Exact-candidate `ci-local` passes **22/22 jobs**;
+  invariant self-test passes **18/18 rules / 130 controls**; dependency-free
+  and installed R15 checks pass at **6 routes / 31 status-media variants / 112
+  field occurrences**; the known Starlette warning remains non-fatal.
+- boundary acceptance: PASS. Exact implementation commit exports **2,904,129
+  bytes / 158 tracked entries / 2 retained cycles**, leaving **95,871 bytes**
+  below the hard ceiling. State is **359,455 / 453,741 bytes**, leaving
+  **94,286**; the retained set is **143,478 / 197,953 raw bytes**, leaving
+  **54,475**. No boundary fires.
+- lifecycle acceptance: PASS. Exact implementation `cycle-check` passes with
+  a measured remote witness and the new evidence-ref expectation. The cycle
+  remains open for R-CLOSE and Grant G remains `not-granted`.
+- scope acceptance: PASS. The standing-authorized evidence ref is the sole
+  remote movement. No publication ref, local tag, dependency, production
+  source, public response domain, protected byte, fixture, observation,
+  publisher wire, entitlement, or licensing outcome moved.
+- stop conditions: none. No receipt or attestation was rejected; empty-witness
+  and permission-denied invocations were explicitly excluded as evidence.
+- golden-E2E delta: **0** at **11/11**.
