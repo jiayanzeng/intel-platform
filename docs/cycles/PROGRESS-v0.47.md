@@ -104,3 +104,34 @@ Entries are append-only; corrections are new dated entries.
 - stop conditions: none. H10 is a C60 finding and forward correction, not a
   gate bypass; no lever or growth construction differs by more than 1%.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · RETENTION — depth disposition
+
+- owner: Codex
+- runbook: `TASKS-v0.47-EXECUTION.md`
+- commit: c168c5178a786779533674464a9b8127d665e61b
+- retention acceptance: PASS. Grant H's exact authorization was not issued,
+  so Step 2 records `not-granted`, not `not-applicable`, and leaves the single
+  accepted `CYCLE_RETENTION_DEPTH` authority at **2**. No byte was removed;
+  the entering **81,854-byte** Grant H construction remains unspent.
+- derivation acceptance: PASS. `expected_retained_cycle_paths` derives exactly
+  v0.46-v0.47, and `cycle-check` independently verifies the matching Repomix
+  exclusion through v0.45. No omitted, optional, skipped-cycle, restated, or
+  cross-family retained set appears.
+- boundary acceptance: PASS. The unchanged boundary remains **197,953 bytes**.
+  The exact committed four-path retained set is **133,749 raw bytes**, leaving
+  **64,204 bytes**. Exact implementation export is **2,881,402 bytes / 158
+  tracked entries / 2 retained cycles**, below the hard ceiling.
+- ledger acceptance: PASS. Both retention-bearing observations are refreshed
+  from Step 2 without moving any of the **34/34** subject or trigger cells.
+  The canonical deferred-evidence re-derivation passes **7 rows / 5 source
+  dispositions / 7 triggers**; focused retention/deferral tests pass **8/8**.
+- lifecycle acceptance: PASS. `cycle-check` reports
+  `retention_change=not-granted`, depth **2**, exact boundary arithmetic, and a
+  clean declared-scope diff.
+- scope acceptance: PASS. No dependency, production source, public surface,
+  protected byte, fixture, observation, publisher request, archive, tag,
+  branch, or remote ref moved.
+- stop conditions: none. The retained set remains **64,204 bytes** below its
+  boundary and the export remains **118,598 bytes** below its hard ceiling.
+- golden-E2E delta: **0** at **11/11**.
