@@ -331,6 +331,33 @@ dependency, production source, fixture, observation, publisher wire,
 entitlement/licensing outcome, tag, branch, or remote ref moved; no ARCHIVE
 stop condition fired.
 
+**v0.49 PUBLISH — Grant G not granted (measured 2026-08-12).** A fresh
+complete `git ls-remote origin` keeps `HEAD` and `main` at
+`993813c755e9f759a4ee165954c7a1df984f6b10`, keeps published v0.17.7 and
+v0.17.8 exact, and finds every grant-named v0.17.9-v0.17.15 ref absent.
+Grant G's disposition is `not-granted`; no push was attempted.
+
+The repository-derived gate population is **7 annotated tags**. Local
+object/peeled target identities are: v0.17.9 `a7852c55deba9b509c0235dfba38e2a0426c2501`
+-> `0382622bbfaeaf7092830460d6432a2eb777b031`; v0.17.10
+`ae49b49fb1160c15a3c83729d2cf6f2236511ff4` ->
+`e2c454592e2f76155894f5133a01a191eb92667c`; v0.17.11
+`dd7c29e4bee413291740fb3bb24e044a0886e7f5` ->
+`26d137d45e2183cd90b126a0a58b96623f4bef2f`; v0.17.12
+`eb37226509abf3832fa3d29828c23fc9687d64e6` ->
+`1d7ca3ab7cf36d32a8cf46024de11eccaf62235b`; v0.17.13
+`60be86275cd438d9c197e8a8779b21dbb1308c99` ->
+`ad92ba306a1931a30afb74f84ea3f2c7973530b4`; v0.17.14
+`3690a2799ca553849ad5a53526e89c7d2bd464d2` ->
+`fa024c693742fc0cea586ee0811053419481768b`; and v0.17.15
+`972fa5f08f895d0fd20706eddf3767223eea3862` ->
+`70524811bbddc68041f1ba6155c43c4bff00f21e`.
+
+Published main is **136 first-parent commits** behind v0.48 release parent
+`1b01cb3f…` and **138** behind audit child `d944834a…`. v0.17.6 remains
+separately permanently withheld. No local tag, branch, publication ref,
+evidence ref, or other remote ref moved; no PUBLISH stop condition fired.
+
 **v0.48 ACTIVATE — directional-capacity cycle assembled (measured
 2026-08-11).** The declaration resolves v0.48 and names the new runbook and
 append-only progress record above the permanent contract. Before that
