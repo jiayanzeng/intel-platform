@@ -177,6 +177,85 @@ pass. No dependency, production source, protected byte, fixture, observation,
 publisher wire, entitlement or licensing outcome, tag, branch, or remote ref
 moves, and no Step 2 stop condition fires.
 
+**v0.47 CAPACITY — stop-fire convention and common growth basis established
+(measured 2026-08-11).** The binding event is now stated first. At exact
+entering audit child `40bfae62cb6531a93b8b490fe1e2acf2cb222952`, the
+no-lever policy is export-bound: if the bounded retained-pair reservoir is
+spent, the export stop can fire in **v0.48-v0.49**; without reservoir draw it
+fires in **v0.50**. State fires in **v0.50-v0.51**. Under the unissued
+E+H+J one-time-grant counterfactual, State instead binds in **v0.53-v0.54**
+and export follows in **v0.57-v0.58**. These labels name the cycle containing
+the audit-child export that first meets the stop; the corresponding
+entering-tree-over labels are exactly one cycle later.
+
+The governed-series command re-derives the maximum positive adjacent governed
+increase as v0.34 **2,527,180 ->** v0.35 **2,742,486**, or **215,306
+bytes**. No later adjacent governed increase exceeds it, so the attention
+boundary remains **2,569,388**. C57 selects one rule for both projected
+boundaries: a rolling three-observation min-max window over exact
+audit-child-to-audit-child non-cycle terms. The four freshly generated export
+trees are v0.43 **2,836,666**, v0.44 **2,854,196**, v0.45 **2,856,012**,
+and v0.46 **2,893,514**. After their measured pair transforms, export's
+three-term band is **30,425-31,420 bytes**; exact State sizes **254,898 ->
+281,216 -> 310,265 -> 338,688** produce **26,318-29,049 bytes**. At each
+next cycle the oldest observation retires and the new exact term enters; that
+mechanical window update is not called a falsifier. A future realized term
+outside the then-current band falsifies the corresponding projection and
+forces recomputation.
+
+Every lever is remeasured in raw bytes at that same entering tree. Grant E is
+the region from State byte **209,828** to permanent-tail marker **294,724**,
+or **84,896 bytes**. Grant H is the v0.46 runbook **55,483** plus progress
+**26,371**, or **81,854 bytes**. Grant J is `CHANGELOG.md` byte **18,468**
+through EOF **89,009**, or **70,541 bytes**. E+H+J totals **237,291 bytes**;
+all are unissued. Grant K is also unissued, so no recurring quantity is
+invented or projected.
+
+C59 attributes v0.46's exact **30,425-byte** non-cycle term without residue:
+`STATE.md` **+28,423**, `ARCHITECTURE.md` **+372**, `CHANGELOG.md` **+1,318**,
+`README.md` **+12**, and `docs/DEFERRED.md` **+300**; every other changed
+exported path has zero byte delta and generated export metadata contributes
+**0**. The non-State series **5,102 -> 2,283 -> 2,002** is declining and only
+three observations long, so it does not support a positive floor.
+
+C55 leads with stop-fire and retains entering-tree-over only as the explicitly
+offset companion. C56 subtracts the current depth-two reservoir's exact
+**43,973-byte** bound from no-lever export headroom, producing **62,513**;
+it may be spent at most once and is not a per-cycle rate. Applying that
+entering depth-two reservoir to the E+H+J counterfactual would mix retention
+policies because H changes the set being bounded, so that counterfactual uses
+the exact one-time level and would require a new post-H reservoir measurement
+if H were ever issued.
+
+The complete one-stage projection is:
+
+| Boundary and policy | Base | Headroom used | Three-term growth | Entering tree over | Stop fires |
+|---|---:|---:|---:|---:|---:|
+| export, no lever | 2,893,514 | 106,486 | 30,425-31,420 | v0.51 | **v0.50** |
+| export, no lever, reservoir spent | 2,893,514 | 62,513 | 30,425-31,420 | v0.49-v0.50 | **v0.48-v0.49** |
+| State, no lever | 338,688 | 115,053 | 26,318-29,049 | v0.51-v0.52 | **v0.50-v0.51** |
+| export, E+H+J | 2,656,223 | 343,777 | 30,425-31,420 | v0.58-v0.59 | **v0.57-v0.58** |
+| State, E+H+J (E changes State) | 253,792 | 199,949 | 26,318-29,049 | v0.54-v0.55 | **v0.53-v0.54** |
+
+The strict maximum that may be added after exact activation export
+**2,868,687** while still ending *below* the ceiling is **131,312 bytes**.
+Even after all three one-time levels, entering export **2,656,223** remains
+**86,835 bytes above** attention and must lose **86,836 bytes** to end below
+it; the full lever set is insufficient.
+
+DR68 corrections are explicit. The runbook's §6 two-observation export upper
+bound **31,332** is replaced by **31,420**; its State lower bound **28,423**
+is replaced by **26,318** under the common three-observation rule. That adds
+v0.48 to the reservoir stop range, v0.58 to the all-grants export range, and
+v0.54 to the all-grants State range. Section 6's **86,835-byte** subtraction
+reaches attention exactly; strict-below requires **86,836**. H10's separate
+**115,590-byte** cross-stage release-parent premise remains superseded by the
+executed **119,753-byte** same-stage measurement. Lever quantities and the
+v0.46 decomposition otherwise reproduce exactly. Exact CAPACITY implementation
+export is **2,888,885 bytes**, leaving **111,115 bytes** of hard-ceiling
+runway. No boundary moves, no lever executes, and no CAPACITY stop condition
+fires.
+
 **v0.46 ACTIVATE — two-boundary capacity cycle assembled (measured
 2026-08-11).** The declaration resolves v0.46 and names the new runbook and
 append-only progress record above the permanent operating contract. The single
