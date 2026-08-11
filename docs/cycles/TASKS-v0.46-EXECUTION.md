@@ -250,6 +250,12 @@ retirement rule for stale endpoints. Falsifier: a basis a single later cycle
 would immediately refute, or a high endpoint no adjacent pair within the
 retention horizon supports.
 
+**Determination — 2026-08-11.** Use the rolling two-adjacent-cycle band,
+currently **31,332–31,420 bytes**, derived from v0.45 and v0.44. At each cycle
+the newest measured non-cycle term enters and the oldest leaves; a new term
+outside the band replaces the affected endpoint rather than being treated as an
+exception. This retires the stale 92,211-byte endpoint.
+
 ### C50 — how the retained-pair transform enters the projection
 
 Per F5 the transform is neither zero nor recurring. Codex determines whether the
@@ -258,6 +264,12 @@ convergence assumption stated and dated, or as a separately reported component
 outside the growth term. Falsifier: any treatment under which a pair series that
 has stopped shrinking still produces a nonzero recurring credit, or under which
 one that is still shrinking produces none.
+
+**Determination — 2026-08-11.** Report the measured pair transform separately
+from the recurring growth term and exclude it from forward projection. The
+latest **−29,516-byte** transform remains a truthful historical component, not
+a recurring credit. A projection that subtracts any pair credit after pair
+sizes stop shrinking falsifies this treatment.
 
 ### C51 — how the two-boundary report is expressed so neither can go stale
 
@@ -269,6 +281,11 @@ reader of either row finds it. Falsifier: any form under which one boundary's
 projection can be carried forward unchanged while the other's inputs have moved,
 or under which the binding constraint is derivable only by reading both rows.
 
+**Determination — 2026-08-11.** State every base, headroom, growth input,
+projected cycle, and the binding result inline in the governed review-export
+row and repeat the complete result in `STATE.md`. One construction therefore
+moves both boundaries together and cannot leave one projection stale.
+
 ### C52 — the archival depth in Grant K, if issued
 
 Six cycles is the reviewer's proposal. Codex determines the depth that leaves
@@ -277,6 +294,10 @@ every section reference resolvable and the permanent tail intact. Falsifier: a
 depth at which the first application moves a record a live reference still needs,
 or at which State continues to grow across three consecutive cycles.
 
+**Determination — 2026-08-11.** Grant K was not issued, so no depth or selected
+archive region is inferred. C52 remains dormant rather than projecting an
+unauthorized recurring offset.
+
 ### C53 — attribution of the non-State residue
 
 Per F3 the residue is **2,283 bytes** and the reviewer could not attribute it by
@@ -284,6 +305,12 @@ path from a single export. Codex determines the attribution from the two trees
 and whether the residue has a floor below which it cannot fall. Falsifier: an
 attribution whose components do not sum to the measured term, or a claimed floor
 no measurement supports.
+
+**Determination — 2026-08-11.** The exact path attribution is State **+29,049**,
+Architecture **+534**, Changelog **+1,276**, README **−38**, invariant registry
+**−12**, and canonical ledger **+523**. The non-State paths sum to **+2,283**
+without residue, with Changelog largest. Two cycles do not establish a floor,
+so none is claimed.
 
 ### C54 — anything E0 surfaces
 
@@ -360,18 +387,27 @@ still **59,061 bytes above** attention. Attention does not clear this cycle unde
 any lever combination, for the third consecutive cycle.
 
 **The trajectory, per boundary.** Construction
-`v0.46 + ceil((boundary − base) / growth)`, with the pair transform excluded per
-C50 and each growth term measured at v0.45.
+`v0.46 + ceil((boundary − base) / growth)`, with the pair transform separately
+reported and excluded per C50. Export growth is the rolling adjacent-cycle
+**31,332–31,420-byte** construction selected by C49; State growth is the exact
+v0.45 **29,049-byte** contribution.
 
 | Boundary | Policy | Base | Headroom | Growth | Projected |
 |---|---|---:|---:|---:|---:|
-| export ceiling | no lever | 2,856,012 | 143,988 | 31,332 | **v0.51** |
-| export ceiling | E + H + J | 2,628,449 | 371,551 | 31,332 | **v0.58** |
+| export ceiling | no lever | 2,856,012 | 143,988 | 31,332–31,420 | **v0.51** |
+| export ceiling | E + H + J | 2,628,449 | 371,551 | 31,332–31,420 | **v0.58** |
 | `STATE.md` boundary | no lever | 310,265 | 143,476 | 29,049 | **v0.51** |
 | `STATE.md` boundary | Grant E | 225,369 | 228,372 | 29,049 | **v0.54** |
 
 **Binding constraint: v0.51 with no lever, v0.54 with all three one-time grants.**
 The one-time set is worth eight cycles, not twelve.
+
+**Activation-stage allowance.** Exact activation export **2,832,624** less the
+three **227,563-byte** constructions is **2,605,061**, already **35,673 bytes
+above** attention; there is no positive attention allowance, and **35,674
+bytes** must instead be removed to end strictly below it. With no lever,
+**167,375 added bytes** remain strictly below the ceiling and **167,376** reach
+it.
 
 **Two counterfactuals that state the case.** Setting the non-State residue to
 **0** leaves the export ceiling at **v0.51**, because **143,988 / 29,049** still
@@ -381,8 +417,9 @@ the **2,283-byte** residue and puts the export ceiling **63 cycles** out while t
 `STATE.md` boundary is never approached. The first counterfactual is the ceiling
 on discipline; the second is the value of the only grant that changes the term.
 
-Every figure here is a hypothesis for E0 and Step 3 to confirm or refute against
-the entering tree. None is established by appearing in this document.
+E0 and Step 3 executed these constructions against the entering tree on
+2026-08-11. Their command-backed State and progress records, not appearance in
+this section, establish the measured results.
 
 ---
 
@@ -792,7 +829,7 @@ depth remains `2` cycles.
 - [x] ACTIVATE
 - [x] E0
 - [x] RETENTION
-- [ ] CAPACITY
+- [x] CAPACITY
 - [ ] ARCHIVE
 - [ ] PUBLISH
 - [ ] RE-MEASURE
