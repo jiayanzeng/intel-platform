@@ -227,3 +227,38 @@ Entries are append-only; corrections are new dated entries.
 - stop conditions: none. No grant was partially inferred and no protected or
   structural byte changed.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · PUBLISH — no-grant origin disposition
+
+- owner: Codex
+- runbook: `TASKS-v0.47-EXECUTION.md`
+- commit: 8fa364e1ccd9cae694e764c038cf0a00e05598a5
+- grant acceptance: PASS. Grant G's exact block was not issued, so Step 5
+  records `not-granted`; no push, force operation, deletion, or ref mutation
+  was attempted.
+- remote acceptance: PASS. Fresh complete `ls-remote --refs` readback keeps
+  `main=993813c755e9f759a4ee165954c7a1df984f6b10`, v0.17.7 and v0.17.8
+  present, and v0.17.6 plus v0.17.9-v0.17.13 absent. Post-commit
+  `cycle-check` independently measures the same remote witness.
+- identity acceptance: PASS. Fresh local reads bind annotated objects/targets:
+  v0.17.9 `a7852c55…` -> `0382622b…`; v0.17.10 `ae49b49f…` ->
+  `e2c45459…`; v0.17.11 `dd7c29e4…` -> `26d137d4…`; v0.17.12
+  `eb372265…` -> `1d7ca3ab…`; v0.17.13 `60be8627…` -> `ad92ba30…`.
+  Withheld v0.17.6 remains `66ee2cbb…` -> `7c9305f0…`.
+- backlog acceptance: PASS. At the executed pre-implementation readback, five
+  release tags and **113 first-parent commits** stood behind the gate. Exact
+  implementation commit is **114 first-parent commits** beyond remote main;
+  the five-tag count is unchanged.
+- public-surface acceptance: PASS. Dependency-free, installed, and installed
+  runtime R15 entry points pass at **6 routes / 31 status-media variants / 112
+  field occurrences**. No runtime behavior or public response domain moved;
+  the publication-epoch divergence count remains **0**.
+- boundary acceptance: PASS. Exact implementation export is **2,897,732 bytes
+  / 158 tracked entries / 2 retained cycles**, leaving **102,268 bytes** below
+  the hard ceiling. State is **355,655 / 453,741 bytes**.
+- scope acceptance: PASS. No local or remote ref, tag object, target, branch,
+  protected byte, dependency, production source, fixture, observation,
+  entitlement or licensing outcome, or publisher wire moved.
+- stop conditions: none. Every grant-named remote ref remains absent or exact
+  as required; the cycle proceeds to an unpublished local close under DR70.
+- golden-E2E delta: **0** at **11/11**.
