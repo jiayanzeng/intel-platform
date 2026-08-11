@@ -738,8 +738,9 @@ does not reproduce that table.
 - **Retention-depth disposition:** `not-granted`
 - **Retention depth:** `2` cycles
 
-Step 2 replaces both retention fields from the measured grant outcome. The
-authored values are the absent-grant default, not a prediction.
+Step 2 measured Grant H absent on 2026-08-11 and replaced both retention fields
+from that outcome. The recorded disposition is `not-granted` and the accepted
+depth remains `2` cycles.
 
 ---
 
@@ -790,7 +791,7 @@ authored values are the absent-grant default, not a prediction.
 
 - [x] ACTIVATE
 - [x] E0
-- [ ] RETENTION
+- [x] RETENTION
 - [ ] CAPACITY
 - [ ] ARCHIVE
 - [ ] PUBLISH

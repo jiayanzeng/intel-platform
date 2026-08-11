@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-11 · **Version:** v0.17.12 (core-shell) · **Status:** **v0.46 is active; v0.45 and v0.17.12 are closed locally and unpublished, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `f1d2e674114b360ce1e1820619c939d7da603b1c` carries the v0.17.12 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, v0.17.11, and v0.17.12 remain unpublished, and v0.17.6 remains local-only. Exact v0.45 evidence candidate `b92e4d09ccc6fb417e82fdddc78536a6f2178491` passes hosted run `31427624849`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted and **0** artifacts rejected; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The exact v0.17.12 release parent passes the complete local gate **22/22**; the v0.46 E0 worktree passes the complete local gate **22/22**, independently passes Python 3.12.13 at **404/404** with the single accepted Starlette warning non-fatal, passes the registered self-test at **18/18 rules / 130 controls**, and passes standalone golden at **11/11** with zero delta. Dependency-free plus installed R15 remain exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved during activation. Publication of v0.17.8 reset the divergence epoch to **0**, and the current **82-commit** unpublished distance carries no measured runtime-behavior difference or public-surface movement.
+**As of:** 2026-08-11 · **Version:** v0.17.12 (core-shell) · **Status:** **v0.46 is active; v0.45 and v0.17.12 are closed locally and unpublished, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `f1d2e674114b360ce1e1820619c939d7da603b1c` carries the v0.17.12 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, v0.17.11, and v0.17.12 remain unpublished, and v0.17.6 remains local-only. Exact v0.45 evidence candidate `b92e4d09ccc6fb417e82fdddc78536a6f2178491` passes hosted run `31427624849`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted and **0** artifacts rejected; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The exact v0.17.12 release parent passes the complete local gate **22/22**; the v0.46 RETENTION worktree passes the complete local gate **22/22**, independently passes Python 3.12.13 at **404/404** with the single accepted Starlette warning non-fatal, passes the registered self-test at **18/18 rules / 130 controls**, and passes standalone golden at **11/11** with zero delta. Dependency-free plus installed R15 remain exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved during activation. Publication of v0.17.8 reset the divergence epoch to **0**, and the current **82-commit** unpublished distance carries no measured runtime-behavior difference or public-surface movement.
 
 ## Remote witness expectations
 
@@ -163,6 +163,30 @@ golden at **11/11**; the independent Python 3.12.13 population passes
 controls**, standalone golden passes **11/11**, and the project-root worktree
 export passes at **2,839,271 bytes / 158 tracked entries / 2 retained cycles**.
 No E0 stop condition fired.
+
+**v0.46 RETENTION — depth remains derived (measured 2026-08-11).** No
+operator message through Step 2 contains Grant H's exact required block. The
+measured disposition is therefore `not-granted`, not `not-applicable`, and the
+single `CYCLE_RETENTION_DEPTH` authority remains **2**. The runbook's authority
+fields now record that measured outcome rather than their authored default.
+
+Executed `cycle-check` derives the retained set as exactly v0.45-v0.46 through
+`expected_retained_cycle_paths` and verifies the matching Repomix exclusion
+through v0.44. No optional, omitted, skipped-cycle, independently restated, or
+cross-version-family retained set appeared. The four raw files measure
+**125,593 bytes** against the **197,953-byte** boundary, leaving **72,360
+bytes**. Grant H recovers **0 bytes** because it was not issued and leaves its
+entering-tree **72,126-byte** construction unspent.
+
+The focused permission-capable deferral audit passes **48/48** tests. The full
+local matrix passes **22/22 jobs**, including Python 3.11.4 **404/404** and
+embedded golden **11/11**; independent Python 3.12.13 passes **404/404**.
+Standalone registered self-test passes **18/18 rules / 130 controls** and
+standalone golden passes **11/11** with zero delta. The project-root pre-State
+export passes at **2,843,200 bytes / 158 tracked entries / 2 retained cycles**.
+No dependency, runtime source, protected byte, fixture, observation, publisher
+wire, release tag, branch, remote ref, retention configuration, or accepted
+boundary moved. No RETENTION stop condition fired.
 
 **v0.45 ACTIVATE — trajectory-governance cycle assembled (measured
 2026-08-11).** The declaration resolves v0.45 and names the new runbook and
