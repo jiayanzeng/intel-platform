@@ -72,7 +72,7 @@ Priority is blast radius, not effort.
 | F5 | **major** | The retained-pair transform is a transient, not a rate. The pair series is **88,667 → 101,642 → 74,777 → 72,126**; the transform series is **−13,890 → −29,516**. As pair sizes converge the transform tends to zero and net export change tends to the non-cycle term. Any projection that carries **−29,516** forward as a recurring credit is wrong in the opposite direction from the one v0.45 was wrong in. |
 | F6 | **major** | Lever anti-correlation holds a third cycle. The set measures **257,079 → 230,214 → 227,563** with nothing spent, because Grant H tracks the immediately prior pair and pairs keep shrinking. The full set now leaves the export **59,061 bytes above** attention; this is the third consecutive cycle in which no lever combination clears attention. |
 | F7 | **minor** | v0.45's closing record states a **2,783-byte** decrease for its document pair, comparing its own closing pair against v0.44's audit-child pair. The like-for-like figure at either stage is **2,651**. This is the DR56 class exactly — a stage mismatch, not a cycle mismatch — and it is small, dated, and corrected forward rather than edited. |
-| F8 | **major** | Four release tags now stand behind the publication gate — `v0.17.9`, `v0.17.10`, `v0.17.11`, `v0.17.12` — with `v0.17.6` separately and permanently withheld, and remote `main` trails the entering audit child by **82** first-parent commits, up from **65**. Each closed cycle adds one tag and roughly seventeen commits to the gate. |
+| F8 | **major** | Four release tags now stand behind the publication gate — `v0.17.9`, `v0.17.10`, `v0.17.11`, `v0.17.12` — with `v0.17.6` separately and permanently withheld, and remote `main` trails the entering audit child by **84** first-parent commits, up from **67**. The original 82 figure measured the release parent and omitted its closing and audit children; Step 5 corrected the endpoint conflation. Each closed cycle adds one tag and roughly seventeen commits to the gate. |
 | F9 | informational | The audit-child reconciliation holds a third consecutive time with an identical split: the delivered export exceeds the recorded closing tree by **669 bytes**, being **537** bytes of `STATE.md` audit paragraph and **132** bytes of audit line in the closing cycle's progress record. Both figures are correct at their own commits. |
 
 ---
@@ -882,8 +882,10 @@ the v0.45 terms derived the same way are treated as same-kind rather than as a
 new convention.
 
 Read but not verified: every commit, tag, and remote-ref identity; all gate
-counts; the hosted evidence result; and the 82-commit unpublished distance. These
-are Codex's report, carried as hypotheses for E0 to settle.
+counts; the hosted evidence result; and the reported unpublished distance. These
+are Codex's report, carried as hypotheses for E0 to settle. Step 5 later made
+the endpoint explicit: **82** to the release parent, **83** to the closing
+commit, and **84** to the entering audit child.
 
 Assumed, not measured: that the non-State residue has no floor materially above
 zero, and that pair sizes continue converging. The first affects the second

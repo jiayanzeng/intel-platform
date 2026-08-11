@@ -275,9 +275,10 @@ local (measured 2026-08-11).** No operator message through Step 5 contains
 Grant G's exact publication block, so the disposition is `not-granted`; no
 earlier, partial, or inferred publication authority was reused. Fresh complete
 `git ls-remote --refs origin` readback confirms remote
-`main=993813c755e9f759a4ee165954c7a1df984f6b10`. Exact entering audit child
-`34be4a91025e42c0aa1380621dd955ecad92cbc5` is its **82-first-parent-commit
-descendant**.
+`main=993813c755e9f759a4ee165954c7a1df984f6b10`. Exact v0.17.12 release parent
+`f1d2e674114b360ce1e1820619c939d7da603b1c` is its **82-first-parent-commit
+descendant**; the closing commit is **83** commits ahead and exact entering
+audit child `34be4a91025e42c0aa1380621dd955ecad92cbc5` is **84** commits ahead.
 
 Remote v0.17.7 object `2287b41558e69bb86490df71b6907a2f0eb73310`
 and v0.17.8 object `4a477722df218059097ff648a07379ec5683dd08`
@@ -303,7 +304,11 @@ Standalone golden passes **11/11** after a sandbox-confined loopback-bind
 attempt was rejected as non-evidence. R15 remains exact, so the current
 publication-epoch divergence count stays **0**. No push, force operation, tag
 creation, deletion, movement, branch move, or other remote mutation occurred.
-No PUBLISH stop condition fired; the cycle continues to a local close.
+The first PUBLISH implementation commit repeated F8's **82** against the audit
+child and was rejected as evidence when an exact post-commit endpoint check
+measured **82 / 83 / 84** at release-parent / closing / audit-child stages; this
+record and the active runbook correct the conflation. No PUBLISH stop condition
+fired; the cycle continues to a local close.
 
 **v0.45 ACTIVATE — trajectory-governance cycle assembled (measured
 2026-08-11).** The declaration resolves v0.45 and names the new runbook and
