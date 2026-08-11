@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-11 · **Version:** v0.17.14 (core-shell) · **Status:** **v0.48 is open after RETENTION; v0.47 and v0.17.14 are closed locally and unpublished; v0.46 and v0.17.13, v0.45 and v0.17.12, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `357feb5bf4ec6d5a166524bd923b87ab1a175f97` carries the v0.17.14 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9 through v0.17.14 remain unpublished, and v0.17.6 remains local-only. Exact v0.47 evidence candidate `eee9dd42263938dfb914002a00672cb12f00842d` passes hosted run `31466716729`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade receipts and attestations accepted and **0** rejected; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The v0.48 E0 worktree passes the complete permission-capable local gate **22/22**. Clean constrained Python 3.11.4 and Python 3.12.13 each pass **404/404** with the single accepted Starlette warning non-fatal, the independent registered self-test passes **18/18 rules / 130 controls**, and standalone golden passes **11/11** with zero delta. Dependency-free plus installed R15 remain exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. Grant H is now expressly `not-granted`; no production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved through RETENTION.
+**As of:** 2026-08-11 · **Version:** v0.17.14 (core-shell) · **Status:** **v0.48 is open after CAPACITY; v0.47 and v0.17.14 are closed locally and unpublished; v0.46 and v0.17.13, v0.45 and v0.17.12, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `357feb5bf4ec6d5a166524bd923b87ab1a175f97` carries the v0.17.14 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9 through v0.17.14 remain unpublished, and v0.17.6 remains local-only. Exact v0.47 evidence candidate `eee9dd42263938dfb914002a00672cb12f00842d` passes hosted run `31466716729`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade receipts and attestations accepted and **0** rejected; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The v0.48 E0 worktree passes the complete permission-capable local gate **22/22**. Clean constrained Python 3.11.4 and Python 3.12.13 each pass **404/404** with the single accepted Starlette warning non-fatal, the independent registered self-test passes **18/18 rules / 130 controls**, and standalone golden passes **11/11** with zero delta. CAPACITY now uses one rolling three-observation directional envelope, reports every stop-fire endpoint, and binds its reservoir independently at entering and activation stages. Grants E, G, H, J, and K are unissued; Grant H is expressly `not-granted`. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved through CAPACITY.
 
 ## Remote witness expectations
 
@@ -176,6 +176,100 @@ Grant H recovers **0 bytes** because it was not issued; its entering-tree
 retention/carry-forward tests pass **6/6**. No dependency, production source,
 protected byte, fixture, observation, publisher wire, entitlement or licensing
 outcome, tag, branch, or remote ref moves, and no Step 2 stop condition fires.
+
+**v0.48 CAPACITY — directional growth basis and stage-bound reservoir settled
+(measured 2026-08-11).** **Binding stop-fire cycles first:** at exact entering
+audit child `abdaf808f7dbeef5a3a9a8a8ffca9d6d89f68014`, no-lever export
+fires in **v0.50** before State in **v0.51**; spending the entering reservoir
+makes export fire in **v0.49**. With E+H+J applied once, State binds in
+**v0.53-v0.54** and export follows in **v0.57-v0.58**. Every label names the
+cycle whose predecessor is the last admitted tree; the corresponding entering
+tree is one cycle later. No range is collapsed.
+
+`cycle-check` re-derives the governed-series denominator as the maximum
+positive adjacent increase, v0.34 **2,527,180 ->** v0.35 **2,742,486**, or
+**215,306 bytes**. No later adjacent governed increase exceeds it, so the
+two-cycle attention reserve and **2,569,388-byte** boundary remain unchanged.
+
+**C61 — rolling three-observation directional envelope.** The four exact
+audit-child non-cycle export terms are **31,420 -> 31,332 -> 30,425 ->
+29,223**. The oldest retires and the newest enters, producing current export
+growth **29,223-31,332**. State terms **26,318 -> 29,049 -> 28,423 ->
+27,719** produce **27,719-29,049** by the same rule. Three observations retain
+recent variation without preserving the already-retired 31,420 term against a
+strictly declining series. A realized term **above** the current upper endpoint
+is unsafe: it permits an earlier stop and blocks close until every affected
+projection is recomputed. A term **below** the lower endpoint is a safe-late
+update: it is recorded at the first measurable tree and enters the next window,
+but does not invalidate the earlier conservative stop. A term inside the
+envelope simply advances the window. Giving above and below the same obligation,
+or permitting an earlier stop than the upper endpoint reports, falsifies C61.
+
+**C62 — subtract the reservoir once per measured stage.** At the entering
+tree the retained set is **158,773 / 197,953 bytes**, so its bounded remaining
+reservoir is **39,180**; subtracting it once from export headroom **72,470**
+leaves **33,290** and moves stop-fire from v0.50 to **v0.49**. At initial
+activation commit `13a5c0b1daa1be0c793e6bf92ddc650173ab2c79`, the retained
+set is **124,591**, so the independently re-derived reservoir is **73,362**;
+subtracting it once from **106,924** leaves **33,562** and moves the activation
+projection from v0.51 to **v0.49**. A reservoir is never carried between these
+stages or subtracted more than once at either stage.
+
+**C63 — no positive residue floor yet.** Exact other-path residues **5,102 ->
+2,283 -> 2,002 -> 1,504** are four consecutive declines, so the fourth point
+adds evidence of decay rather than stabilization. No floor enters a projection.
+Six total same-kind observations would suffice for a provisional **1,504-byte**
+floor only if the next two are each at least 1,504 with the same included-path
+population; either future term below 1,504 refutes that candidate and restarts
+the stabilization count.
+
+**C65 — decision first, peak and operating base second.** The binding entering
+stop-fire cycles above lead because the entering audit child is this cycle's
+within-cycle peak and therefore the hard-ceiling planning exposure: export is
+**2,927,530 / 3,000,000**, leaving **72,470 / 0.34 high-water cycles**; State
+is **366,407 / 453,741**, leaving **87,334**. Initial activation is the
+operating base for this cycle's remaining byte allowance and later remeasurement:
+export is **2,893,076**, leaving **106,924 / 0.50 cycles**, while State remains
+**366,407 / 453,741**. The exact **-34,454 = -81,854 +47,672 -272** difference
+is printed between them as a one-time retention transform, never as recurring
+relief or a slope change. At the activation base, no-lever export and State both
+fire in **v0.51**; reservoir-spent export fires in **v0.49**; with E+H+J, State
+still binds in **v0.53-v0.54** before export in **v0.58-v0.59**. C66 has no
+additional determination because E0 refuted no hypothesis.
+
+Every entering lever reproduces from raw Git bytes: E is State offsets
+**237,547-322,443 = 84,896**, H is the v0.47 pair **51,541 +25,378 =
+76,919**, and J is Changelog offset **19,817** through byte **90,358 =
+70,541**; total **232,356**. Initial activation independently reproduces the
+same quantities because each selected region is byte-identical at that stage.
+Grant K is unissued, so no recurring offset is invented.
+
+The v0.47 export delta is attributed without residue: retained-pair transform
+**-72,126 +76,919 = +4,793** plus non-cycle **29,223** equals net
+**+34,016**. The non-cycle term is `ARCHITECTURE.md` **-322**,
+`CHANGELOG.md` **+1,349**, `README.md` **+29**, `STATE.md` **+27,719**,
+and `docs/DEFERRED.md` **+448**, summing exactly **29,223**. The non-State
+residue is therefore **1,504**.
+
+At the entering tree, the no-lever bases/headrooms are export **2,927,530 /
+72,470** at growth **29,223-31,332**, producing entering-tree-over **v0.51**
+and stop-fire **v0.50**, and State **366,407 / 87,334** at growth
+**27,719-29,049**, producing over **v0.52** and fire **v0.51**. Spending the
+**39,180** reservoir makes export base/headroom **2,966,710 / 33,290**,
+producing over **v0.50** and fire **v0.49**. E+H+J makes export
+**2,695,174 / 304,826**, producing over **v0.58-v0.59** and fire
+**v0.57-v0.58**; Grant E makes State **281,511 / 172,230**, producing over
+**v0.54-v0.55** and fire **v0.53-v0.54**. Every endpoint is retained.
+
+Initial activation may add at most **106,923 bytes** and remain strictly below
+the export ceiling. At the entering peak, applying E+H+J still leaves the
+export **125,786 above** attention, so **125,787** more bytes must leave to
+finish strictly below it; at the independently measured activation base the
+corresponding gap is **91,332**, requiring **91,333**. DR72's carried
+**30,425-byte** non-cycle term disagreed with the realized **29,223** by
+**1,202 bytes / 3.95%** and was corrected forward at activation. No other §6
+or governed construction disagrees. Five capacity cycles have now measured
+the pressure and executed no lever. No CAPACITY stop condition fires.
 
 **v0.47 ACTIVATE — capacity-convention correction cycle assembled (measured
 2026-08-11).** The declaration now resolves v0.47 and names the new runbook and
