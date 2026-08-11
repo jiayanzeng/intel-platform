@@ -289,3 +289,94 @@ Entries are append-only; corrections are new dated entries.
   outcome, local tag, or publication ref moved.
 - stop conditions: none.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · R-CLOSE — v0.17.15 unpublished-local tagged close
+
+- owner: Codex
+- runbook: `TASKS-v0.48-EXECUTION.md`
+- commit: 1b01cb3fc7de6c61758a8bfb75eae4bd89e1ebef
+- result: PASS at the assembled release-parent boundary. DR76 selects patch
+  **v0.17.15** because the cycle changes governing records, release
+  authorities, directional capacity conventions, and evidence authentication
+  but no production runtime behavior, dependency, publisher configuration,
+  protected byte, entitlement/licensing outcome, route, response field/type,
+  or serialized `/v1/*` value-domain value.
+- domain acceptance: PASS. Dependency-free and installed R15 checks report
+  **0 differences across 6 routes / 31 status-media variants / 112 field
+  occurrences**. Neither minor-version clause fires.
+- version acceptance: PASS. `version-check` derives **0.17.15** from all five
+  executable authorities, with **3** offline pins, **22** offline-floor
+  restatements, **2** net-floor restatements, and **3** release restatements
+  across **606** tracked files.
+- evidence acceptance: PASS. Exact pre-version candidate
+  `46b5e1961591b476f767554b0289301996a33f93` and hosted run **31487022672**,
+  attempt 1, pass **9/9** blocking identities and persist **9 receipts / 9
+  Sigstore bundles**, accepted **9 / rejected 0** by the release-grade verifier
+  under GitHub CLI **2.96.0**. Exact release parent
+  `1b01cb3fc7de6c61758a8bfb75eae4bd89e1ebef` passes the full local gate
+  **22/22**; Python 3.11.4 and 3.12.13 each pass **404/404**. Both hosted
+  comparisons derive equivalent **404**-test populations from hosted **403
+  passed + 1** named, reasoned, `on_site` skip.
+- governed review-export measurement: tree=`1b01cb3fc7de6c61758a8bfb75eae4bd89e1ebef`; bytes=`2936631`
+- governed-export acceptance: PASS. The project-root entry point produces
+  **158 derived / 158 exported / 2,936,631 bytes / 2 retained cycles**.
+  **Binding stop-fire cycles first:** with the release-parent reservoir spent,
+  no-lever export fires in **v0.49**; without that draw export and State both
+  fire in **v0.51**. Under E+H+J, State binds in **v0.54-v0.55** before export
+  in **v0.58-v0.60**. Current ceiling runway is **63,369 bytes / 2.11% / 0.29
+  high-water cycles** and attention distance is **+367,243 bytes**.
+- recovery attribution: PASS. Grants E, H, and J were not issued. Exact
+  release-parent constructions measure **84,896**, cycle-relative **76,919**,
+  and **70,541 bytes**, totaling **232,356**. Together they produce
+  **2,704,275 bytes**, still **134,887 bytes above** attention while leaving
+  **295,725 bytes / 9.86% / 1.37 high-water cycles** below the ceiling. None
+  executed. Release-parent State is **390,155 / 453,741**; Grant E produces
+  **305,259 / 148,482 headroom**. The release-parent retained set is **142,227
+  / 197,953 bytes**, leaving a **55,726-byte** bounded reservoir. Exact
+  non-cycle attribution is Architecture **+904**, Changelog **+1,314**, README
+  **-47**, State **+23,748**, and the deferred ledger **-272**, totaling
+  **25,647**. Release-parent growth from activation is **43,555 bytes** against
+  the **106,923-byte** strict allowance. The new directional observations are
+  safe-late: the rolling export slope range changes to **25,647-30,425** and
+  State to **23,748-28,423**, with no earlier upper endpoint.
+- artifact-boundary acceptance: PASS. Assembled State is **394,731 /
+  453,741 bytes**. The manifest remains **200,440 / 1,048,576 bytes**; the
+  latest timed pair matches **3/3 artifacts / 339 pins** in **0.11 s / 0.09 s
+  real**.
+- cycle-document acceptance: PASS. The retained set is **155,170
+  raw bytes / 4 paths** against **197,953 bytes**, leaving
+  **42,783 bytes**. The closing v0.48 pair is **78,251 raw
+  bytes** against v0.47's **76,919 bytes**. The runbook grows
+  **7,029 bytes** from its **47,340-byte** authored blob. The exact
+  entering-to-release-parent retained-pair transform is **-16,546 bytes** and
+  is not recurring relief.
+- pre-tag control acceptance: PASS at the assembled worktree. Direct local
+  v0.17.15 resolution returned absent; `cycle-check` reported
+  `local-tag-reconciliation=pre-tag`,
+  `tag-independent-assertions=verified`, and exact release parent
+  `1b01cb3fc7de6c61758a8bfb75eae4bd89e1ebef` before any tag existed.
+- post-tag control at the assembled worktree: not applicable. Local v0.17.15
+  resolution is absent at this pre-tag boundary, so no post-tag PASS or tag
+  object is claimed in the closing tree.
+- deferral acceptance: PASS. All **34/34** canonical ledger rows carry their
+  latest dated v0.48 close observations; attention and retained-set
+  dispositions are bound to executable measurements.
+- divergence acceptance: PASS. The release parent is an exact
+  **136-first-parent-commit descendant** of published main and carries no
+  measured runtime-behavior or public-surface difference; the publication
+  epoch remains at count **0**.
+- publication acceptance: PASS. Complete origin readback measures **69 refs**,
+  keeps published main and tags exact, keeps v0.17.6 plus v0.17.9-v0.17.15
+  absent, and keeps the v0.48 evidence ref exact. Grant G is `not-granted`; no
+  publication ref moved.
+- checklist acceptance: PASS at the assembled worktree: **380 checked / 3
+  retracted / 371 matched / 371 commits resolved / 9 exemptions**; v0.48 is
+  **8/8 checked / 8 matched / 8 commits resolved**.
+- scope acceptance: PASS. Only declared release authorities and the active
+  State/runbook/progress/Architecture/canonical-ledger records move. No
+  dependency, production source, public response domain, protected byte,
+  fixture, observation, publisher wire, workflow, release tag, publication
+  ref, entitlement, or licensing outcome moved before the pre-tag gate.
+- stop conditions: none. Every accepted local, hosted, artifact, capacity,
+  lifecycle, and scope gate passes.
+- golden-E2E delta: **0** at **11/11**.
