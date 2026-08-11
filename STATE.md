@@ -276,6 +276,32 @@ publisher wire, entitlement or licensing outcome, tag, branch, or remote ref
 moves. Project-root export, lifecycle, and golden gates pass below their
 boundaries; no ARCHIVE stop condition fires.
 
+**v0.47 PUBLISH — Grant G not granted; origin remains exact (measured
+2026-08-11).** No operator message through Step 5 contains Grant G's exact
+publication block, so the executed disposition is `not-granted`. No push was
+attempted. Fresh complete `ls-remote --refs` readback keeps remote
+`main=993813c755e9f759a4ee165954c7a1df984f6b10`, with v0.17.7 and
+v0.17.8 present and v0.17.6 plus v0.17.9-v0.17.13 absent. At exact local
+readback tree `58c7f427577be314ded6023cc00e8188880d55cb`, five release tags
+v0.17.9-v0.17.13 and **113 first-parent commits** stand behind the gate;
+v0.17.6 remains separately and permanently withheld.
+
+Fresh local object reads independently bind v0.17.9
+`a7852c55deba9b509c0235dfba38e2a0426c2501` -> `0382622bbfaeaf7092830460d6432a2eb777b031`,
+v0.17.10 `ae49b49fb1160c15a3c83729d2cf6f2236511ff4` ->
+`e2c454592e2f76155894f5133a01a191eb92667c`, v0.17.11
+`dd7c29e4bee413291740fb3bb24e044a0886e7f5` ->
+`26d137d45e2183cd90b126a0a58b96623f4bef2f`, v0.17.12
+`eb37226509abf3832fa3d29828c23fc9687d64e6` ->
+`1d7ca3ab7cf36d32a8cf46024de11eccaf62235b`, and v0.17.13
+`60be86275cd438d9c197e8a8779b21dbb1308c99` ->
+`ad92ba306a1931a30afb74f84ea3f2c7973530b4`. Withheld v0.17.6 remains
+object `66ee2cbbe374b99722bec49b8176571777aaa899` -> target
+`7c9305f01219412048ec75236f2bf1e61112c178`. No remote or local ref,
+tag object, target, branch, protected byte, dependency, production source,
+fixture, observation, entitlement, licensing outcome, or publisher wire
+moves. The cycle continues to an unpublished local close under DR70.
+
 **v0.46 ACTIVATE — two-boundary capacity cycle assembled (measured
 2026-08-11).** The declaration resolves v0.46 and names the new runbook and
 append-only progress record above the permanent operating contract. The single
