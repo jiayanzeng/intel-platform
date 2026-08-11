@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-11 · **Version:** v0.17.14 (core-shell) · **Status:** **v0.48 is open after ARCHIVE; v0.47 and v0.17.14 are closed locally and unpublished; v0.46 and v0.17.13, v0.45 and v0.17.12, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `357feb5bf4ec6d5a166524bd923b87ab1a175f97` carries the v0.17.14 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9 through v0.17.14 remain unpublished, and v0.17.6 remains local-only. Exact v0.47 evidence candidate `eee9dd42263938dfb914002a00672cb12f00842d` passes hosted run `31466716729`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade receipts and attestations accepted and **0** rejected; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The v0.48 E0 worktree passes the complete permission-capable local gate **22/22**. Clean constrained Python 3.11.4 and Python 3.12.13 each pass **404/404** with the single accepted Starlette warning non-fatal, the independent registered self-test passes **18/18 rules / 130 controls**, and standalone golden passes **11/11** with zero delta. CAPACITY uses one rolling three-observation directional envelope, reports every stop-fire endpoint, and binds its reservoir independently at entering and activation stages. Grants E, J, and K are expressly `not-granted` and move **0 bytes**; Grant H is also `not-granted`, while G remains unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved through ARCHIVE.
+**As of:** 2026-08-11 · **Version:** v0.17.14 (core-shell) · **Status:** **v0.48 is open after PUBLISH and will close locally; v0.47 and v0.17.14 are closed locally and unpublished; v0.46 and v0.17.13, v0.45 and v0.17.12, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `357feb5bf4ec6d5a166524bd923b87ab1a175f97` carries the v0.17.14 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9 through v0.17.14 remain unpublished, and v0.17.6 remains local-only. Exact v0.47 evidence candidate `eee9dd42263938dfb914002a00672cb12f00842d` passes hosted run `31466716729`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade receipts and attestations accepted and **0** rejected; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The v0.48 E0 worktree passes the complete permission-capable local gate **22/22**. Clean constrained Python 3.11.4 and Python 3.12.13 each pass **404/404** with the single accepted Starlette warning non-fatal, the independent registered self-test passes **18/18 rules / 130 controls**, and standalone golden passes **11/11** with zero delta. CAPACITY uses one rolling three-observation directional envelope, reports every stop-fire endpoint, and binds its reservoir independently at entering and activation stages. Grants E, J, K, H, and G are expressly `not-granted`; the archive grants move **0 bytes** and no publication ref moves. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved through PUBLISH.
 
 ## Remote witness expectations
 
@@ -291,6 +291,38 @@ v0.17.14 from all five authorities. No section reference, dependency,
 production source, protected byte, fixture, observation, publisher wire,
 entitlement/licensing outcome, release tag, branch, or remote ref moves. No
 ARCHIVE stop condition fires.
+
+**v0.48 PUBLISH — Grant G not granted; remote state unchanged (measured
+2026-08-11).** No operator message through Step 5 contains Grant G's exact
+required block, so its disposition is `not-granted` and the cycle proceeds to
+a local close. A fresh complete `git ls-remote origin` readback reports
+`HEAD` and `refs/heads/main` at
+`993813c755e9f759a4ee165954c7a1df984f6b10`, annotated v0.17.7 object
+`2287b41558e69bb86490df71b6907a2f0eb73310` peeling to
+`cd4fd58b39c855cc769d3696a6b389f735066022`, and annotated v0.17.8 object
+`4a477722df218059097ff648a07379ec5683dd08` peeling to published main.
+Remote v0.17.6, v0.17.9-v0.17.14, v0.8.0, and v0.10.2 remain absent.
+
+The six local grant-eligible releases remain annotated and remote-absent:
+v0.17.9 object/target `a7852c55deba9b509c0235dfba38e2a0426c2501` /
+`0382622bbfaeaf7092830460d6432a2eb777b031`; v0.17.10
+`ae49b49fb1160c15a3c83729d2cf6f2236511ff4` /
+`e2c454592e2f76155894f5133a01a191eb92667c`; v0.17.11
+`dd7c29e4bee413291740fb3bb24e044a0886e7f5` /
+`26d137d45e2183cd90b126a0a58b96623f4bef2f`; v0.17.12
+`eb37226509abf3832fa3d29828c23fc9687d64e6` /
+`1d7ca3ab7cf36d32a8cf46024de11eccaf62235b`; v0.17.13
+`60be86275cd438d9c197e8a8779b21dbb1308c99` /
+`ad92ba306a1931a30afb74f84ea3f2c7973530b4`; and v0.17.14
+`3690a2799ca553849ad5a53526e89c7d2bd464d2` /
+`fa024c693742fc0cea586ee0811053419481768b`.
+
+Exact pre-disposition audit commit
+`4275227202a3965493e5f36c29d27e9241a5a15b` is **131 first-parent commits**
+beyond published main. Thus **six release tags and 131 commits** stand behind
+the publication gate at this measured stage, while v0.17.6 remains separately
+and permanently withheld. No push was attempted, no ref moved, and no PUBLISH
+stop condition fires.
 
 **v0.47 ACTIVATE — capacity-convention correction cycle assembled (measured
 2026-08-11).** The declaration now resolves v0.47 and names the new runbook and
