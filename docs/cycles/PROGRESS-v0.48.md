@@ -182,3 +182,32 @@ Entries are append-only; corrections are new dated entries.
 - stop conditions: none. Five capacity cycles have measured the pressure and
   executed no lever.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · ARCHIVE — dormant-grant dispositions
+
+- owner: Codex
+- runbook: `TASKS-v0.48-EXECUTION.md`
+- commit: 42db81b7fd84227a8e3b77bab34e266970f0aa51
+- Grant E acceptance: PASS, `not-granted`. The exact **84,896-byte** State
+  region remains unspent and **0 bytes** move.
+- Grant J acceptance: PASS, `not-granted`. The exact **70,541-byte** Changelog
+  region remains unspent and **0 bytes** move.
+- Grant K acceptance: PASS, `not-granted`. It creates no standing authority,
+  archive depth, selection, or recurring offset and moves **0 bytes**. The
+  latest **27,719-byte** State-growth term remains a proxy only, not a selected
+  archive quantity.
+- governed review-export measurement: tree=`42db81b7fd84227a8e3b77bab34e266970f0aa51`; bytes=`2922011`
+- manifest acceptance: PASS. No archive file or protected byte moves. The
+  manifest remains **200,440 / 1,048,576 bytes** at **3 artifacts / 339 pins**
+  and `verify-artifacts` reports every pin and all **3/3** databases matching.
+- identity acceptance: PASS. `version-check` derives v0.17.14 from all five
+  authorities; no section reference or version authority moves.
+- executable acceptance: PASS. `cycle-check`, exact project-root
+  `export-check`, and version consistency pass. Exact implementation export is
+  **2,922,011 / 3,000,000 bytes** and State is **383,280 / 453,741**. Golden
+  passes **11/11**.
+- scope acceptance: PASS. No dependency, production source, archive,
+  protected byte, fixture, observation, publisher wire, entitlement/licensing
+  outcome, release tag, branch, or remote ref moved.
+- stop conditions: none.
+- golden-E2E delta: **0** at **11/11**.
