@@ -74,3 +74,54 @@ Entries are append-only; corrections are new dated entries.
   held and nothing committed until the tracked depth-two activation produced
   **2,921,686 bytes**. No other activation stop condition fired.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-12 · E0 — entering-state reconstruction
+
+- owner: Codex
+- runbook: `TASKS-v0.49-EXECUTION.md`
+- commit: a9dcd65a921465170eda09dabd2148dd91d6dce5
+- hypothesis acceptance: PASS with dated verdicts. H1-H4, H6, and H9-H11
+  are confirmed; H5 and H7 are refuted; H8 and H12 are partially confirmed
+  with their quantities refuted. No hypothesis is unmeasurable and every
+  verdict is backed by a named tree or executed entry point.
+- topology acceptance: PASS. Object reads prove annotated v0.17.15 object
+  `972fa5f0…` -> closing commit `70524811…` -> release parent `1b01cb3f…`,
+  with entering audit child `d944834a…` immediate. Fresh origin readback
+  confirms `main=993813c…`, the complete present/absent tag set, and the exact
+  **138-commit** first-parent distance. Detached exact-tag v0.17.15
+  `cycle-check` passes before the temporary worktree is removed.
+- governed review-export measurement: tree=`a9dcd65a921465170eda09dabd2148dd91d6dce5`; bytes=`2936007`
+- export acceptance: PASS. Exact entering export is **2,954,554 bytes / 158
+  tracked entries / 2 retained cycles**, leaving **45,446 bytes / 0.21
+  high-water cycles** below the ceiling. The exact E0 implementation commit
+  exports **2,936,007 bytes**, leaving **63,993 bytes**.
+- byte-attribution acceptance: PASS without residue. Closing-to-audit-child
+  growth is **+654 = State +537 + v0.48 progress +132 + Deferred −15**. The
+  same-kind v0.48 non-cycle term is **30,495**, not 30,760, and the
+  release-parent-to-audit-child gap is not entirely State. The corrected path
+  decomposition is recorded in State.
+- retained-set acceptance: PASS. Exact entering v0.47-v0.48 cycle documents
+  are **155,302 / 197,953 bytes**, leaving **42,651**. Initial activation's
+  exact **−76,919 +45,967 −1,916 = −32,868-byte** transform confirms H10 and
+  is recorded as one-time credit, not slope.
+- lever acceptance: PASS. Entering raw-byte constructions are E **84,896**,
+  active-cycle-relative H **78,383**, and J **70,541**, totaling **233,820**;
+  every grant remains unissued.
+- population acceptance: PASS with H12 refuted. Clean constrained Python
+  3.11.4 and 3.12.13 each pass **404/404** with the same single accepted
+  warning. The v0.48 closing checklist reconciles at **380 checked / 3
+  retracted / 371 matched / 371 resolved / 9 exemptions**, and the registry
+  derives **18 rules / 130 controls / 9 exemptions / 3 retractions / 34 ledger
+  rows**, not the hypothesized 35.
+- executable acceptance: PASS. Permission-capable activation gates pass all
+  **21/21 substantive jobs** before the required audit append, the separately
+  executed registered self-test passes **18/18 rules / 130 controls**, exact
+  v0.17.15 and active-cycle `cycle-check` pass, and standalone golden passes
+  **11/11**.
+- scope acceptance: PASS. The untracked set is empty outside the bounded
+  activation window. No dependency, runtime source, public response surface,
+  protected byte, fixture, observation, publisher wire, release tag, branch,
+  or remote ref moved.
+- stop conditions: none in E0. The earlier activation hard stop remains recorded
+  under ACTIVATE and was already cleared.
+- golden-E2E delta: **0** at **11/11**.
