@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-11 · **Version:** v0.17.12 (core-shell) · **Status:** **v0.46 is active; v0.45 and v0.17.12 are closed locally and unpublished, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `f1d2e674114b360ce1e1820619c939d7da603b1c` carries the v0.17.12 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, v0.17.11, and v0.17.12 remain unpublished, and v0.17.6 remains local-only. Exact v0.45 evidence candidate `b92e4d09ccc6fb417e82fdddc78536a6f2178491` passes hosted run `31427624849`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted and **0** artifacts rejected; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The exact v0.17.12 release parent passes the complete local gate **22/22**; the assembled v0.46 activation tree passes Python 3.11.4 and 3.12.13 at **404/404** each with the single accepted Starlette warning non-fatal, the registered self-test at **18/18 rules / 130 controls**, and standalone golden at **11/11** with zero delta. Dependency-free plus installed R15 remain exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved during activation. Publication of v0.17.8 reset the divergence epoch to **0**, and the current **82-commit** unpublished distance carries no measured runtime-behavior difference or public-surface movement.
+**As of:** 2026-08-11 · **Version:** v0.17.12 (core-shell) · **Status:** **v0.46 is active; v0.45 and v0.17.12 are closed locally and unpublished, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `f1d2e674114b360ce1e1820619c939d7da603b1c` carries the v0.17.12 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, v0.17.11, and v0.17.12 remain unpublished, and v0.17.6 remains local-only. Exact v0.45 evidence candidate `b92e4d09ccc6fb417e82fdddc78536a6f2178491` passes hosted run `31427624849`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade attestations accepted and **0** artifacts rejected; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The exact v0.17.12 release parent passes the complete local gate **22/22**; the v0.46 E0 worktree passes the complete local gate **22/22**, independently passes Python 3.12.13 at **404/404** with the single accepted Starlette warning non-fatal, passes the registered self-test at **18/18 rules / 130 controls**, and passes standalone golden at **11/11** with zero delta. Dependency-free plus installed R15 remain exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved during activation. Publication of v0.17.8 reset the divergence epoch to **0**, and the current **82-commit** unpublished distance carries no measured runtime-behavior difference or public-surface movement.
 
 ## Remote witness expectations
 
@@ -101,6 +101,68 @@ bytes / 158 Git-tracked entries / 2 retained cycles**, leaving **167,376 bytes
 bytes above** attention. No dependency, production source, protected byte,
 observation, fixture, publisher wire, entitlement/licensing outcome, release
 tag, branch, or remote ref moved. No activation stop condition fired.
+
+**v0.46 E0 — entering state reconstructed (measured 2026-08-11).** Every
+source-export hypothesis was settled by execution against exact entering HEAD
+`34be4a91025e42c0aa1380621dd955ecad92cbc5`; figures below are measurements,
+not authority inherited from the runbook.
+
+- **H1 confirmed.** `rev-parse`, `cat-file`, and the first-parent walk prove
+  release parent `f1d2e674114b360ce1e1820619c939d7da603b1c` -> closing commit
+  `1d7ca3ab7cf36d32a8cf46024de11eccaf62235b`, annotated tag object
+  `eb37226509abf3832fa3d29828c23fc9687d64e6` -> that closing commit, and
+  immediate audit child / entering HEAD `34be4a91025e42c0aa1380621dd955ecad92cbc5`.
+- **H2 confirmed.** Fresh complete origin enumeration measures
+  `main=993813c755e9f759a4ee165954c7a1df984f6b10`, v0.17.7 and v0.17.8
+  present, v0.17.6 and v0.17.9-v0.17.12 absent, and **82** first-parent
+  commits from remote main to the release parent. No ref moved.
+- **H3 confirmed.** A detached worktree at exact local v0.17.12 passed
+  `cycle-check`; the worktree was then removed.
+- **H4 confirmed.** A clean detached entering-tree project-root export is
+  **2,856,012 bytes / 158 tracked entries / 2 retained cycles**, leaving
+  **143,988 bytes / 0.67 high-water cycles** of runway and standing **286,624
+  bytes above** attention.
+- **H5 confirmed without residue.** Closing commit to audit child changes only
+  `STATE.md` **+537** and `PROGRESS-v0.45.md` **+132**, exactly the entering
+  export's **669-byte** increase over the recorded closing tree.
+- **H6 confirmed.** The entering retained set is **146,903 raw bytes / 4
+  paths**: v0.44 contributes **74,777** and v0.45 contributes **72,126**,
+  leaving **51,050** against the **197,953-byte** boundary.
+- **H7 confirmed.** Exact adjacent-tree decomposition gives v0.45 net
+  **+1,816**, retained-pair transform **-29,516**, and non-cycle growth
+  **+31,332**. Both the inherited **31,420-92,211** band and the stated zero
+  transform are falsified; neither becomes a Step 3 input by carry-forward.
+- **H8 confirmed.** State measures **281,216 -> 310,265 = +29,049 bytes**
+  across v0.45, or **92.7%** of its **31,332-byte** non-cycle term, against the
+  **453,741-byte** boundary.
+- **H9 confirmed.** Entering-tree raw constructions derive Grant E **84,896**,
+  Grant H **72,126**, and Grant J **70,541**, totaling **227,563 bytes**. No
+  grant executed.
+- **H10 confirmed.** Like-for-like cycle-document pairs are v0.44 **74,777**
+  and v0.45 **72,126**, a **2,651-byte** decrease. The closing record's
+  **2,783** compared v0.45 closing stage against v0.44 audit-child stage and is
+  corrected forward, not edited.
+- **H11 confirmed.** Exact entering and post-activation committed worktrees
+  have empty untracked populations; the only transient activation population
+  was the runbook plus its progress skeleton, exactly as declared.
+- **H12 refuted in one field and confirmed otherwise.** The executable
+  registry is **18 rules / 130 controls**, with **9 exemptions / 3
+  retractions**, and exact entering checklist reconciliation is **356 checked /
+  347 matched / 347 commits resolved**. The canonical ledger contains **34**
+  rows, not the hypothesized 35.
+
+Path attribution also settles C53 without residue: State contributes **29,049**
+of v0.45 non-cycle growth; Architecture **+534**, Changelog **+1,276**, README
+**-38**, the invariant registry **-12**, and the canonical ledger **+523** sum
+to the remaining **2,283 bytes**. Changelog is the largest non-State
+contributor. Grant K was not issued, so no archival-depth determination or
+recurring offset was authorized. The permission-capable full local matrix
+passes **22/22 jobs**, including Python 3.11.4 at **404/404** and embedded
+golden at **11/11**; the independent Python 3.12.13 population passes
+**404/404**. Standalone registered self-test passes **18/18 rules / 130
+controls**, standalone golden passes **11/11**, and the project-root worktree
+export passes at **2,839,271 bytes / 158 tracked entries / 2 retained cycles**.
+No E0 stop condition fired.
 
 **v0.45 ACTIVATE — trajectory-governance cycle assembled (measured
 2026-08-11).** The declaration resolves v0.45 and names the new runbook and
