@@ -412,3 +412,5 @@ Entries are append-only; corrections are new dated entries.
   lifecycle, and scope gates pass.
 - golden-E2E delta: **0**. Embedded and standalone exact release-parent golden
   each pass **11/11**.
+
+- cycle-ending review-export audit: closing_tree=`ad92ba306a1931a30afb74f84ea3f2c7973530b4`; bytes=`2892845`; audit_delta=`+15836`

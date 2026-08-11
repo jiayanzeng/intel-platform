@@ -460,6 +460,14 @@ divergence count. No publication beyond the standing evidence ref occurred.
 - **Publication observation remote:** `origin`
 - **Publication observation tag ref:** `absent`
 
+**v0.46 cycle-ending review-export audit (measured 2026-08-11).** Exact tagged
+closing tree `ad92ba306a1931a30afb74f84ea3f2c7973530b4` produces a project-root
+export of **2,892,845 bytes**, **+15,836 bytes** from the governed
+release-parent figure of **2,877,009**. The immediate audit child records that
+measured delta without treating it as a newer governed value. Local annotated
+object `60be86275cd438d9c197e8a8779b21dbb1308c99` peels exactly to the closing
+tree. No release ref was pushed and this record makes no post-push claim.
+
 **v0.45 ACTIVATE — trajectory-governance cycle assembled (measured
 2026-08-11).** The declaration resolves v0.45 and names the new runbook and
 append-only progress record above the permanent operating contract. The
