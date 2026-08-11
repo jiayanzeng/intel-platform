@@ -256,6 +256,26 @@ export is **2,888,885 bytes**, leaving **111,115 bytes** of hard-ceiling
 runway. No boundary moves, no lever executes, and no CAPACITY stop condition
 fires.
 
+**v0.47 ARCHIVE — dormant grants settled without byte movement (measured
+2026-08-11).** No operator message through Step 4 contains Grant E, Grant J,
+or Grant K's exact required block. Each executed branch is `not-granted`.
+Grant E leaves its exact **84,896-byte** State region unspent; Grant J leaves
+its exact **70,541-byte** Changelog region unspent. Their one-time total is
+**155,437 bytes**. Grant K moves **0 bytes**: no standing authorization,
+archival depth, recurring region, basis, first exercise, or next selection is
+created, so C58 does not execute.
+
+No file under `docs/state-archive/` and no protected-manifest byte changes.
+`version-check` derives **0.17.13** from all five authorities before and after
+the dormant branch. Protected validation and consecutive complete
+**0.12 s / 0.11 s real** verifications retain schema **2**, **3/3 artifacts**,
+and **339/339 pins**. The structural exclusion
+class remains wholly manifest-derived; no new Repomix pattern appears. No
+section reference, dependency, production source, fixture, observation,
+publisher wire, entitlement or licensing outcome, tag, branch, or remote ref
+moves. Project-root export, lifecycle, and golden gates pass below their
+boundaries; no ARCHIVE stop condition fires.
+
 **v0.46 ACTIVATE — two-boundary capacity cycle assembled (measured
 2026-08-11).** The declaration resolves v0.46 and names the new runbook and
 append-only progress record above the permanent operating contract. The single
