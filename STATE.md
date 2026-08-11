@@ -483,6 +483,14 @@ count. Grant G is `not-granted`; no publication ref moved.
 - **Publication observation remote:** `origin`
 - **Publication observation tag ref:** `absent`
 
+**v0.49 cycle-ending review-export audit (measured 2026-08-12).** Exact tagged
+closing tree `fe99d7da1be5c240783ebd20ac463c1f41e79a09` produces a project-root
+export of **2,986,243 bytes**, **+10,839 bytes** from the governed
+release-parent figure of **2,975,404**. This immediate audit child records the
+measured delta without treating it as a newer governed value. Local annotated
+object `cb69afe7625ce5ea1d2b869eb9992ad3cd2e936c` peels exactly to the closing
+tree. No release ref was pushed and this record makes no post-push claim.
+
 **v0.48 ACTIVATE — directional-capacity cycle assembled (measured
 2026-08-11).** The declaration resolves v0.48 and names the new runbook and
 append-only progress record above the permanent contract. Before that

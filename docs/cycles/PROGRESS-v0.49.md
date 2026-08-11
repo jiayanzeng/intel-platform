@@ -385,3 +385,5 @@ Entries are append-only; corrections are new dated entries.
   commits resolved / 9 exemptions**; v0.49 is **9/9 checked and resolved**.
 - stop conditions: none.
 - golden-E2E delta: **0** at **11/11**.
+
+- cycle-ending review-export audit: closing_tree=`fe99d7da1be5c240783ebd20ac463c1f41e79a09`; bytes=`2986243`; audit_delta=`+10839`

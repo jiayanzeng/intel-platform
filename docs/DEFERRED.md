@@ -16,7 +16,7 @@ The full carry-forward population with every trigger unchanged; the
 Per DR40, this canonical ledger is the table's only live home; cycle runbooks
 reference it without reproducing it. v0.45 Step 2 corrected the inherited
 runbook-relative framing on 2026-08-11 without changing any subject or trigger
-cell. Each observation below is the latest dated v0.49 closing measurement.
+cell. Each observation below is the latest dated v0.49 closing or immediate-audit measurement.
 
 | Deferred item | Unchanged trigger | Measured observation (cycle-identified) | v0.49 action |
 |---|---|---|---|
@@ -47,7 +47,7 @@ cell. Each observation below is the latest dated v0.49 closing measurement.
 | Declared-scope sufficiency is unchecked | a cycle halts at a declared-scope gate for a tool the full gate already runs | v0.49 · 2026-08-12 — Activation scope reached every criterion and all eight pre-close tasks passed their full-gate tools; no task halted at a scope gate. | none |
 | A checked box may attest a commit at which its task was blocked | a checked box whose authoritative entry records a blocked or failed outcome | v0.49 · 2026-08-12 — Assembled closing checklist reconciles **389 checked / 380 matched / 380 commits resolved / 9 exemptions / 3 retractions**; no authoritative entry is blocked or failed. | none |
 | Retention arithmetic fallback | the retention formatter again permits an omitted retained set, or any live production or fixture caller supplies a set not derived by `expected_retained_cycle_paths` for that root | v0.49 · 2026-08-12 — The single depth authority derives exactly v0.48-v0.49 with no omitted, optional, non-derived, or cross-family caller. | Step 2 |
-| Optional cycle-ending audit disclosure | a closed cycle whose delivered export differs from its governed figure and which records no cycle-ending audit field | v0.49 · 2026-08-12 — The assembled closing tree requires its immediate audit child to measure and record the closing-tree delta; the pre-tag tree does not claim that later measurement. | Step 8 |
+| Optional cycle-ending audit disclosure | a closed cycle whose delivered export differs from its governed figure and which records no cycle-ending audit field | v0.49 · 2026-08-12 — Immediate audit child records tagged closing tree `fe99d7da1be5c240783ebd20ac463c1f41e79a09` at **2,986,243 bytes**, delta **+10,839** from governed release parent **2,975,404**. The trigger did not fire. | Step 8 |
 | License enum semantics | a second publisher requires an inexpressible license value | v0.49 · 2026-08-12 — No publisher work or configuration change occurred and no inexpressible value appeared. | none |
 | Terms-level automated-access gate | a candidate's terms restrict beyond robots.txt | v0.49 · 2026-08-12 — No terms were fetched and no new publisher candidate appeared. | none |
 | Feed shape observation | an uncovered publisher feed shape | v0.49 · 2026-08-12 — No feed was fetched and no uncovered publisher shape appeared. | none |
