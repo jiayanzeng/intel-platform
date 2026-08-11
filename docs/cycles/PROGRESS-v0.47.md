@@ -135,3 +135,63 @@ Entries are append-only; corrections are new dated entries.
 - stop conditions: none. The retained set remains **64,204 bytes** below its
   boundary and the export remains **118,598 bytes** below its hard ceiling.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · CAPACITY — one-stage stop-fire projection
+
+- owner: Codex
+- runbook: `TASKS-v0.47-EXECUTION.md`
+- commit: f5b444149dc60bb75bd0134d4e572314fece6af4
+- denominator acceptance: PASS. Executed governed-series derivation selects
+  v0.34 **2,527,180 ->** v0.35 **2,742,486 = +215,306 bytes** as the
+  maximum positive adjacent increase; no later pair exceeds it. Attention
+  remains **2,569,388**.
+- exact-tree acceptance: PASS. Fresh exact audit-child exports are v0.43
+  **2,836,666**, v0.44 **2,854,196**, v0.45 **2,856,012**, and v0.46
+  **2,893,514**. Their net changes and pair transforms derive non-cycle terms
+  **31,420 / 31,332 / 30,425**. Exact State sizes **254,898 / 281,216 /
+  310,265 / 338,688** derive **26,318 / 29,049 / 28,423**.
+- growth-rule acceptance: PASS. C57 applies the same rolling
+  three-observation min-max rule to both boundaries: export **30,425-31,420**
+  and State **26,318-29,049**. Window retirement is an update rule, not a
+  falsifier; a future realized term outside the current band forces
+  recomputation.
+- lever acceptance: PASS. At entering tree `40bfae62…`, raw constructions
+  measure E **84,896**, H **81,854**, and J **70,541**, totaling **237,291
+  bytes**. Grant K is unissued and has no invented recurring quantity. No
+  lever executes.
+- attribution acceptance: PASS without residue. v0.46's **30,425-byte**
+  non-cycle term is State **+28,423**, Architecture **+372**, Changelog
+  **+1,318**, README **+12**, and Deferred **+300**; all other changed exported
+  paths and generated export metadata contribute **0**. The declining
+  non-State series **5,102 -> 2,283 -> 2,002** does not establish a floor.
+- C55/C56 acceptance: PASS. The governed report leads with stop-fire cycles
+  and labels entering-tree-over one cycle later. The depth-two reservoir is a
+  once-only **43,973-byte** bound subtracted from no-lever headroom, not a
+  rate. Reusing it after hypothetical Grant H would mix retention policies and
+  is explicitly excluded pending a post-H measurement.
+- trajectory acceptance: PASS. No-lever export stops in **v0.50**, or
+  **v0.48-v0.49** with the bounded reservoir spent; no-lever State stops in
+  **v0.50-v0.51**. Under the unissued E+H+J counterfactual, State binds in
+  **v0.53-v0.54** and export follows in **v0.57-v0.58**. Every base,
+  headroom, and lever level is measured at the exact entering tree.
+- allowance acceptance: PASS. Exact activation allows at most **131,312
+  additional bytes** while ending strictly below the ceiling. After E+H+J,
+  the entering export is still **86,835 bytes above** attention and requires
+  **86,836** more removed to end strictly below it; the full lever set is
+  insufficient.
+- correction acceptance: PASS. The common three-term construction replaces
+  §6's export upper **31,332** with **31,420**, its State lower **28,423**
+  with **26,318**, and widens the affected stop ranges. Strict-below corrects
+  the attention removal by one byte. H10's **115,590-byte** mixed-stage value
+  remains superseded by **119,753**. All other lever and delta terms reproduce.
+- gate acceptance: PASS. Exact implementation export is **2,888,885 bytes /
+  158 tracked entries / 2 retained cycles**, leaving **111,115 bytes** below
+  the hard ceiling. State is **352,855 / 453,741 bytes** and the retained set
+  is **135,613 / 197,953 bytes**. No boundary fires.
+- scope acceptance: PASS. No lever, dependency, production source, protected
+  byte, fixture, observation, publisher request, archive, tag, branch, or
+  remote ref moved.
+- stop conditions: none. The C57 band differences are a recorded construction
+  choice over already-executed terms, not a newly measured term disagreeing
+  with §6; no lever or measured term differs from its raw construction.
+- golden-E2E delta: **0** at **11/11**.
