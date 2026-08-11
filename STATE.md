@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-11 · **Version:** v0.17.14 (core-shell) · **Status:** **v0.48 is open after CAPACITY; v0.47 and v0.17.14 are closed locally and unpublished; v0.46 and v0.17.13, v0.45 and v0.17.12, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `357feb5bf4ec6d5a166524bd923b87ab1a175f97` carries the v0.17.14 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9 through v0.17.14 remain unpublished, and v0.17.6 remains local-only. Exact v0.47 evidence candidate `eee9dd42263938dfb914002a00672cb12f00842d` passes hosted run `31466716729`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade receipts and attestations accepted and **0** rejected; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The v0.48 E0 worktree passes the complete permission-capable local gate **22/22**. Clean constrained Python 3.11.4 and Python 3.12.13 each pass **404/404** with the single accepted Starlette warning non-fatal, the independent registered self-test passes **18/18 rules / 130 controls**, and standalone golden passes **11/11** with zero delta. CAPACITY now uses one rolling three-observation directional envelope, reports every stop-fire endpoint, and binds its reservoir independently at entering and activation stages. Grants E, G, H, J, and K are unissued; Grant H is expressly `not-granted`. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved through CAPACITY.
+**As of:** 2026-08-11 · **Version:** v0.17.14 (core-shell) · **Status:** **v0.48 is open after ARCHIVE; v0.47 and v0.17.14 are closed locally and unpublished; v0.46 and v0.17.13, v0.45 and v0.17.12, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `357feb5bf4ec6d5a166524bd923b87ab1a175f97` carries the v0.17.14 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9 through v0.17.14 remain unpublished, and v0.17.6 remains local-only. Exact v0.47 evidence candidate `eee9dd42263938dfb914002a00672cb12f00842d` passes hosted run `31466716729`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade receipts and attestations accepted and **0** rejected; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The v0.48 E0 worktree passes the complete permission-capable local gate **22/22**. Clean constrained Python 3.11.4 and Python 3.12.13 each pass **404/404** with the single accepted Starlette warning non-fatal, the independent registered self-test passes **18/18 rules / 130 controls**, and standalone golden passes **11/11** with zero delta. CAPACITY uses one rolling three-observation directional envelope, reports every stop-fire endpoint, and binds its reservoir independently at entering and activation stages. Grants E, J, and K are expressly `not-granted` and move **0 bytes**; Grant H is also `not-granted`, while G remains unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved through ARCHIVE.
 
 ## Remote witness expectations
 
@@ -270,6 +270,27 @@ corresponding gap is **91,332**, requiring **91,333**. DR72's carried
 **1,202 bytes / 3.95%** and was corrected forward at activation. No other §6
 or governed construction disagrees. Five capacity cycles have now measured
 the pressure and executed no lever. No CAPACITY stop condition fires.
+
+**v0.48 ARCHIVE — all dormant archive grants expressly not granted (measured
+2026-08-11).** No operator message through Step 4 contains Grant E, Grant J,
+or Grant K's exact required block. Each disposition is `not-granted`:
+
+- Grant E moves **0 bytes**; its exact entering-tree **84,896-byte** State
+  region remains in place and unspent.
+- Grant J moves **0 bytes**; its exact entering-tree **70,541-byte** Changelog
+  region remains in place and unspent.
+- Grant K moves **0 bytes** and creates no standing authorization, selection,
+  archive depth, or recurring offset. The latest **27,719-byte** State-growth
+  term remains only the proposal's measured proxy, not a selected archive
+  region or a quantity admitted to any projection.
+
+No file enters `docs/state-archive/`, no source or archive byte moves, and the
+protected manifest remains **200,440 / 1,048,576 bytes** at **3 artifacts /
+339 pins** with every pin matching. `version-check` continues to derive
+v0.17.14 from all five authorities. No section reference, dependency,
+production source, protected byte, fixture, observation, publisher wire,
+entitlement/licensing outcome, release tag, branch, or remote ref moves. No
+ARCHIVE stop condition fires.
 
 **v0.47 ACTIVATE — capacity-convention correction cycle assembled (measured
 2026-08-11).** The declaration now resolves v0.47 and names the new runbook and
