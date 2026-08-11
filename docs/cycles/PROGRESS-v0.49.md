@@ -263,3 +263,29 @@ Entries are append-only; corrections are new dated entries.
   protected byte, tag, branch, or remote ref moved.
 - stop conditions: none.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-12 · PUBLISH — no-grant remote disposition
+
+- owner: Codex
+- runbook: `TASKS-v0.49-EXECUTION.md`
+- commit: f69bce4d163c5731c75af52976135a68f29a968e
+- grant acceptance: PASS, `not-granted`. Grant G's required block was not
+  issued; no push was attempted.
+- readback acceptance: PASS. Fresh complete `git ls-remote origin` keeps
+  `HEAD`/`main=993813c755e9f759a4ee165954c7a1df984f6b10`, keeps v0.17.7
+  and v0.17.8 exact, and finds all grant-named v0.17.9-v0.17.15 refs absent.
+- population acceptance: PASS. Repository comparison derives **7**
+  grant-eligible annotated tags. Every local object and peeled closing target
+  is recorded in State; none was carried from the runbook.
+- distance acceptance: PASS. Published main is **136 first-parent commits**
+  behind v0.48 release parent `1b01cb3f…` and **138** behind audit child
+  `d944834a…`; v0.17.6 remains separately permanently withheld.
+- governed review-export measurement: tree=`f69bce4d163c5731c75af52976135a68f29a968e`; bytes=`2965861`
+- executable acceptance: PASS. Remote-aware `cycle-check`, `version-check`,
+  and project-root export pass; exact export is **2,965,861 / 3,000,000** and
+  State is **416,046 / 453,741**.
+- scope acceptance: PASS. No dependency, runtime source, protected byte,
+  fixture, observation, publisher wire, entitlement/licensing outcome, local
+  tag, branch, evidence ref, publication ref, or any other remote ref moved.
+- stop conditions: none.
+- golden-E2E delta: **0** at **11/11**.
