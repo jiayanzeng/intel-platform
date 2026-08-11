@@ -157,3 +157,50 @@ Entries are append-only; corrections are new dated entries.
   release tag, branch, or remote ref moved.
 - stop conditions: none.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-12 · CAPACITY — same-kind basis and trajectories
+
+- owner: Codex
+- runbook: `TASKS-v0.49-EXECUTION.md`
+- commit: c8a4800aa661762dce8dbc92434fa1e22a298117
+- binding acceptance: PASS. At entering audit child `d944834a…`, no-lever
+  export fires in **v0.50** before State in **v0.51**; spending the entering
+  reservoir makes export fire in **v0.49**. With E+H+J, State binds in
+  **v0.53-v0.54** before export in **v0.58**. No range is collapsed.
+- denominator acceptance: PASS. The governed series re-derives maximum
+  positive adjacent growth **215,306** at v0.34 -> v0.35; no later pair
+  exceeds it, so attention remains **2,569,388**.
+- C68 acceptance: PASS. Same-kind audit-child terms derive export window
+  **29,223-30,495** and State window **27,719-28,861**. Both corrected v0.48
+  terms remain within the prior standing envelopes, so the unsafe branch did
+  not fire and v0.48's close stands.
+- C69 acceptance: PASS. Reservoirs are independently re-derived and charged
+  once: entering **42,651**, activation **73,603**, and pre-CAPACITY audit
+  stage **63,705**. At that last stage export headroom is **57,314**, so full
+  reservoir use would exceed the ceiling by **6,391**; no stage's figure is
+  carried to another.
+- C70 acceptance: PASS. Corrected same-population residue **1,634** is one of
+  two additional observations at or above the provisional **1,504** floor.
+  The floor remains absent pending one further qualifying observation.
+- C72 acceptance: PASS. The proposed unexplained 15 bytes are exactly the
+  omitted `docs/DEFERRED.md` **−15** contraction; closing-to-audit growth is
+  fully attributed at **+654** with zero residue.
+- lever acceptance: PASS. Raw entering constructions reproduce E **84,896**,
+  active-cycle-relative H **78,383**, and J **70,541**, totaling **233,820**.
+  Every individual and combined export trajectory is recorded; State with E
+  fires in **v0.53-v0.54**. Grant K contributes no invented quantity.
+- attribution acceptance: PASS. The v0.48 audit-child delta is **+27,024 =
+  −3,471 retained-pair transform +30,495 non-cycle**, and every non-cycle path
+  is named and sums exactly.
+- governed review-export measurement: tree=`c8a4800aa661762dce8dbc92434fa1e22a298117`; bytes=`2947786`
+- boundary acceptance: PASS. Exact implementation export is **2,947,786**,
+  leaving **52,214 bytes**; State is **412,143 / 453,741**, leaving **41,598**;
+  retained cycle documents remain **134,248 / 197,953**. All accepted
+  boundaries remain unchanged.
+- executable acceptance: PASS. Project-root `export-check` and `cycle-check`
+  pass; standalone golden passes **11/11**.
+- scope acceptance: PASS. No lever executes and no dependency, production
+  source, protected byte, fixture, observation, publisher wire, release tag,
+  branch, or remote ref moves.
+- stop conditions: none.
+- golden-E2E delta: **0** at **11/11**.
