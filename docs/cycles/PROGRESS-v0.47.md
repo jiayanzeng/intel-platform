@@ -55,3 +55,52 @@ Entries are append-only; corrections are new dated entries.
   **21/21 substantive jobs** and failed only the intentional append-only
   progress check because this entry did not yet exist.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-11 · E0 — entering-state reconstruction
+
+- owner: Codex
+- runbook: `TASKS-v0.47-EXECUTION.md`
+- commit: d27caf60aa34eddcd4941df4f79ef38479e12bb2
+- hypothesis acceptance: PASS with one recorded partial refutation. H1-H9,
+  H11, and H12 are confirmed by executed constructions. H10's claimed
+  **115,590-byte** release-parent State headroom is refuted; the exact
+  same-stage value is **119,753**. Its stop-fire labels v0.50 without a lever
+  and v0.53 with Grant E remain independently confirmed under C55.
+- topology acceptance: PASS. Object reads prove annotated v0.17.13 object
+  `60be8627…` -> closing commit `ad92ba30…` -> release parent `505b285d…`,
+  with entering audit child `40bfae62…` immediate. Fresh origin readback
+  confirms `main=993813c…`, the complete present/absent tag set, and the exact
+  **102-commit** first-parent distance. Detached v0.17.13 `cycle-check` passes
+  and its temporary worktree was removed.
+- export acceptance: PASS. Exact entering export is **2,893,514 bytes / 158
+  tracked entries / 2 retained cycles**, leaving **106,486 bytes / 3.55% /
+  0.49 high-water cycles** below the ceiling and standing **324,126 bytes
+  above** attention. Exact E0 implementation commit exports **2,876,884
+  bytes**, below the hard ceiling.
+- byte-attribution acceptance: PASS without residue. Closing-to-audit-child
+  export growth is exactly **+669 = State +537 + v0.46 progress +132**.
+  v0.46's exact net export change is **+37,502 = +7,077 retained transform +
+  30,425 non-cycle growth**; State supplies **28,423 / 93.4%**, leaving
+  **2,002 bytes**.
+- retained-set acceptance: PASS. The entering v0.45-v0.46 pair is **153,980
+  raw bytes / 4 paths** against **197,953**, leaving **43,973**; its components
+  are **72,126** and **81,854**.
+- lever-construction acceptance: PASS. Entering raw constructions measure
+  Grants E/H/J at **84,896 / 81,854 / 70,541 bytes**, totaling **237,291**.
+  None was inferred from the authored table and no lever executed.
+- control acceptance: PASS. Executed controls derive **18 rules / 130
+  controls / 9 exemptions / 3 retractions / 34 ledger rows** and the entering
+  checklist at **364 checked / 355 matched / 355 resolved / 9 exemptions / 3
+  retractions**. `version-check`, deferred-evidence re-derivation,
+  `cycle-check`, and protected schema validation all pass.
+- population acceptance: PASS. Clean constrained Python **3.11.4** and
+  **3.12.13** rebuilds each resolve **21 packages** and independently pass
+  **404/404**, with no skips or failures and one identical accepted warning.
+  The full local matrix passes all substantive lanes; its only pre-progress
+  failure was this then-absent append-only entry.
+- scope acceptance: PASS. No unexpected untracked file, protected byte,
+  production source, dependency, fixture, observation, publisher request,
+  local tag, branch, or remote ref moved.
+- stop conditions: none. H10 is a C60 finding and forward correction, not a
+  gate bypass; no lever or growth construction differs by more than 1%.
+- golden-E2E delta: **0** at **11/11**.
