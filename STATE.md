@@ -72,10 +72,16 @@ bytes above** attention. Its retained v0.46–v0.47 set is **127,383 raw bytes /
 4 paths**, leaving **70,570 bytes** at the unchanged boundary. Exact activation
 State is **341,687 / 453,741 bytes**. The manifest remains **200,440 /
 1,048,576 bytes** at **3 artifacts / 339 pins**; two complete verifications
-take **0.11 s / 0.10 s real**. The exact post-activation local matrix, both
-complete Python populations, and standalone golden are recorded after their
-permission-capable executions below; sandbox-confined pre-activation runs are
-non-evidence.
+take **0.11 s / 0.10 s real**. At exact activation commit
+`bd43a2371fb7df3ddc1f2b8df4bca0f2f1a68d43`, permission-capable
+`./run ci-local` passes all **21/21 substantive jobs** and fails only its final
+append-only progress job because the required post-implementation ACTIVATE
+entry does not yet exist. The embedded Python 3.11 population and the
+independent Python 3.12 lane each pass **404/404** with the same single accepted
+Starlette warning; the Rust workspace, net, 1.86 success, 1.85 declared-MSRV
+refusal, 1.78 offline, clippy, formatting, version, invariant, lifecycle,
+artifact, and fingerprint gates all pass. The separately executed golden
+pipeline passes **11/11** with no corpus or public-output drift.
 
 No dependency, production source, protected byte, observation, fixture,
 publisher wire, entitlement/licensing outcome, release tag, branch, or remote
