@@ -204,3 +204,38 @@ Entries are append-only; corrections are new dated entries.
   branch, or remote ref moves.
 - stop conditions: none.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-12 · KIND — executable same-stage prohibition
+
+- owner: Codex
+- runbook: `TASKS-v0.49-EXECUTION.md`
+- commit: e7c5dd6d794d0ec3d7e722efb1efd0fa2ae11198
+- scope acceptance: PASS. R19 derives exactly two nonempty three-member
+  v0.46-v0.48 series from the governed review-export row. Every member names
+  cycle, stage, and value; export and State share the same
+  audit-child-to-audit-child population, and both windows are member-derived.
+- before/after acceptance: PASS. A detached exact pre-rule `763452c…`
+  worktree carrying the mixed-stage **25,647-byte** v0.48 export member passes
+  the old **18/18-rule / 130-control** entry point. The registered R19
+  `fail_before` plants the identical member and fails at
+  `ARCHITECTURE.md:607`; the unmutated same-stage population passes.
+- control acceptance: PASS. Focused R19 tests pass **1/1** and the complete
+  registered self-test passes **19/19 rules / 131 controls**. The witness
+  population is nonempty at this implementation commit.
+- reach acceptance: PASS after one executed correction. An initial full gate
+  rejected R19's hardcoded historical `(v0.28)` row suffix. The selector was
+  made cycle-neutral without broadening beyond the governed review-export row.
+  No existing rule changed and no trigger, ceiling, or boundary widened.
+- executable acceptance: PASS. Permission-capable `./run ci-local` passes all
+  **22/22** jobs, Python 3.11.4 passes **405/405**, Rust warnings remain zero,
+  clippy/format/MSRV lanes pass, protected artifacts are unchanged, and
+  `cycle-check` passes on the assembled task worktree.
+- governed review-export measurement: tree=`e7c5dd6d794d0ec3d7e722efb1efd0fa2ae11198`; bytes=`2959904`
+- boundary acceptance: PASS. Exact implementation export is **2,959,904**,
+  leaving **40,096** below the ceiling; State is **413,646 / 453,741** and
+  retained cycle documents are **137,135 / 197,953**. No boundary moved.
+- change acceptance: PASS. No dependency, production source, public response
+  surface, protected byte, fixture, observation, publisher wire, release tag,
+  branch, or remote ref moved.
+- stop conditions: none.
+- golden-E2E delta: **0** at **11/11**.
