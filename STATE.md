@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-11 · **Version:** v0.17.13 (core-shell) · **Status:** **v0.47 is active; v0.46 and v0.17.13 are closed locally and unpublished; v0.45 and v0.17.12, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `505b285d031cd07be6acd06c673d60a3de473813` carries the v0.17.13 authorities and is the immediate parent of its tagged closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, v0.17.11, v0.17.12, and v0.17.13 remain unpublished, and v0.17.6 remains local-only. Exact entering audit child `40bfae62cb6531a93b8b490fe1e2acf2cb222952` is **102 first-parent commits** beyond published `main`. Exact v0.47 evidence candidate `eee9dd42263938dfb914002a00672cb12f00842d` is the latest hosted release-grade evidence at run `31466716729`, attempt **1**, with **9/9** blocking identities, **9/9** receipts, and **9/9** attestations accepted and **0** rejected. Fresh exact-candidate verification passes the registered self-test at **18/18 rules / 130 controls**, the local matrix at **22/22 jobs**, both local/hosted Python population comparisons at an equivalent **404**, protected schema and bytes at **3 artifacts / 339 pins**, and dependency-free plus installed R15 at **6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved during RE-MEASURE.
+**As of:** 2026-08-11 · **Version:** v0.17.14 (core-shell) · **Status:** **v0.17.14 is selected for an unpublished-local close; v0.47 is active; v0.46 and v0.17.13 are closed locally and unpublished; v0.45 and v0.17.12, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `505b285d031cd07be6acd06c673d60a3de473813` carries the v0.17.13 authorities and is the immediate parent of its tagged closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, v0.17.11, v0.17.12, and v0.17.13 remain unpublished, and v0.17.6 remains local-only. Exact v0.47 evidence candidate `eee9dd42263938dfb914002a00672cb12f00842d` is the latest hosted release-grade evidence at run `31466716729`, attempt **1**, with **9/9** blocking identities, **9/9** receipts, and **9/9** attestations accepted and **0** rejected. Fresh exact-candidate verification passes the registered self-test at **18/18 rules / 130 controls**, the local matrix at **22/22 jobs**, both local/hosted Python population comparisons at an equivalent **404**, protected schema and bytes at **3 artifacts / 339 pins**, and dependency-free plus installed R15 at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**, so DR69 selects patch v0.17.14. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved through RE-MEASURE; only the standing-authorized exact candidate evidence branch was added.
 
 ## Remote witness expectations
 
@@ -360,6 +360,29 @@ The evidence candidate is **115 first-parent commits** beyond published
 source, public response domain, protected byte, fixture, observation,
 publisher wire, release tag, publication ref, entitlement, or licensing
 outcome moved. No RE-MEASURE stop condition fired.
+
+**v0.47 R-CLOSE release-parent preparation (measured 2026-08-11).** DR69
+selects patch **v0.17.14**. Dependency-free and installed R15 derivations are
+exact at **0 differences across 6 routes / 31 status-media response variants /
+112 recursive field occurrences**. The v0.47 changes correct the stop-fire
+event convention, apply one rolling three-observation growth rule to both
+governed boundaries, account for the bounded retained-pair reservoir, measure
+all five dormant grants, authenticate the exact evidence candidate, and update
+governing records; no production runtime behavior, dependency, publisher
+configuration, protected byte, entitlement/licensing outcome, public route,
+response field/type, or serialized `/v1/*` value-domain value moved. Neither
+minor-version clause fires.
+
+All five executable release authorities and all three registered current
+restatements identify **0.17.14**; Cargo changes only cored's package version in
+the lockfile. Exact evidence candidate
+`eee9dd42263938dfb914002a00672cb12f00842d` and GitHub-hosted run
+**31466716729**, attempt **1**, pass all **9/9** blocking identities with
+**9/9 receipts / 9/9 release-grade attestations** accepted and **0** artifacts
+rejected. Fresh local and remote reads find no direct or peeled v0.17.14 tag.
+Grant G remains unissued, so DR70 selects an unpublished-local close:
+release-parent preparation moves no ref and does not authorize publishing
+v0.17.9 through v0.17.14.
 
 **v0.46 ACTIVATE — two-boundary capacity cycle assembled (measured
 2026-08-11).** The declaration resolves v0.46 and names the new runbook and
