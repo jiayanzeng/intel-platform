@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-11 · **Version:** v0.17.12 (core-shell) · **Status:** **v0.46 is active; v0.45 and v0.17.12 are closed locally and unpublished, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `f1d2e674114b360ce1e1820619c939d7da603b1c` carries the v0.17.12 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, v0.17.11, and v0.17.12 remain unpublished, and v0.17.6 remains local-only. Exact v0.46 evidence candidate `9fe9715f5cec6d23474184a93c0126458403c0eb` passes hosted run `31453296027`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade receipts and attestations accepted and **0** artifacts rejected; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The same candidate passes the complete local gate **22/22**, independently passes Python 3.12.13 at **404/404** with the single accepted Starlette warning non-fatal, passes the registered self-test at **18/18 rules / 130 controls**, and passes standalone golden at **11/11** with zero delta. Dependency-free plus installed R15 remain exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved during activation. Publication of v0.17.8 reset the divergence epoch to **0**, and the current **82-commit** release-parent unpublished distance carries no measured runtime-behavior difference or public-surface movement.
+**As of:** 2026-08-11 · **Version:** v0.17.13 (core-shell) · **Status:** **v0.17.13 is selected for an unpublished-local close; v0.46 is active; v0.45 and v0.17.12 are closed locally and unpublished, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `f1d2e674114b360ce1e1820619c939d7da603b1c` carries the v0.17.12 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9, v0.17.10, v0.17.11, and v0.17.12 remain unpublished, and v0.17.6 remains local-only. Exact v0.46 evidence candidate `9fe9715f5cec6d23474184a93c0126458403c0eb` passes hosted run `31453296027`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade receipts and attestations accepted and **0** artifacts rejected; both repository-computed shell comparisons derive **404** equivalent tests from local **404/404** and hosted **403 passed + 1** named, reasoned, `on_site` skip. The same candidate passes the complete local gate **22/22**, independently passes Python 3.12.13 at **404/404** with the single accepted Starlette warning non-fatal, passes the registered self-test at **18/18 rules / 130 controls**, and passes standalone golden at **11/11** with zero delta. Dependency-free plus installed R15 remain exact at **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**, so DR63 selects patch v0.17.13. Grants E, G, H, J, and K are unissued. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, or publication ref moved through RE-MEASURE; only the standing-authorized exact candidate evidence branch was added. Publication of v0.17.8 reset the divergence epoch to **0**, and the current release-parent unpublished distance carries no measured runtime-behavior difference or public-surface movement.
 
 ## Remote witness expectations
 
@@ -371,6 +371,28 @@ tracked entries / 2 retained cycles**, leaving **129,923 bytes / 4.33% / 0.60
 high-water cycles** of ceiling runway while remaining **300,689 bytes above**
 attention. Direct remote-witness `cycle-check` passes at **67 refs**. No
 artifact was rejected and no RE-MEASURE stop condition fired.
+
+**v0.46 R-CLOSE release-parent preparation (measured 2026-08-11).** DR63
+selects patch **v0.17.13**. Dependency-free and installed R15 derivations are
+exact at **0 differences across 6 routes / 31 status-media response variants /
+112 recursive field occurrences**. The v0.46 changes replace a falsified
+capacity basis, report the export and State boundaries together, measure all
+five dormant grants, authenticate the exact evidence candidate, and update
+governing records; no production runtime behavior, dependency, publisher
+configuration, protected byte, entitlement/licensing outcome, public route,
+response field/type, or serialized `/v1/*` value-domain value moved. Neither
+minor-version clause fires.
+
+All five executable release authorities and all three registered current
+restatements identify **0.17.13**; Cargo changes only cored's package version in
+the lockfile. Exact evidence candidate
+`9fe9715f5cec6d23474184a93c0126458403c0eb` and GitHub-hosted run
+**31453296027**, attempt **1**, pass all **9/9** blocking identities with
+**9/9 receipts / 9/9 release-grade attestations** accepted and **0** artifacts
+rejected. Fresh local and remote reads find no direct or peeled v0.17.13 tag.
+Grant G remains unissued, so DR64 selects an unpublished-local close:
+release-parent preparation moves no ref and does not authorize publishing
+v0.17.9, v0.17.10, v0.17.11, v0.17.12, or v0.17.13.
 
 **v0.45 ACTIVATE — trajectory-governance cycle assembled (measured
 2026-08-11).** The declaration resolves v0.45 and names the new runbook and

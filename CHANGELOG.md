@@ -4,6 +4,32 @@ All notable changes to intel-platform releases are recorded here.
 
 ## Unreleased
 
+## v0.17.13 — 2026-08-11
+
+### Fixed
+
+- Review-export capacity replaces its falsified historical band with the two
+  adjacent measured non-cycle terms and reports the export and State artifact
+  boundaries from one construction.
+- Retained-pair shrinkage is reported separately from recurring growth, so a
+  transient document transform cannot be carried as future capacity credit.
+- Dormant State, retention, Changelog, publication, and standing-archive grants
+  are measured and remain unissued; no structural archive or publication ref
+  moves without its exact authority.
+- Hosted release evidence is authenticated at the exact v0.46 candidate with a
+  complete nine-job receipt and Sigstore bundle set, while a vacuous nested
+  artifact invocation is disclosed and excluded from acceptance.
+
+### Compatibility
+
+- This is a patch release. The changes affect governing records, release
+  evidence, lifecycle accounting, and review-capacity projections. They do not
+  change production runtime behavior, dependencies, publisher configuration,
+  protected evidence, entitlements, licensing outcomes, or any public route,
+  response field, field type, or serialized `/v1/*` value-domain value. The
+  v0.17.4-baselined domain manifest remains exact at 6 routes, 31 status/media
+  variants, and 112 field occurrences.
+
 ## v0.17.12 — 2026-08-11
 
 ### Fixed

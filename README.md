@@ -1,4 +1,4 @@
-# intel-platform (v0.17.12 — core-shell)
+# intel-platform (v0.17.13 — core-shell)
 
 A multi-sector intelligence gathering and analysis platform, split into a
 **Rust core** (the engine) and a **Python shell** (the product), joined by a
@@ -7,12 +7,12 @@ minimal internal JSON API. Sources are legal, non-gatekeeper channels only
 uploads). Clients subscribe to sectors; the shell decides entitlements, the
 core enforces them.
 
-`v0.17.12` is the selected release identity. It makes review-export capacity
-lead with a measured breach trajectory, records every unissued capacity lever,
-and binds hosted evidence to the exact v0.45 candidate; no production behavior
-or public response value domain moves. Under the tagged-closing protocol, the
+`v0.17.13` is the selected release identity. It replaces a falsified capacity
+basis with adjacent-cycle measurements, reports the export and State boundaries
+together, and binds hosted evidence to the exact v0.46 candidate; no production
+behavior or public response value domain moves. Under the tagged-closing protocol, the
 untagged release commit carries the release edits, its immediate child carries
-the closed cycle record, and the annotated `v0.17.12` tag targets that closing commit rather than its release-commit parent.
+the closed cycle record, and the annotated `v0.17.13` tag targets that closing commit rather than its release-commit parent.
 
 `v0.17.6` is permanently withheld: its local tag is immutable, remains absent
 from the remote, and is never moved or published. v0.17.7 forward-corrects its
@@ -21,8 +21,8 @@ production behavior and the public response contract.
 
 Current and historical execution runbooks and their append-only progress logs
 live under [`docs/cycles/`](docs/cycles/). The declared pair is
-[`TASKS-v0.45-EXECUTION.md`](docs/cycles/TASKS-v0.45-EXECUTION.md) and
-[`PROGRESS-v0.45.md`](docs/cycles/PROGRESS-v0.45.md).
+[`TASKS-v0.46-EXECUTION.md`](docs/cycles/TASKS-v0.46-EXECUTION.md) and
+[`PROGRESS-v0.46.md`](docs/cycles/PROGRESS-v0.46.md).
 
 **Current source scope is two configured publisher origins.** `arxiv-cs` and
 `sec-edgar-usgaap` are configured network sources; the other three sources are
