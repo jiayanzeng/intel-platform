@@ -200,3 +200,18 @@ Entries are append-only; corrections are new dated entries.
 - boundary/scope acceptance: PASS. Export leaves **13,208**; State **441,298 /
   453,741** leaves **12,443**. Archive paths and manifest are untouched; no
   ARCHIVE stop fired. Golden **11/11**, delta **0**.
+
+### 2026-08-12 · PUBLISH — Grant G disposition
+
+- owner: Codex
+- runbook: `TASKS-v0.50-EXECUTION.md`
+- commit: 4f2ef693f1ec56ece390d9f7a82cc7cfa164b49d
+- grant acceptance: PASS. G is `not-granted`; **0 refs** moved. Fresh origin
+  keeps main `993813c…`, v0.17.7/v0.17.8 present, proposed v0.17.9-v0.17.16
+  absent, and v0.17.6 absent/untouched.
+- topology acceptance: PASS. Pre-step tree has **38 local annotated tags** and
+  is **171 first-parent commits** beyond main; complete witness has **51 refs**.
+- governed review-export measurement: tree=`4f2ef693f1ec56ece390d9f7a82cc7cfa164b49d`; bytes=`2988471`
+- boundary/scope acceptance: PASS. Export leaves **11,529**; State **442,042 /
+  453,741** leaves **11,699**. C76 ceiling-stop/no-tag remains; no PUBLISH stop.
+  Golden **11/11**, delta **0**.
