@@ -4,3 +4,72 @@ This file records v0.50 task and gate events after their implementation
 commits exist. Each entry names the measured result, every applicable
 acceptance criterion, the golden delta, and the real implementation commit.
 Entries are append-only; corrections are new dated entries.
+
+### 2026-08-12 · ACTIVATE — v0.50 cycle activation
+
+- owner: Codex
+- runbook: `TASKS-v0.50-EXECUTION.md`
+- commit: 20a4725c54588cee012c6bd21c0a2d81f9ad3a68
+- declaration acceptance: PASS. Activation commit
+  `87f38b72a99eb2186dd1d3b9de754237996d9d94` moved the declaration to v0.50,
+  tracked the supplied runbook and progress skeleton, and advanced the derived
+  depth-two exclusion through v0.48. The first post-activation `cycle-check`
+  resolves v0.50 from `AGENTS.md`, reports `state=open`, validates declared
+  scope, and derives the exact v0.49-v0.50 retained set.
+- governed-row acceptance: PASS. Before declaration movement, all **34/34**
+  canonical-ledger observation cells were freshly measured for v0.50 without
+  changing a subject or trigger. All **5/5** trigger-bearing Architecture rows
+  carry dated v0.50 measurements.
+- hard-stop acceptance: PASS after one binding stop. Exact entering audit child
+  `a03db20a5f9b6d39d30e8bbf78d5cdbdd46c082b` exports **2,986,972 bytes**.
+  Adding the untracked supplied runbook measured **3,027,620 bytes**, so the
+  ceiling fired and no implementation work proceeded. The permitted activation
+  transform then produced **2,950,002 bytes / 49,998 headroom / 0.23 high-water
+  cycles** through exact terms **−78,383 + 40,891 + 522 = −36,970 bytes**.
+- governed review-export measurement: tree=`20a4725c54588cee012c6bd21c0a2d81f9ad3a68`; bytes=`2953508`
+- boundary acceptance: PASS. The final ACTIVATE implementation tree exports
+  **2,953,508 bytes**, leaving **46,492 bytes / 0.22 high-water cycles**. The
+  accepted **3,000,000-byte** ceiling and two-cycle depth are unchanged.
+- retention acceptance: PASS. Unissued Grant H leaves depth two. The activation
+  retained set is exact v0.49-v0.50 at **114,765 raw bytes / 4 paths** against
+  the **197,953-byte** boundary, leaving **83,188 bytes**.
+- artifact acceptance: PASS. Entering and initial-activation State are each
+  **424,248 / 453,741 bytes**. The implementation State is **428,476 / 453,741
+  bytes**, leaving **25,265**. The protected manifest remains **200,440 /
+  1,048,576 bytes**, with **3 artifacts / 339 pins** and two consecutive
+  complete checks below one second. Neither artifact boundary fired.
+- directional-series acceptance: PASS with both standing windows refuted and
+  retired. Same-kind v0.49 audit-child growth is export **35,463 > 30,495** and
+  State **28,980 > 28,861**. The precise export term is retained-cycle transform
+  **−3,045** plus non-cycle growth **35,463**; the non-cycle term is State
+  **28,980 / 81.72%**, registry/scanner **7,327**, and other-record residue
+  **−844**. The Architecture and ledger cells record the failure without
+  rolling either window forward.
+- projection acceptance: PASS with no safe discretionary budget. Authored
+  runbook **40,559** plus the prior **3,809** runbook-growth term projects
+  **44,368 bytes** at close. A loose **62,188-byte** pair budget allocates
+  **41,604 runbook / 20,584 progress** and misses the projected pair by
+  **2,764**; a tight **55,948-byte** budget allocates **37,429 / 18,519** and
+  misses by **6,939**. Full unissued E **84,896**, H **73,874**, and J **70,541**
+  total **229,311** and would put the activation export **33,190 bytes** above
+  its ceiling.
+- control acceptance: PASS after an executed stale-anchor finding. Advancing
+  retention exposed R18's reconstructible fail-before anchor at the v0.49
+  pattern. Its find, replacement, and expected evidence were advanced to the
+  v0.50 derived pattern; focused planting and the full self-test pass at
+  **19/19 rules / 131 controls** without reducing reach.
+- executable acceptance: PASS. Permission-capable `./run ci-local` passes all
+  **21/21 substantive jobs** and awaited only this post-implementation progress
+  entry. Clean constrained Python 3.11.4 and independently rebuilt Python
+  3.12.13 each pass **405/405** with the same single accepted Starlette warning.
+  Standalone golden passes **11/11** with zero delta. Cycle, version, artifact,
+  fingerprint, Rust workspace/net/MSRV, clippy, formatting, and shell gates pass.
+- grant acceptance: PASS. Grants E, G, H, J, and K are `not-granted`; no
+  dormant archive, retention-depth, publication, compaction, or replacement
+  hosted-evidence path executed.
+- scope acceptance: PASS. No dependency, production source, public response
+  value domain, protected byte, observation, fixture, publisher wire, release
+  tag, branch, or remote ref moved. The untracked set is empty.
+- stop conditions: the entering untracked export ceiling fired and was cleared
+  only by the authorized activation transform. No other ACTIVATE stop fired.
+- golden-E2E delta: **0** at **11/11**.
