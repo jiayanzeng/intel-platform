@@ -184,3 +184,19 @@ Entries are append-only; corrections are new dated entries.
 - boundary/scope acceptance: PASS. Export leaves **15,837**; State **440,197 /
   453,741** leaves **13,544**. No dependency, network, runtime, or ref change;
   no BASIS stop fired. Golden remains **11/11**, delta **0**.
+
+### 2026-08-12 · ARCHIVE — dormant-grant dispositions
+
+- owner: Codex
+- runbook: `TASKS-v0.50-EXECUTION.md`
+- commit: 5cb45b5c81df8b4984dcef3b9591a31c4f3ce90f
+- grant acceptance: PASS. E `not-granted`, current delimited **84,896**; J
+  `not-granted`, current delimited **70,541**; K `not-granted`, actual **0**
+  and counterfactual undefined because no depth is authorized. C77 remains
+  unset; no depth is invented. Combined E+J eligible bytes are **155,437**.
+- route acceptance: PASS. Required favorable projected relief is **11,391**;
+  issued relief is **0**, leaving the full gap. C76 ceiling-stop/no-tag remains.
+- governed review-export measurement: tree=`5cb45b5c81df8b4984dcef3b9591a31c4f3ce90f`; bytes=`2986792`
+- boundary/scope acceptance: PASS. Export leaves **13,208**; State **441,298 /
+  453,741** leaves **12,443**. Archive paths and manifest are untouched; no
+  ARCHIVE stop fired. Golden **11/11**, delta **0**.
