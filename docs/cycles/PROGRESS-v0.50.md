@@ -73,3 +73,42 @@ Entries are append-only; corrections are new dated entries.
 - stop conditions: the entering untracked export ceiling fired and was cleared
   only by the authorized activation transform. No other ACTIVATE stop fired.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-12 · E0 — entering-state reconstruction
+
+- owner: Codex
+- runbook: `TASKS-v0.50-EXECUTION.md`
+- commit: 212d3075471a41917850437af4f8db4afcd4341e
+- hypothesis acceptance: PASS. H1-H10 are confirmed by named-tree execution;
+  none is refuted or unmeasurable. C78 therefore adds no downstream correction.
+- topology acceptance: PASS. Object reads establish annotated object
+  `cb69afe…` -> closing `fe99d7d…` -> release parent `7380b25…`, with entering
+  audit child `a03db20…` immediate. Fresh origin readback confirms exact
+  `main=993813c…`, the hypothesized present/absent tags, and **158** first-parent
+  commits. Detached `v0.17.16` `cycle-check` passes before worktree removal.
+- governed review-export measurement: tree=`212d3075471a41917850437af4f8db4afcd4341e`; bytes=`2962623`
+- opening acceptance: PASS. Entering export **2,986,972 / 13,028 runway / 0.06
+  high-water cycles**, State **424,248 / 29,493 headroom**, retained set
+  **152,257 / 45,696 reservoir**, and **417,584** attention excess reproduce.
+  Spending the reservoir would produce **3,032,668**, over by **32,668**.
+- stage acceptance: PASS. Closing-to-audit export **+729** is exactly State
+  **+537**, Deferred **+60**, progress **+132**. Closing pair **73,742** versus
+  audit pair **73,874** differs by that **132-byte** progress append only.
+- same-kind acceptance: PASS. Audit-child non-cycle **35,463** exceeds the old
+  export endpoint by **4,968**; State **28,980** exceeds its endpoint by **119**.
+  The derived 15-path population fully attributes the term: Architecture
+  **−632**, Changelog **+1,295**, README **−11**, State **+28,980**, registry
+  **+1,957**, Deferred **−1,496**, scanner **+5,370**; zero-byte authorities
+  remain population members. The **6,483-byte** residue is not five-record.
+- lever/activation acceptance: PASS. Delimited entering levers are E **84,896**,
+  active-cycle H **73,874**, J **70,541**, total **229,311**. Activation exact
+  **−78,383 +40,891 +522 = −36,970** gives export **2,950,002**; runbook
+  **40,559** remains separate from progress skeleton **332**.
+- population acceptance: PASS. Entering registry **19 rules / 131 controls**,
+  exemptions **9**, retractions **3**, ledger **34**; immutable v0.49 checklist
+  reconciles **9/9**. Current `ci-local` passes **22/22** jobs. Python 3.11 and
+  independently rebuilt 3.12 each pass **405/405** with one accepted warning;
+  scanner self-test passes **19/19 / 131**, golden **11/11**.
+- scope/stop acceptance: PASS. E0 untracked set is empty. No scoped runtime or
+  remote state moved; only the already-cleared ACTIVATE ceiling stop fired.
+- golden-E2E delta: **0** at **11/11**.
