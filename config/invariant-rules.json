@@ -1607,15 +1607,15 @@
         },
         {
           "file": "repomix.config.json",
-      "find": "      \"docs/cycles/{TASKS,PROGRESS}-v0.{[0-9],1[0-9],2[0-9],3[0-9],4[0-7]}{.md,.*.md,-*.md}\",\n",
+      "find": "      \"docs/cycles/{TASKS,PROGRESS}-v0.{[0-9],1[0-9],2[0-9],3[0-9],4[0-8]}{.md,.*.md,-*.md}\",\n",
           "replace_with": [
-        "      \"docs/cycles/{TASKS,PROGRESS}-v0.{[0-9],1[0-9],2[0-9],3[0-9],4[0-7]}{.md,.*.md,-*.md}\",\n",
+        "      \"docs/cycles/{TASKS,PROGRESS}-v0.{[0-9],1[0-9],2[0-9],3[0-9],4[0-8]}{.md,.*.md,-*.md}\",\n",
             "      \"docs/cycles/AMENDMENT-",
             "{r4,v0.36}-*.md\",\n"
           ],
           "expected_fail": "retired amendment-input token appears outside the dated-history allowance",
           "expected_file": "repomix.config.json",
-      "expected_anchor": "      \"docs/state-archive/**\",\n      \"docs/cycles/{TASKS,PROGRESS}-v0.{[0-9],1[0-9],2[0-9],3[0-9],4[0-7]}{.md,.*.md,-*.md}\",\n      \"docs/cycles/AMENDMENT-",
+      "expected_anchor": "      \"docs/state-archive/**\",\n      \"docs/cycles/{TASKS,PROGRESS}-v0.{[0-9],1[0-9],2[0-9],3[0-9],4[0-8]}{.md,.*.md,-*.md}\",\n      \"docs/cycles/AMENDMENT-",
           "expected_anchor_line_offset": 2
         }
       ],

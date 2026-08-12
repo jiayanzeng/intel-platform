@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-12 · **Version:** v0.17.16 (core-shell) · **Status:** **v0.49 and v0.17.16 are closed locally and unpublished; v0.48 and v0.17.15, v0.47 and v0.17.14, v0.46 and v0.17.13, v0.45 and v0.17.12, v0.44 and v0.17.11, v0.17.10, and v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `7380b25c9a5c32cbfcba9fee14c6ec11394aa8e8` carries the v0.17.16 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; local v0.17.9 through v0.17.16 remain unpublished, and v0.17.6 remains local-only. Exact v0.49 evidence candidate `1ba96f97d67a854c828783bc82c587c8b4a55c94` passes hosted run `31523049691`, attempt **1**, at **9/9** blocking identities with **9/9** release-grade receipts and attestations accepted and **0** rejected; both repository-computed shell comparisons derive **405** equivalent tests from local **405/405** and hosted **404 passed + 1** named, reasoned, `on_site` skip. Exact release parent `7380b25c9a5c32cbfcba9fee14c6ec11394aa8e8` passes the complete permission-capable local gate **22/22**, independently passes Python 3.12.13 at **405/405** with the single accepted Starlette warning non-fatal, passes the registered self-test at **19/19 rules / 131 controls**, and passes golden at **11/11** with zero delta. Dependency-free and installed R15 checks report **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**, so DR82 selects patch v0.17.16. Grants E, G, H, J, and K are expressly `not-granted`; no archive or publication ref moves. No production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved through closing preparation.
+**As of:** 2026-08-12 · **Version:** v0.17.16 (core-shell) · **Status:** **v0.50 is active at ACTIVATE; v0.49 and v0.17.16 remain closed locally and unpublished, v0.48 through v0.44 and v0.17.15 through v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `7380b25c9a5c32cbfcba9fee14c6ec11394aa8e8` carries the v0.17.16 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; exact entering audit child `a03db20a5f9b6d39d30e8bbf78d5cdbdd46c082b` is its **158-first-parent-commit descendant**. Exact v0.50 activation commit `87f38b72a99eb2186dd1d3b9de754237996d9d94` clears the measured untracked-tree export stop. Corrected permission-capable Python 3.11 and independent Python 3.12 each pass **405/405** with the single accepted Starlette warning non-fatal; the registered scanner remains **19 rules / 131 controls**, golden passes **11/11** with zero delta, and dependency-free plus installed R15 each report **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are `not-granted`; no archive, production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved.
 
 ## Remote witness expectations
 
@@ -28,6 +28,79 @@
 - **Remote witness absent ref:** `refs/tags/v0.10.2^{}`
 - **Remote witness main relation:** `ancestor-of-head`
 - **Remote witness published audit:** `v0.41` = `absent`
+
+**v0.50 ACTIVATE — ceiling-stop activation reconstructed and cleared (measured
+2026-08-12).** The declaration now resolves v0.50 and its supplied runbook and
+append-only progress record. Before that declaration moved, all **34/34**
+canonical deferred-ledger rows were freshly measured for v0.50 without changing
+a subject or trigger. Grants E, G, H, J, and K were not issued; every disposition
+therefore enters `not-granted`.
+
+Exact delivered audit child `a03db20a5f9b6d39d30e8bbf78d5cdbdd46c082b`
+exports **2,986,972 bytes**, leaving **13,028 / 0.43% / 0.06 high-water
+cycles** below the **3,000,000-byte** ceiling and standing **417,584 above**
+attention. The same tree's State is **424,248 / 453,741 bytes**, leaving
+**29,493**, and its retained v0.48-v0.49 pair is **152,257 / 197,953 raw
+bytes**, leaving **45,696**. The untracked activation worktree instead exports
+**3,027,620 bytes** and fails on the untracked v0.50 runbook, the third retained
+cycle, and the ceiling. The hard stop therefore fired and no unrelated commit
+occurred.
+
+Exact activation commit `87f38b72a99eb2186dd1d3b9de754237996d9d94`
+derives depth **2** ending at v0.50, advances the Repomix exclusion through
+v0.48, and exports **2,950,002 bytes**, leaving **49,998 / 1.67% / 0.23
+high-water cycles**. The exact one-time transform is **−78,383 + 40,891 +
+522 = −36,970 bytes**: the v0.48 pair leaves, the initial v0.50 pair enters,
+and the freshly measured ledger contributes the remainder. It is an activation
+credit, not slope. State remains **424,248 / 453,741** at that commit. The new
+retained v0.49-v0.50 set is **114,765 raw bytes / 4 paths** — v0.49
+**73,874**, initial v0.50 **40,891** — leaving **83,188**. Spending that
+reservoir is unavailable at activation because it would produce **3,033,190**,
+over the ceiling by **33,190**.
+
+The first same-kind v0.49 audit-child terms refute both C68 windows: export
+non-cycle growth is **35,463**, **4,968 above** the retired **29,223–30,495**
+window, and State growth is **28,980**, **119 above** the retired
+**27,719–28,861** window. Neither is rolled forward or retained as a bound.
+The v0.49 non-cycle term is fully attributed across the derived changed-path
+population: Architecture **−632**, Changelog **+1,295**, README **−11**,
+State **+28,980**, invariant registry **+1,957**, Deferred **−1,496**, and
+scanner **+5,370**, totaling **35,463**. State supplies **81.72%**; the
+**6,483-byte** remainder is other records **−844** plus code **+7,327**. C74
+and C75 are settled formally at CAPACITY from this same derived population.
+
+The supplied runbook is **40,559 bytes**, **5,076 below** v0.49's authored
+**45,635** and the smallest authored blob in the controlled series. Applying
+v0.49's measured **3,809-byte** authored-to-closing growth projects a
+**44,368-byte** closing runbook. Against the loose **62,188-byte** pair budget,
+its **41,604 / 20,584** shares project a **64,952-byte** pair, **2,764 over**;
+against the tight **55,948-byte** budget, its **37,429 / 18,519** shares project
+a **62,887-byte** pair, **6,939 over**. This executed projection is C76's
+entering input; it does not pre-decide the later route.
+
+Fresh complete origin enumeration keeps
+`main=993813c755e9f759a4ee165954c7a1df984f6b10`, v0.17.7/v0.17.8 exact,
+and v0.17.6 plus v0.17.9-v0.17.16 absent. The entering audit child is exactly
+**158 first-parent commits** beyond main. Effective-version checks pass the
+declared net success lane and produce the expected lower-lane refusal at exit
+**101**. Consecutive artifact checks match **3/3 artifacts / 339 pins** in
+**0.16 s / 0.09 s real**; the manifest stays **200,440 / 1,048,576**.
+Dependency-free and installed R15 each pass **6 routes / 31 status-media
+variants / 112 fields** with zero difference.
+
+The first Python population run correctly exposed three activation-record
+defects: four stale Architecture cycle identities, R18's old retention-pattern
+anchor, and a floor literal in the ledger observation cell. After those exact
+records were corrected, focused controls pass and permission-capable Python
+3.11 and independent Python 3.12 each pass **405/405** with the same one known
+warning. The corrected full self-test passes **19/19 rules / 131
+controls**, standalone golden passes **11/11** with zero delta, and the first
+post-activation `cycle-check` passes with active v0.50, open state, all governed
+tables current, and exact depth-two retention. No production source,
+dependency, protected byte, observation, fixture, publisher wire,
+entitlement/licensing outcome, release tag, branch, or remote ref moved. The
+only fired stop was the untracked activation export, and the activation commit
+cleared it.
 
 **v0.49 ACTIVATE — measurement-kind cycle assembled (measured
 2026-08-12).** The declaration now resolves v0.49 and names its supplied
