@@ -160,3 +160,27 @@ Entries are append-only; corrections are new dated entries.
   **28,886**; State **437,328 / 453,741** leaves **16,413**. No lever or scoped
   runtime/remote change executed; no CAPACITY stop fired.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-12 · BASIS — executable C73 successor
+
+- owner: Codex
+- runbook: `TASKS-v0.50-EXECUTION.md`
+- commit: c40be151b49069f7b8b7b03fab9d4128ff482b68
+- C73 acceptance: PASS. Latest-plus-maximum-positive-difference over the exact
+  v0.47-v0.49 same-stage terms derives export cap **40,431** and State cap
+  **30,122**. `above-cap` refutes; refutation selects measured-only
+  zero-positive-allowance, never widening. On identical inputs, first-ceiling
+  projections are never later than the descriptive min-max results.
+- control acceptance: PASS. R20 has two nonempty three-member witnesses and a
+  site-specific mutation. Planting cap **35,463** fails at
+  `ARCHITECTURE.md:607` with derived **40,431**. Focused **1/1 rule / 1 control**
+  and full **20/20 rules / 132 controls** pass; R1-R19 retain reach.
+- C76 acceptance: PASS. Ceiling-stop/no-tag is selected before ARCHIVE. The
+  favorable authoring projection was **3,002,764**; required BASIS footprint is
+  **8,627** more. Its pre-State tree is **2,981,294**, and implementation tree
+  **2,984,163**. Smaller-scope cannot omit Steps 5-8; append-only records cannot
+  be reduced. Falsifier is an assembled closing export below the ceiling.
+- governed review-export measurement: tree=`c40be151b49069f7b8b7b03fab9d4128ff482b68`; bytes=`2984163`
+- boundary/scope acceptance: PASS. Export leaves **15,837**; State **440,197 /
+  453,741** leaves **13,544**. No dependency, network, runtime, or ref change;
+  no BASIS stop fired. Golden remains **11/11**, delta **0**.
