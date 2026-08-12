@@ -1639,6 +1639,25 @@
         }
       ],
       "fail_before_note": "invariant-scan: R19 FAIL: a governed directional series accepted a cross-kind member, a vacuous or malformed witness population, a mismatched cross-metric population, or a non-derived window"
+    },
+    {
+      "id": "R20",
+      "claim": "Each governed one-step growth cap is derived from exactly three consecutive same-kind witnesses as the latest value plus the maximum positive adjacent difference; export and State share one population, above-cap is the refutation direction, and refutation selects measured-only zero-positive-allowance admission rather than widening.",
+      "source": "docs/cycles/TASKS-v0.50-EXECUTION.md Step 4; DR84 and C73",
+      "scope": "The two machine-readable Governed one-step cap markers in the review-export governed row of ARCHITECTURE.md. Each marker identifies exactly three cycle/stage/value witnesses, the derivation method, numeric cap, refutation direction, and successor. The checker rejects missing or malformed markers, an empty or wrong-sized witness set, mixed stages, nonconsecutive cycles, cross-metric population disagreement, a non-derived cap, or any method/direction/successor that could admit an above-cap observation by widening. The registered mutation replaces the exact derived export cap with the latest observed term and must fail at the governed Architecture row.",
+      "fail_before": [
+        {
+          "file": "ARCHITECTURE.md",
+          "find": "cap=`40431`; refutes=`above-cap`; on_refute=`measured-only-zero-positive-allowance`.",
+          "replace_with": [
+            "cap=`35463`; refutes=`above-cap`; on_refute=`measured-only-zero-positive-allowance`."
+          ],
+          "expected_fail": "governed one-step export cap 35463 disagrees with derived 40431",
+          "expected_file": "ARCHITECTURE.md",
+          "expected_anchor": "Governed one-step cap: metric=`export`; members=`v0.47@audit-child-to-audit-child=29223,v0.48@audit-child-to-audit-child=30495,v0.49@audit-child-to-audit-child=35463`; method=`latest-plus-max-positive-difference`; cap=`35463`; refutes=`above-cap`; on_refute=`measured-only-zero-positive-allowance`."
+        }
+      ],
+      "fail_before_note": "invariant-scan: R20 FAIL: a governed one-step cap accepted a vacuous or cross-kind population, a non-derived cap, or a widening response to an above-cap observation"
     }
   ]
 }

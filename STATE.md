@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-12 · **Version:** v0.17.16 (core-shell) · **Status:** **v0.50 is active at CAPACITY; v0.49 and v0.17.16 remain closed locally and unpublished, v0.48 through v0.44 and v0.17.15 through v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `7380b25c9a5c32cbfcba9fee14c6ec11394aa8e8` carries the v0.17.16 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; exact entering audit child `a03db20a5f9b6d39d30e8bbf78d5cdbdd46c082b` is its **158-first-parent-commit descendant**. Exact v0.50 activation commit `87f38b72a99eb2186dd1d3b9de754237996d9d94` clears the measured untracked-tree export stop. Corrected permission-capable Python 3.11 and independent Python 3.12 each pass **405/405** with the single accepted Starlette warning non-fatal; the registered scanner remains **19 rules / 131 controls**, golden passes **11/11** with zero delta, and dependency-free plus installed R15 each report **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are `not-granted`; no archive, production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved.
+**As of:** 2026-08-12 · **Version:** v0.17.16 (core-shell) · **Status:** **v0.50 is active at BASIS on the C76 ceiling-stop route; v0.49 and v0.17.16 remain closed locally and unpublished, v0.48 through v0.44 and v0.17.15 through v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `7380b25c9a5c32cbfcba9fee14c6ec11394aa8e8` carries the v0.17.16 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; exact entering audit child `a03db20a5f9b6d39d30e8bbf78d5cdbdd46c082b` is its **158-first-parent-commit descendant**. Exact v0.50 activation commit `87f38b72a99eb2186dd1d3b9de754237996d9d94` clears the measured untracked-tree export stop. Corrected permission-capable Python 3.11 and independent Python 3.12 each pass **405/405** with the single accepted Starlette warning non-fatal; the registered scanner is now **20 rules / 132 controls**, golden passes **11/11** with zero delta, and dependency-free plus installed R15 each report **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are `not-granted`; no archive, production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved.
 
 ## Remote witness expectations
 
@@ -28,6 +28,51 @@
 - **Remote witness absent ref:** `refs/tags/v0.10.2^{}`
 - **Remote witness main relation:** `ancestor-of-head`
 - **Remote witness published audit:** `v0.41` = `absent`
+
+**v0.50 BASIS — C73 successor and C76 route selected (measured
+2026-08-12).** C73 replaces both failed min-max bounds with the same executable
+one-step construction over exact v0.47-v0.49 audit-child terms: latest value
+plus the maximum of zero and the two adjacent differences. Export
+**29,223 -> 30,495 -> 35,463** has differences **1,272 / 4,968** and cap
+**40,431**. State **27,719 -> 28,861 -> 28,980** has differences **1,142 /
+119** and cap **30,122**. The nonempty witness sets share one consecutive
+cycle/stage population.
+
+Each cap bounds the *next* same-kind non-cycle term. A realized term above the
+cap is the refuting direction. Refutation selects measured-only
+zero-positive-allowance admission: the violating observation is recorded but
+does not widen a projection, and no forecasted close is admitted until an
+exact tree passes both boundaries and a new explicit basis is controlled. A
+term at or below cap advances the three-member population and can lower the
+next maximum-difference cap; this is the tightening path DR84 required.
+
+On identical v0.47-v0.49 inputs, the descriptive min-max uppers are export
+**35,463** and State **28,980**. Compared at every entering relief base, the
+successor never gives a later first-ceiling event: export remains equal for
+none/E/H/J/E+H/E+J, moves H+J from **v0.54 to v0.53**, and all-three from
+**v0.56 to v0.55**; State moves no-E from **v0.51 to v0.50** and leaves E at
+**v0.53**. Thus the successor is stricter, not a widened window.
+
+Registered R20 derives both caps from exactly three witnesses, rejects empty,
+malformed, mixed-stage, nonconsecutive, cross-metric, non-derived, or widening
+constructions, and binds `above-cap` to
+`measured-only-zero-positive-allowance`. Its `fail_before` plants export cap
+**35,463** and fails first at `ARCHITECTURE.md:607`, reporting derived
+**40,431**; the unmutated focused rule passes **1/1** and its self-test passes
+**1/1 control**. No dependency or network access was added; R1-R19 are
+unchanged.
+
+C76 selects **ceiling-stop close without a tag** before ARCHIVE. The activation
+projection already placed the most favorable no-lever close at **3,002,764**.
+The now-mandatory successor/control footprint is an additional exact **8,627
+bytes** (Architecture **931**, registry **2,135**, scanner **5,561**), and the
+pre-State BASIS worktree measures **2,981,294 / 18,706 runway**. Reduced active
+cycle prose cannot erase the append-only record or mandatory remaining steps;
+early smaller-scope close cannot omit Steps 5-8. Therefore neither alternative
+can produce a sub-ceiling tagged close, while the selected route truthfully
+records the fired hard stop at R-CLOSE and creates no tag. Its falsifier is an
+executed assembled closing export below **3,000,000**; if observed, C76 must be
+remade before close. No BASIS stop has yet fired.
 
 **v0.50 CAPACITY — population and terms derived (measured 2026-08-12).** The
 last governed measurement in each v0.30-v0.49 progress series was parsed in
