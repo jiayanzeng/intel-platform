@@ -675,7 +675,7 @@ fields from that outcome. The entering accepted depth is `2` cycles.
 - [x] RETENTION
 - [x] CAPACITY
 - [x] BASIS
-- [ ] ARCHIVE
+- [x] ARCHIVE
 - [ ] PUBLISH
 - [ ] RE-MEASURE
 - [ ] R-CLOSE
