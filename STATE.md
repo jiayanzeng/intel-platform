@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-12 · **Version:** v0.17.16 (core-shell) · **Status:** **v0.50 is active at E0; v0.49 and v0.17.16 remain closed locally and unpublished, v0.48 through v0.44 and v0.17.15 through v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `7380b25c9a5c32cbfcba9fee14c6ec11394aa8e8` carries the v0.17.16 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; exact entering audit child `a03db20a5f9b6d39d30e8bbf78d5cdbdd46c082b` is its **158-first-parent-commit descendant**. Exact v0.50 activation commit `87f38b72a99eb2186dd1d3b9de754237996d9d94` clears the measured untracked-tree export stop. Corrected permission-capable Python 3.11 and independent Python 3.12 each pass **405/405** with the single accepted Starlette warning non-fatal; the registered scanner remains **19 rules / 131 controls**, golden passes **11/11** with zero delta, and dependency-free plus installed R15 each report **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are `not-granted`; no archive, production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved.
+**As of:** 2026-08-12 · **Version:** v0.17.16 (core-shell) · **Status:** **v0.50 is active at RETENTION; v0.49 and v0.17.16 remain closed locally and unpublished, v0.48 through v0.44 and v0.17.15 through v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `7380b25c9a5c32cbfcba9fee14c6ec11394aa8e8` carries the v0.17.16 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; exact entering audit child `a03db20a5f9b6d39d30e8bbf78d5cdbdd46c082b` is its **158-first-parent-commit descendant**. Exact v0.50 activation commit `87f38b72a99eb2186dd1d3b9de754237996d9d94` clears the measured untracked-tree export stop. Corrected permission-capable Python 3.11 and independent Python 3.12 each pass **405/405** with the single accepted Starlette warning non-fatal; the registered scanner remains **19 rules / 131 controls**, golden passes **11/11** with zero delta, and dependency-free plus installed R15 each report **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are `not-granted`; no archive, production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved.
 
 ## Remote witness expectations
 
@@ -28,6 +28,31 @@
 - **Remote witness absent ref:** `refs/tags/v0.10.2^{}`
 - **Remote witness main relation:** `ancestor-of-head`
 - **Remote witness published audit:** `v0.41` = `absent`
+
+**v0.50 RETENTION — depth-two disposition (measured 2026-08-12).** No
+operator message contains Grant H's exact authorization block, so the executed
+disposition is `not-granted`, not `not-applicable`; recovery is **0 bytes**.
+The grant construction is evaluated against active v0.50 before its quantity:
+reducing the accepted depth from two to one would remove the prior retained
+v0.49 pair, exactly **49,444 + 24,430 = 73,874 bytes** at entering audit child
+`a03db20a5f9b6d39d30e8bbf78d5cdbdd46c082b`. The already-retired v0.48
+pair is not substituted.
+
+The single executable `CYCLE_RETENTION_DEPTH` authority remains **2**.
+`cycle-check` derives exactly v0.49-v0.50 ending at the active cycle and the
+Repomix exclusion through v0.48; no depth or pattern changes. At clean audit
+commit `cfdd0780f606ea84d8972095ba2819a345f6078e`, the retained set is
+**122,162 raw bytes / 4 paths** against the unchanged **197,953-byte**
+boundary, leaving **75,791**. Its project-root export is **2,965,312 bytes**,
+leaving **34,688** below the hard ceiling.
+
+A permission-capable structural deferred audit on that exact clean commit
+verifies protected artifacts before and after and reports **6 deferred / 1
+promoted / 0 implemented deferred subsystems**. Its synthetic `all-seven`
+control promotes all seven and exits **1** with `CONTROL FIRED`, proving the
+audit remains failure-capable. `cycle-check` reports
+`retention_change=not-granted`. No dependency, runtime source, protected byte,
+retained path, release ref, or remote ref moved; no RETENTION stop fired.
 
 **v0.50 E0 — entering state reconstructed from execution (measured
 2026-08-12).** H1 is **confirmed**. `rev-parse`, tag-object inspection, and the
