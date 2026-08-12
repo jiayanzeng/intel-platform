@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-12 · **Version:** v0.17.16 (core-shell) · **Status:** **v0.50 is active at RETENTION; v0.49 and v0.17.16 remain closed locally and unpublished, v0.48 through v0.44 and v0.17.15 through v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `7380b25c9a5c32cbfcba9fee14c6ec11394aa8e8` carries the v0.17.16 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; exact entering audit child `a03db20a5f9b6d39d30e8bbf78d5cdbdd46c082b` is its **158-first-parent-commit descendant**. Exact v0.50 activation commit `87f38b72a99eb2186dd1d3b9de754237996d9d94` clears the measured untracked-tree export stop. Corrected permission-capable Python 3.11 and independent Python 3.12 each pass **405/405** with the single accepted Starlette warning non-fatal; the registered scanner remains **19 rules / 131 controls**, golden passes **11/11** with zero delta, and dependency-free plus installed R15 each report **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are `not-granted`; no archive, production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved.
+**As of:** 2026-08-12 · **Version:** v0.17.16 (core-shell) · **Status:** **v0.50 is active at CAPACITY; v0.49 and v0.17.16 remain closed locally and unpublished, v0.48 through v0.44 and v0.17.15 through v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `7380b25c9a5c32cbfcba9fee14c6ec11394aa8e8` carries the v0.17.16 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; exact entering audit child `a03db20a5f9b6d39d30e8bbf78d5cdbdd46c082b` is its **158-first-parent-commit descendant**. Exact v0.50 activation commit `87f38b72a99eb2186dd1d3b9de754237996d9d94` clears the measured untracked-tree export stop. Corrected permission-capable Python 3.11 and independent Python 3.12 each pass **405/405** with the single accepted Starlette warning non-fatal; the registered scanner remains **19 rules / 131 controls**, golden passes **11/11** with zero delta, and dependency-free plus installed R15 each report **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are `not-granted`; no archive, production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved.
 
 ## Remote witness expectations
 
@@ -28,6 +28,53 @@
 - **Remote witness absent ref:** `refs/tags/v0.10.2^{}`
 - **Remote witness main relation:** `ancestor-of-head`
 - **Remote witness published audit:** `v0.41` = `absent`
+
+**v0.50 CAPACITY — population and terms derived (measured 2026-08-12).** The
+last governed measurement in each v0.30-v0.49 progress series was parsed in
+cycle order and adjacent positive deltas recomputed. Maximum remains v0.34
+**2,527,180 ->** v0.35 **2,742,486 = +215,306**; no later adjacent increase
+exceeds it. The attention boundary therefore remains **2,569,388**.
+
+Entering-tree delimiter constructions remeasure E **84,896**, active-cycle
+relative H **73,874**, and J **70,541**. Pair relief is E+H **158,770**, E+J
+**155,437**, H+J **144,415**; all three total **229,311**. Grant K is absent,
+so no archival region or depth is invented. From entering export **2,986,972**,
+the exact bases/headrooms are none **2,986,972/13,028**, E
+**2,902,076/97,924**, H **2,913,098/86,902**, J **2,916,431/83,569**, E+H
+**2,828,202/171,798**, E+J **2,831,535/168,465**, H+J
+**2,842,557/157,443**, and all **2,757,661/242,339**.
+
+For projection only, the observed same-kind support **29,223..35,463** gives
+first-ceiling event cycles none **v0.50**, E **v0.52-v0.53**, H and J
+**v0.52**, each two-lever pair **v0.54-v0.55**, and all three
+**v0.56-v0.58**. These are explicitly falsifiable empirical scenarios, not a
+rolled bound: any next same-kind term outside that support invalidates them and
+Step 4's successor governs instead. State support **27,719..28,980** similarly
+places the first boundary event at **v0.51** without E and **v0.53-v0.54**
+with E, subject to the same directional falsifier.
+
+C74 derives **15 changed paths** between audit children `d944834a…` and
+`a03db20a…`. Record paths/deltas are AGENTS **0**, Architecture **−632**,
+Changelog **+1,295**, Cargo lock **0**, README **−11**, State **+28,980**,
+cored manifest **0**, Deferred **−1,496**, v0.49 progress **+24,430**, v0.49
+runbook **+49,444**, and Repomix **0**. Code/control paths are invariant
+registry **+1,957**, shell init **0**, shell app **0**, and scanner **+5,370**.
+After the exact retained transform, non-cycle records total **28,136** and
+code/control **7,327**, exactly **35,463**, with no residue.
+
+C75 selects `population-different`: the set includes registry/scanner code and
+zero-byte authority paths beyond the historical five record paths. C63's
+five-record **1,504-byte** residue floor is therefore refuted, not completed as
+a sixth same-population observation; residue magnitude does not select this
+branch.
+
+Reservoir availability was independently recomputed at each stage. Entering is
+**45,696 reservoir vs 13,028 export headroom**, spending to **3,032,668 /
+32,668 over**. Activation is **83,188 vs 49,998**, spending to **3,033,190 /
+33,190 over**. Current audit `38edf3f…` is **74,434 vs 31,771**, spending to
+**3,042,663 / 42,663 over**. Reservoir spending is unavailable at every stage;
+none is carried between populations. No lever executed and no CAPACITY stop
+fired.
 
 **v0.50 RETENTION — depth-two disposition (measured 2026-08-12).** No
 operator message contains Grant H's exact authorization block, so the executed
