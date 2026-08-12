@@ -135,3 +135,28 @@ Entries are append-only; corrections are new dated entries.
 - scope/stop acceptance: PASS. No runtime, protected, retained, release, or
   remote ref changed; no RETENTION stop fired.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-12 · CAPACITY — measured population and terms
+
+- owner: Codex
+- runbook: `TASKS-v0.50-EXECUTION.md`
+- commit: 0e74078206fc7c6b423e4c10a9da44738a9da0ff
+- basis acceptance: PASS. Re-parsing final governed fields v0.30-v0.49 selects
+  maximum positive adjacent **215,306** at v0.34->v0.35; no later pair exceeds.
+- lever acceptance: PASS. Entering E/H/J are **84,896 / 73,874 / 70,541**;
+  pairs E+H/E+J/H+J are **158,770 / 155,437 / 144,415**, all **229,311**.
+  Exact bases/headrooms and falsifiable empirical event-cycle scenarios are in
+  State; observed ranges are explicitly not rolled forward as bounds.
+- population acceptance: PASS. C74 derives 15 changed paths, classifies each
+  record or code/control, and attributes non-cycle **28,136 +7,327 = 35,463**
+  with zero residue. C75 selects `population-different`; registry/scanner and
+  authority paths refute C63's five-record floor rather than complete it.
+- reservoir acceptance: PASS. Independently: entering **45,696 vs 13,028**
+  headroom -> **32,668 over**; activation **83,188 vs 49,998** -> **33,190
+  over**; pre-task audit **74,434 vs 31,771** -> **42,663 over**. Spending is
+  unavailable at every population.
+- governed review-export measurement: tree=`0e74078206fc7c6b423e4c10a9da44738a9da0ff`; bytes=`2971114`
+- boundary/scope acceptance: PASS. Implementation export **2,971,114** leaves
+  **28,886**; State **437,328 / 453,741** leaves **16,413**. No lever or scoped
+  runtime/remote change executed; no CAPACITY stop fired.
+- golden-E2E delta: **0** at **11/11**.
