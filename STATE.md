@@ -1,6 +1,6 @@
 # STATE.md — intel-platform handoff
 
-**As of:** 2026-08-12 · **Version:** v0.17.16 (core-shell) · **Status:** **v0.50 is active at ARCHIVE on the C76 ceiling-stop route; v0.49 and v0.17.16 remain closed locally and unpublished, v0.48 through v0.44 and v0.17.15 through v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `7380b25c9a5c32cbfcba9fee14c6ec11394aa8e8` carries the v0.17.16 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; exact entering audit child `a03db20a5f9b6d39d30e8bbf78d5cdbdd46c082b` is its **158-first-parent-commit descendant**. Exact v0.50 activation commit `87f38b72a99eb2186dd1d3b9de754237996d9d94` clears the measured untracked-tree export stop. Corrected permission-capable Python 3.11 and independent Python 3.12 each pass **405/405** with the single accepted Starlette warning non-fatal; the registered scanner is now **20 rules / 132 controls**, golden passes **11/11** with zero delta, and dependency-free plus installed R15 each report **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are `not-granted`; no archive, production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved.
+**As of:** 2026-08-12 · **Version:** v0.17.16 (core-shell) · **Status:** **v0.50 is active at PUBLISH on the C76 ceiling-stop route; v0.49 and v0.17.16 remain closed locally and unpublished, v0.48 through v0.44 and v0.17.15 through v0.17.9 remain closed locally and unpublished, v0.17.7 and v0.17.8 are published, v0.17.6 remains permanently withheld and local-only, and v0.17.5 remains published exactly.** Untagged release commit `7380b25c9a5c32cbfcba9fee14c6ec11394aa8e8` carries the v0.17.16 authorities and is the immediate parent of its assembled closing tree. Published remote `main` remains exact closing commit `993813c755e9f759a4ee165954c7a1df984f6b10`; exact entering audit child `a03db20a5f9b6d39d30e8bbf78d5cdbdd46c082b` is its **158-first-parent-commit descendant**. Exact v0.50 activation commit `87f38b72a99eb2186dd1d3b9de754237996d9d94` clears the measured untracked-tree export stop. Corrected permission-capable Python 3.11 and independent Python 3.12 each pass **405/405** with the single accepted Starlette warning non-fatal; the registered scanner is now **20 rules / 132 controls**, golden passes **11/11** with zero delta, and dependency-free plus installed R15 each report **0 public response-domain differences / 6 routes / 31 status-media variants / 112 field occurrences**. Grants E, G, H, J, and K are `not-granted`; no archive, production runtime behavior, dependency, protected byte, public response value domain, publisher wire, release tag, publication ref, entitlement, or licensing outcome moved.
 
 ## Remote witness expectations
 
@@ -28,6 +28,18 @@
 - **Remote witness absent ref:** `refs/tags/v0.10.2^{}`
 - **Remote witness main relation:** `ancestor-of-head`
 - **Remote witness published audit:** `v0.41` = `absent`
+
+**v0.50 PUBLISH — Grant G not granted (measured 2026-08-12).** Grant G's
+exact authorization block is absent, so disposition is `not-granted` under
+DR89. The clean pre-step tree has **38 local annotated tags** and is **171
+first-parent commits** beyond remote main. Fresh complete `ls-remote` keeps
+`main=993813c755e9f759a4ee165954c7a1df984f6b10`, exposes **51 refs** to the
+cycle witness, and confirms all proposed v0.17.9-v0.17.16 remote tags absent;
+v0.17.7/v0.17.8 remain present and v0.17.6 remains absent.
+
+No push was attempted. Grant G's main target `a03db20…` and eight verified
+local tag objects therefore remain local; **0 refs** moved and v0.17.6 was
+untouched. C76 ceiling-stop/no-tag remains selected; no PUBLISH stop fired.
 
 **v0.50 ARCHIVE — dormant grants measured and not granted (measured
 2026-08-12).** Grant E is `not-granted`: current State delimiters
