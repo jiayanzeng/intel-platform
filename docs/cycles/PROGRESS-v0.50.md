@@ -112,3 +112,26 @@ Entries are append-only; corrections are new dated entries.
 - scope/stop acceptance: PASS. E0 untracked set is empty. No scoped runtime or
   remote state moved; only the already-cleared ACTIVATE ceiling stop fired.
 - golden-E2E delta: **0** at **11/11**.
+
+### 2026-08-12 · RETENTION — depth-two disposition
+
+- owner: Codex
+- runbook: `TASKS-v0.50-EXECUTION.md`
+- commit: d7aaeb198aeb0bfbe8c7d48716ee40b2688733b8
+- grant acceptance: PASS. Grant H is absent, so its disposition is
+  `not-granted`, recovery **0**, not `not-applicable`. Active-cycle-first
+  construction identifies the prior retained v0.49 pair **49,444 +24,430 =
+  73,874 bytes**; the retired v0.48 pair is not substituted.
+- derivation acceptance: PASS. `CYCLE_RETENTION_DEPTH` remains **2**;
+  `cycle-check` derives v0.49-v0.50 ending active and Repomix exclusion through
+  v0.48. No configuration or retained-path change is needed.
+- governed review-export measurement: tree=`d7aaeb198aeb0bfbe8c7d48716ee40b2688733b8`; bytes=`2966872`
+- boundary acceptance: PASS. The implementation tree retains **122,162 raw
+  bytes / 4 paths** against **197,953**, leaving **75,791**. Export is
+  **2,966,872**, leaving **33,128** below the unchanged ceiling.
+- deferral acceptance: PASS. A clean structural audit reports **6 deferred / 1
+  promoted / 0 implemented** and verifies protected artifacts before/after.
+  Synthetic `all-seven` promotes seven and exits **1** with `CONTROL FIRED`.
+- scope/stop acceptance: PASS. No runtime, protected, retained, release, or
+  remote ref changed; no RETENTION stop fired.
+- golden-E2E delta: **0** at **11/11**.
